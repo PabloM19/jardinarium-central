@@ -416,7 +416,8 @@ function render() {
   refreshCart();
   if (tests || !route) return;
 
-  if (route === 'exterior' || route === 'temporada') renderCatalog(route, params);
+  if (route === 'blog') renderBerroaBlog(params.get('articulo'));
+  else if (route === 'exterior' || route === 'temporada') renderCatalog(route, params);
   else if (route === 'producto') {
     const product = catalog.get(params.get('producto'));
     shop.innerHTML = product ? productDetail(product) : '<h1>Producto no encontrado</h1><a href="?cc=temporada">Volver al catálogo</a>';
@@ -433,6 +434,51 @@ function render() {
   } else {
     shop.innerHTML = `<h1>${escape(params.get('familia') || 'Catálogo')}</h1>
       <p>Las fichas de prueba disponibles pertenecen a Plantas de exterior.</p><a href="?cc=exterior">Ver plantas de exterior</a>`;
+  }
+}
+
+const blogBody = {
+  'tareas-de-septiembre': [
+    'Empieza por revisar las macetas que han pasado el verano al sol. Retira hojas secas, comprueba el drenaje y riega según la humedad del sustrato.',
+    'En el huerto, retira las plantas que ya han terminado su ciclo. Puedes preparar espacio para cultivos de otoño como las espinacas y los canónigos.'
+  ],
+  'plantas-interior-para-el-otono': [
+    'Con los días más cortos, acerca las plantas que necesitan luz indirecta a una ventana luminosa. Evita las corrientes frías y el aire directo de la calefacción.',
+    'Comprueba el sustrato antes de regar. Potos, sansevierias y zamioculcas pueden necesitar menos agua conforme baja la temperatura.'
+  ],
+  'en-octubre-que-no-falte-el-ciclamen': [
+    'Coloca el ciclamen en un lugar fresco y luminoso, protegido del sol fuerte. En interior, aléjalo de radiadores y otras fuentes de calor.',
+    'Cuando la superficie del sustrato se seque, riega por la base y deja escurrir la maceta. Retira las flores marchitas para mantener la planta limpia.'
+  ]
+};
+
+function renderBerroaBlog(slug) {
+  const cards = [...home.querySelectorAll('#inspiracion .bg-article')];
+  const card = slug && cards.find(entry => new URL(entry.href).searchParams.get('articulo') === slug);
+  const title = card ? card.querySelector('h3').textContent : 'Blog de Berroa Garden';
+  document.title = card ? title + ' - Berroa Garden' : title;
+  const label = card ? 'Blog de Berroa Garden' : 'Inicio';
+  const destination = card ? '/?cc=blog' : '/';
+  shop.innerHTML = `<section class="bg-berroa-blog">
+    <nav aria-label="Migas de pan"><a href="${destination}">${label}</a></nav>
+    <h1>${escape(title)}</h1>
+    ${card ? '' : '<p>Ideas para cuidar tus plantas y disfrutar del jardín.</p>'}
+  </section>`;
+  const section = shop.querySelector('.bg-berroa-blog');
+  if (!card) {
+    const grid = document.createElement('div');
+    grid.className = 'bg-articles';
+    grid.append(...cards.map(entry => entry.cloneNode(true)));
+    section.append(grid);
+    return;
+  }
+  const image = card.querySelector('img').cloneNode(true);
+  image.loading = 'eager';
+  section.append(image);
+  for (const paragraph of blogBody[slug]) {
+    const text = document.createElement('p');
+    text.textContent = paragraph;
+    section.append(text);
   }
 }
 

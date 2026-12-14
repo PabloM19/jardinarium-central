@@ -209,3 +209,15 @@ body:has(.elementor-menu-cart--shown, .bg-menu.bg-open, dialog[open]) .jardinari
   .bg-footer-inner { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .bg-footer-legal-inner { flex-direction: column; align-items: flex-start; padding-bottom: 64px; }
 }
+
+.bg-berroa-blog > nav { margin-bottom: 12px; }
+.bg-berroa-blog > nav a { text-decoration: none; font-weight: 700; }
+.bg-berroa-blog > .bg-articles { margin-top: 24px; }
+.bg-berroa-blog > img {
+  display: block;
+  width: min(100%, 850px);
+  height: clamp(180px, 36vw, 360px);
+  object-fit: cover;
+  border-radius: var(--bg-radius);
+}
+.bg-berroa-blog > p { max-width: 65ch; }
