@@ -7,8 +7,6 @@
   "cleanUrls": false,
   "trailingSlash": true,
   "rewrites": [
-    { "source": "/cornella/", "destination": "/cornella/index.html" },
-    { "source": "/catalogo-assets/", "destination": "/catalogo-assets/index.html" },
-    { "source": "/carteleria/", "destination": "/carteleria/index.html" }
+    { "source": "/cornella/", "destination": "/cornella/index.html" }
   ]
 }

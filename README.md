@@ -18,11 +18,9 @@ La franja superior enlaza las vistas locales.
 | --- | --- |
 | Propuesta nueva | http://localhost:5173/ |
 | Web actual (maqueta anterior) | http://localhost:5173/web-actual.html |
-| Cartelería | http://localhost:5173/carteleria/ |
 
 La propuesta nueva conserva su carrito, las rutas `?cc=` y las cuatro tarjetas desplegables. La web actual sale del árbol Git `1a510dcc932aeac6f6fb79efd60394a35f8d5d3d`, anterior al rediseño y con el Click & Collect, el catálogo, las fichas y la temporada de esa maqueta. Sus rutas siguen siendo relativas a la query (`?cc=`) sobre `web-actual.html`. El catálogo de esa vista usa `css/collect-actual.css` y `js/collect-actual.js`; el resto de recursos se comparte.
 
-Cartelería se sirve desde `carteleria/`. Su [guía de despliegue](carteleria/README.md#desplegar-en-vercel) describe cómo publicar el prototipo por separado en Vercel.
 
 ## Editar
 
@@ -38,10 +36,6 @@ Cartelería se sirve desde `carteleria/`. Su [guía de despliegue](carteleria/RE
 | `assets/images/` | Imágenes e iconos originales descargados, incluidos los tamaños responsive. |
 | `assets/fonts/` | Tipografías originales. |
 | `assets/css/` | Hojas de estilo originales; se mantienen separadas de tus modificaciones. |
-| `reference/CONTENIDO.md` | Inventario de los textos y secciones recopilados. |
-| `reference/home-content.json` | Contenido estructurado para reutilizarlo o revisarlo. |
-| `reference/*-original.html` | HTML descargado antes de adaptarlo. Referencia documental, no se ejecuta desde la maqueta. |
-| `reference/assets.json` | Correspondencia entre cada recurso original y su archivo local. |
 
 La home integra las campañas, inspiración, destacados, consejos y newsletter en el mismo documento. Busca los identificadores `inspiracion`, `destacados`, `consejos`, `newsletter` y `ubicacion` en `index.html` para editar cada bloque.
 
@@ -101,6 +95,6 @@ La maqueta incorpora categorías, nueve fichas de planta y ocho complementos, va
 
 ## Publicación en Vercel
 
-El mismo proyecto sirve Berroa en `/` y Grupo Jardinarium en `/cornella/`. También incluye el catálogo en `/catalogo-assets/` y el prototipo de cartelería en `/carteleria/`.
+El mismo proyecto sirve Berroa en `/` y Grupo Jardinarium en `/cornella/`. Herbaquizz está disponible en `/?tests=1` y el blog en `/cornella/?pagina=blog`.
 
 Al conectar el repositorio en Vercel, usa la raíz del repositorio como **Root Directory**. El archivo `vercel.json` ejecuta `node tools/build-vercel.mjs` y publica `dist/`. La compilación usa los recursos locales y el build incluido de Herbaquizz. La API de enlaces compartidos de Herbaquizz sigue disponible mediante `npm run dev` en la maqueta local.

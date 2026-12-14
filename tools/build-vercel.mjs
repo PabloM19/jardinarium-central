@@ -7,9 +7,8 @@ const entries = [
   'js/main.js', 'js/site-refinements.js', 'js/collect.js', 'js/collect-actual.js',
   'js/collect-data.js', 'js/collect-context.js', 'js/collect-care.js',
   'cornella/index.html', 'cornella/app.js', 'cornella/style.css', 'cornella/data',
-  'cornella/assets', 'cornella/original', 'catalogo-assets', 'carteleria',
-  'herbaquizz/build', 'herbaquizz/plants',
-  'reference/home-original.html', 'reference/banner-original.html', 'reference/products-original.html'
+  'cornella/assets', 'cornella/original',
+  'herbaquizz/build', 'herbaquizz/plants'
 ];
 
 await rm(output, { recursive: true, force: true });
