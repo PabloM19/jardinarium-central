@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "node tools/build-vercel.mjs",
+  "outputDirectory": "dist",
+  "cleanUrls": false,
+  "trailingSlash": true,
+  "rewrites": [
+    { "source": "/cornella/", "destination": "/cornella/index.html" },
+    { "source": "/catalogo-assets/", "destination": "/catalogo-assets/index.html" },
+    { "source": "/carteleria/", "destination": "/carteleria/index.html" }
+  ]
+}

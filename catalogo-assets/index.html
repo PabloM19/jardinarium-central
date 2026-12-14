@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo de componentes · Jardinarium y Berroa</title>
+  <link rel="stylesheet" href="../assets/css/quicksand-dc179dbe.css">
+  <link rel="stylesheet" href="./catalogo.css">
+  <script type="module" src="./catalogo.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1>Catálogo de componentes</h1>
+      <p>Jardinarium y Berroa Garden</p>
+      <nav aria-label="Contenido del catálogo">
+        <a href="#componentes">Componentes</a>
+        <a href="#estilos">Colores y tipografía</a>
+        <a href="#recursos">Recursos</a>
+        <a href="./README.md">Guía de reutilización</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="componentes">
+      <h2>Componentes</h2>
+      <div class="workspace">
+        <aside class="picker">
+          <label for="edition">Sitio y versión</label>
+          <select id="edition"></select>
+          <nav id="blocks" aria-label="Componentes de la versión"></nav>
+        </aside>
+        <div class="preview">
+          <div class="preview-head">
+            <h3 id="block-title"></h3>
+            <div class="actions">
+              <a id="open-page" target="_blank" rel="noopener">Abrir página</a>
+              <button id="preview-width" type="button" aria-pressed="false">Vista móvil</button>
+              <button id="locate" type="button">Ir al bloque</button>
+              <button id="copy" type="button" disabled>Copiar HTML</button>
+            </div>
+          </div>
+          <p id="preview-note" class="note" role="status"></p>
+          <div class="preview-surface">
+            <iframe id="preview" title="Vista real del componente" sandbox="allow-same-origin allow-scripts allow-popups"></iframe>
+          </div>
+          <details id="implementation">
+            <summary>Código y dependencias</summary>
+            <div class="implementation">
+              <p id="source-location"></p>
+              <ul id="dependencies"></ul>
+              <p id="preview-assets-note" class="note"></p>
+              <ul id="preview-assets"></ul>
+              <label for="markup">HTML renderizado</label>
+              <textarea id="markup" readonly spellcheck="false" rows="8"></textarea>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section id="estilos">
+      <h2>Colores y tipografía</h2>
+      <p id="style-note" class="note"></p>
+      <div id="swatches" class="swatches"></div>
+      <div id="typography" class="type-samples"></div>
+      <dl id="layout-tokens" class="tokens"></dl>
+    </section>
+    <section id="recursos">
+      <h2>Fotos, iconos, fuentes y hojas de estilo</h2>
+      <p class="note">Archivos de las maquetas. El detalle de cada componente también muestra los recursos encontrados dentro del bloque.</p>
+      <div class="asset-filters">
+        <label>Buscar archivo<input id="asset-query" type="search" placeholder="Ej. quicksand, riego, logo"></label>
+        <label>Carpeta<select id="asset-scope"><option value="">Todas</option><option value="cornella">Jardinarium</option><option value="berroa">Berroa</option><option value="quiz">Herbaquizz</option></select></label>
+        <label>Tipo<select id="asset-type"><option value="">Todos</option><option value="photo">Fotos e imágenes</option><option value="icon">Iconos</option><option value="font">Fuentes</option><option value="css">CSS</option><option value="media">Vídeo y audio</option></select></label>
+      </div>
+      <p id="asset-count" class="note" role="status"></p>
+      <div id="asset-grid" class="asset-grid"></div>
+      <button id="asset-more" type="button" hidden>Mostrar más archivos</button>
+    </section>
+  </main>
+</body>
+</html>

@@ -2,3 +2,7 @@
 node_modules/
 .venv/
 *.log
+/.vercel/
+/dist/
+/Archivo.zip
+/Jardinarium-Berroa-catalogo-assets.zip

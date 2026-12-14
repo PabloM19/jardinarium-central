@@ -1,0 +1,12 @@
+{
+  "name": "berroa-garden-wireframe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Réplica local editable de la home de Berroa Garden",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "check": "node --check server.mjs && node --check js/herbaquizz-shares.mjs && node --check js/main.js && node --check js/site-refinements.js && node --check js/collect.js && node --check js/collect-actual.js && node --check js/collect-data.js && node --check js/collect-context.js && node tools/check-assets.mjs && node tools/check-collect.mjs && node tools/check-herbaquizz-shares.mjs"
+  }
+}

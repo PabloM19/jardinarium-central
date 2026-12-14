@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flujo de Cartelería · Green Digital</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    main{max-width:1080px!important}.flow{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:10px;margin:17px 0 29px}
+    .node{grid-column:span 4;background:var(--paper);border:1px solid var(--stroke);border-radius:8px;padding:12px}
+    .node h2{font-size:23px;margin-bottom:4px}.node p{font-size:.84rem}.node small{font-weight:680;display:block;margin-bottom:3px}
+    .decision{background:#eee9d9}.optional{border-style:dashed;background:#edf2e8}.arrow{display:flex;align-items:center;justify-content:center;grid-column:1/-1;color:var(--leaf);font-size:1.6rem;line-height:1}
+    .wide,.steps-end{grid-column:1/-1}.half{grid-column:span 6}.full{width:100%;margin-bottom:20px}.page-links{margin-bottom:19px}
+    @media(max-width:630px){.node{grid-column:1/-1}}
+  </style>
+</head>
+<body>
+<header id="top"><div class="top-start"><img src="assets/green-digital.png" alt="Green Digital"><span class="top-divider"></span><strong>Cartelería</strong></div><a href="index.html">Volver a la app ↗</a></header>
+<main id="content">
+  <div class="page-title"><h1>Del encargo al cartel</h1><p>Mapa de desarrollo para Pablo. La ruta de caja pide los datos imprescindibles y abre las opciones avanzadas cuando hacen falta.</p></div>
+  <div class="flow" aria-label="Flujo de creación">
+    <article class="node wide decision"><small>Inicio</small><h2>¿Qué quieres preparar?</h2><p>Señalética, cartel de planta, promoción/aviso, taller, reseñas o HerbaQuiz. La marca y el centro ya están en el espacio de trabajo.</p></article>
+    <div class="arrow" aria-hidden="true">↓</div>
+    <article class="node"><small>Señalética</small><h2>Lugar → tamaño → secciones</h2><p>Ubicación y distancia como contexto. Formato recomendado o medidas propias. Una selección mínima de una sección permite continuar.</p></article>
+    <article class="node"><small>Cartel de planta</small><h2>Buscar ficha o escribir nombre</h2><p>La ficha aporta nombre, imagen y cuidados. El precio y la presentación se introducen localmente. Formato y enlace opcional.</p></article>
+    <article class="node"><small>Promociones, talleres y QR</small><h2>Rellenar los datos del cartel</h2><p>Mostrar campos según finalidad. Promoción con texto y vigencia. Taller con fecha, hora y lugar. Inscripción, reseñas y quiz piden el destino.</p></article>
+    <article class="node optional"><small>Rama opcional de señalética</small><h2>¿Añadir una dirección?</h2><p>Elegir sección y una flecha, verla en grande y añadirla. Repetir si hace falta. Se añade una pieza aparte. Quitarla devuelve el pack de identificación.</p></article>
+    <article class="node optional"><small>Recursos compartidos</small><h2>Base de plantas y biblioteca</h2><p>En el prototipo se usan fichas de muestra y fotos propias locales. Producción resuelve ficha revisada, imagen autorizada, adaptación local y artículo por separado.</p></article>
+    <article class="node optional"><small>Señalética</small><h2>Recursos → estilo → propuestas</h2><p>Iconos por significado, fotos de sección o texto. El estilo preferido aparece primero entre seis propuestas. Puedes ver otras variantes con los mismos datos.</p></article>
+    <div class="arrow" aria-hidden="true">↓</div>
+    <article class="node wide decision"><small>Revisión</small><h2>¿El cartel y su destino están bien?</h2><p>Si falta algún dato, volver al campo que lo resuelve. Para QR, abrir destino y confirmar. En un pack se pueden recorrer y seleccionar los carteles. Editar y volver mantiene las respuestas.</p></article>
+    <div class="arrow" aria-hidden="true">↓</div>
+    <article class="node half"><small>Guardar</small><h2>Mis diseños / Packs y campañas</h2><p>Retomar borradores, abrir diseños o duplicar para reutilizar. Revisar la vigencia de las promociones. Las descargas quedan en el historial.</p></article>
+    <article class="node half"><small>Salida</small><h2>PDF, PNG o presupuesto</h2><p>Papel: PDF a medida, PNG y presupuesto. Digital: PNG a los píxeles elegidos. La solicitud prepara un correo con el PDF y las cantidades.</p></article>
+  </div>
+  <section class="plain-panel full"><h2>Primer corte de producción</h2><p>Una persona de tienda crea un cartel de planta desde una ficha revisada, introduce el precio, lo guarda en su garden y descarga un PDF que se comprueba impreso. La misma ficha puede alimentar web y cartel. Medir tiempo hasta la descarga y si necesitó ayuda. Después validar el pack de señalética y la repetición de una promoción guardada.</p></section>
+</main>
+</body>
+</html>

@@ -1,0 +1,595 @@
+/* Tema Berroa para #bg-herbaquizz. Va después de /herbaquizz/build/app.css. */
+
+html.bg-tests #bg-herbaquizz {
+  display: block;
+  min-height: 55vh;
+  background: var(--bg-soft);
+  color: var(--bg-ink);
+  font-family: var(--bg-font);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.bg-nav a[aria-current="page"] { box-shadow: inset 0 -3px 0 var(--bg-lime); }
+
+#bg-herbaquizz {
+  --green: var(--bg-green);
+  --ink: var(--bg-ink);
+  --muted: #53665a;
+  --border: var(--bg-line);
+  --soft: var(--bg-soft);
+  --paper: #fff;
+}
+#bg-herbaquizz :is(h1, h2, h3, h4, button, input, select, textarea, a, .brand-word) {
+  font-family: var(--bg-font);
+}
+#bg-herbaquizz :is(h1, h2, h3) {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--bg-dark);
+}
+#bg-herbaquizz :is(a, button, input, select, textarea, summary):focus-visible {
+  outline: 2px solid var(--bg-green);
+  outline-offset: 3px;
+}
+#bg-herbaquizz :is(h1, h2, h3, h4, h5, h6)[tabindex="-1"]:focus,
+#bg-herbaquizz :is(main, [role="main"], [role="region"])[tabindex="-1"]:focus {
+  outline: none;
+}
+
+#bg-herbaquizz .hbq-boot {
+  width: min(var(--bg-width), calc(100% - 2 * var(--bg-gutter)));
+  margin: clamp(28px, 5vw, 56px) auto;
+  padding: clamp(20px, 3vw, 32px);
+  background: #fff;
+  border: 1px solid var(--bg-line);
+  border-radius: var(--bg-radius);
+  color: var(--bg-ink);
+}
+#bg-herbaquizz .hbq-boot p { margin: 0 0 12px; font-size: 1.05rem; }
+#bg-herbaquizz .hbq-boot p:last-child { margin-bottom: 0; }
+#bg-herbaquizz .hbq-boot a:not(.hbq-button) { color: var(--bg-green); margin-inline: 8px; }
+
+#bg-herbaquizz .hbq-visitor {
+  width: min(var(--bg-width), calc(100% - 2 * var(--bg-gutter)));
+  margin-inline: auto;
+  padding-block: clamp(28px, 4vw, 52px);
+}
+#bg-herbaquizz .hbq-visitor-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px 28px;
+  margin-bottom: clamp(18px, 3vw, 28px);
+}
+#bg-herbaquizz .hbq-visitor-header h1 {
+  margin: 0 0 8px;
+  font-size: clamp(1.8rem, 3.4vw, 2.6rem);
+  line-height: 1.15;
+}
+#bg-herbaquizz .hbq-visitor-header p {
+  margin: 0;
+  max-width: 62ch;
+  color: var(--bg-ink);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+#bg-herbaquizz a.hbq-quiet {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid var(--bg-line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--bg-green);
+  font-size: .95rem;
+  font-weight: 700;
+  line-height: 1.3;
+  text-decoration: none;
+}
+#bg-herbaquizz a.hbq-quiet:hover {
+  border-color: var(--bg-green);
+  background: var(--bg-soft);
+  color: var(--bg-dark);
+}
+#bg-herbaquizz .hbq-test-grid.is-single { grid-template-columns: minmax(0, 1fr); }
+#bg-herbaquizz .hbq-play { padding-top: clamp(16px, 3vw, 28px); }
+#bg-herbaquizz .hbq-play-bar { display: flex; margin: 0 0 12px; }
+#bg-herbaquizz .hbq-visitor .quiz-site {
+  min-height: 0;
+  border: 1px solid var(--bg-line);
+  border-radius: var(--bg-radius);
+}
+#bg-herbaquizz .hbq-visitor :is(.quiz-welcome, .quiz-test-body) { min-height: 0; }
+#bg-herbaquizz .hbq-visitor .quiz-welcome { padding-bottom: 28px; }
+#bg-herbaquizz .hbq-visitor .quiz-test-body { padding-bottom: 28px; }
+#bg-herbaquizz .hbq-visitor .quiz-welcome-visual {
+  min-height: 180px;
+  max-height: 285px;
+  height: 240px;
+}
+#bg-herbaquizz .hbq-test-grid {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(14px, 2vw, 22px);
+}
+#bg-herbaquizz .hbq-test-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #fff;
+  color: inherit;
+  text-decoration: none;
+  border: 1px solid var(--bg-line);
+  border-radius: var(--bg-radius);
+}
+#bg-herbaquizz .hbq-test-card:hover,
+#bg-herbaquizz .hbq-test-card:focus-within { border-color: var(--bg-green); }
+#bg-herbaquizz .hbq-test-cover {
+  display: block;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #e7eee4 center / cover no-repeat;
+}
+#bg-herbaquizz .hbq-test-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+#bg-herbaquizz .hbq-test-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 16px 16px;
+}
+#bg-herbaquizz .hbq-test-body h2,
+#bg-herbaquizz .hbq-test-body h3 {
+  margin: 0;
+  font-size: 1.15rem;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+#bg-herbaquizz .hbq-test-body p {
+  margin: 0;
+  color: #3d5146;
+  font-size: .98rem;
+  line-height: 1.55;
+}
+#bg-herbaquizz .hbq-test-body .hbq-button { margin-top: auto; align-self: flex-start; }
+
+#bg-herbaquizz :is(.hbq-button, .button, .quiz-primary, .collect-button, .quiz-result-link, .quiz-result-collect) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 9px 16px;
+  border: 1px solid var(--bg-line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--bg-dark);
+  font-family: var(--bg-font);
+  font-size: .95rem;
+  font-weight: 700;
+  line-height: 1.3;
+  text-decoration: none;
+  white-space: normal;
+}
+#bg-herbaquizz :is(.hbq-button, .button.primary, .quiz-primary, .collect-button, .quiz-result-collect) {
+  border-color: var(--bg-green);
+  background: var(--bg-green);
+  color: #fff;
+}
+#bg-herbaquizz :is(.hbq-button, .button.primary, .quiz-primary, .collect-button, .quiz-result-collect):hover:not(:disabled) {
+  border-color: var(--bg-dark);
+  background: var(--bg-dark);
+  color: #fff;
+  filter: none;
+}
+#bg-herbaquizz :is(.button.quiet, .text-button, .quiz-text-button) {
+  min-height: 44px;
+  border-color: transparent;
+  background: transparent;
+  color: var(--bg-green);
+  font-weight: 700;
+}
+#bg-herbaquizz .quiz-result-link:hover { background: var(--bg-soft); filter: none; }
+
+#bg-herbaquizz .quiz-site {
+  --q-primary: var(--bg-green);
+  --q-primary-text: #fff;
+  --q-accent: #e7efc4;
+  --q-bg: #fff;
+  --q-text: var(--bg-ink);
+  --q-radius: var(--bg-radius);
+  --q-button-radius: 8px;
+  --q-heading: var(--bg-font);
+  background: #fff;
+  color: var(--bg-ink);
+  font-size: 1rem;
+  font-family: var(--bg-font);
+}
+#bg-herbaquizz :is(.player-page, .mode-dashboard, .mode-studio, .welcome-page) {
+  height: auto;
+  min-height: 0;
+  overflow: visible;
+  background: transparent;
+  color: var(--bg-ink);
+}
+#bg-herbaquizz :is(.player-container, .dashboard, .guided-main) {
+  width: min(var(--bg-width), calc(100% - 2 * var(--bg-gutter)));
+  max-width: none;
+  margin-inline: auto;
+  padding-inline: 0;
+}
+#bg-herbaquizz .player-container { margin-block: clamp(20px, 4vw, 40px) 48px; }
+#bg-herbaquizz :is(.player-toolbar, .app-header) {
+  height: auto;
+  min-height: 64px;
+  background: #fff;
+  color: var(--bg-ink);
+  border-color: var(--bg-line);
+  font-size: .95rem;
+}
+#bg-herbaquizz .brand-mark { background: var(--bg-green); color: var(--bg-lime); }
+#bg-herbaquizz .brand-word small { color: #53665a; letter-spacing: .08em; }
+#bg-herbaquizz :is(.welcome-art-shape, .sample-window, .floating-note) {
+  transform: none;
+  box-shadow: none;
+}
+#bg-herbaquizz .welcome-copy h1,
+#bg-herbaquizz .guided-heading h1,
+#bg-herbaquizz .dashboard-heading h1,
+#bg-herbaquizz .quiz-site h1,
+#bg-herbaquizz .quiz-question h2 {
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  line-height: 1.15;
+}
+#bg-herbaquizz .welcome-copy h1 em,
+#bg-herbaquizz .dashboard-heading h1 em { color: var(--bg-green); font-style: normal; }
+#bg-herbaquizz :is(.welcome-copy > p, .guided-heading p, .dashboard-heading p, .quiz-welcome-copy > p, .quiz-description) {
+  font-size: 1rem;
+  line-height: 1.6;
+  opacity: 1;
+  color: var(--bg-ink);
+}
+#bg-herbaquizz .quiz-welcome-visual {
+  border-radius: var(--bg-radius);
+  background: var(--bg-soft);
+}
+#bg-herbaquizz :is(.quiz-kicker, .quiz-duration, .quiz-choice-hint, .quiz-footer, .eyebrow) {
+  font-size: .8rem;
+  opacity: 1;
+  color: #53665a;
+}
+#bg-herbaquizz .quiz-answer {
+  border-color: var(--bg-line);
+  background: #fff;
+  border-radius: var(--bg-radius);
+}
+#bg-herbaquizz .quiz-answer:hover,
+#bg-herbaquizz .quiz-answer.is-selected {
+  border-color: var(--bg-green);
+  background: var(--bg-soft);
+}
+#bg-herbaquizz .quiz-answer-copy strong { font-size: 1rem; }
+#bg-herbaquizz .quiz-answer-copy > span { font-size: .92rem; opacity: 1; }
+#bg-herbaquizz :is(.quiz-result-card, .guided-card, .project-card) {
+  border: 1px solid var(--bg-line);
+  border-radius: var(--bg-radius);
+  background: #fff;
+  box-shadow: none;
+}
+#bg-herbaquizz .quiz-result-copy h2 { font-size: clamp(1.25rem, 2vw, 1.6rem); }
+#bg-herbaquizz :is(.quiz-result-grid, .player-container .quiz-result-grid) {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+#bg-herbaquizz .quiz-progress { background: var(--bg-line); }
+#bg-herbaquizz .quiz-progress > span { background: var(--bg-green); }
+
+#bg-herbaquizz .wizard-steps { width: 100%; gap: 8px; }
+#bg-herbaquizz .wizard-steps button {
+  justify-content: flex-start;
+  min-height: 48px;
+  padding: 10px 12px;
+  border: 1px solid var(--bg-line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--bg-dark);
+  font-size: .92rem;
+  font-weight: 700;
+}
+#bg-herbaquizz .wizard-steps button::after { display: none; }
+#bg-herbaquizz .wizard-steps button > span {
+  background: var(--bg-soft);
+  color: var(--bg-dark);
+  border-color: var(--bg-line);
+  border-radius: 8px;
+}
+#bg-herbaquizz .wizard-steps button.wizard-extra {
+  flex: 1 1 0;
+}
+#bg-herbaquizz .wizard-steps button.active,
+#bg-herbaquizz .step.active,
+#bg-herbaquizz .inspector-tabs .active,
+#bg-herbaquizz .choice-row .active {
+  background: var(--bg-green);
+  border-color: var(--bg-green);
+  color: #fff;
+  box-shadow: none;
+}
+#bg-herbaquizz .wizard-steps button.active > span,
+#bg-herbaquizz .step.active small { background: transparent; color: var(--bg-lime); }
+#bg-herbaquizz .wizard-steps button.visited { background: #e7efc4; color: var(--bg-dark); }
+#bg-herbaquizz .wizard-steps button:hover:not(.active),
+#bg-herbaquizz .step:not(.active):hover { background: var(--bg-soft); border-color: var(--bg-green); }
+#bg-herbaquizz :is(.rail, .inspector, .preview-workspace, .panel-heading, .panel-footer) {
+  background: #fff;
+  border-color: var(--bg-line);
+  color: var(--bg-ink);
+}
+#bg-herbaquizz .panel-heading h1 { font-size: clamp(1.4rem, 2vw, 1.8rem); }
+#bg-herbaquizz .panel-heading p,
+#bg-herbaquizz .help { font-size: .95rem; color: #3d5146; opacity: 1; }
+#bg-herbaquizz :is(.field, .check-label, .section-label) { font-size: .95rem; color: var(--bg-dark); }
+#bg-herbaquizz :is(.field input, .field textarea, .field select, .standalone-select, .search-field, .collect-form input) {
+  border: 1px solid var(--bg-line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--bg-ink);
+  font-size: 1rem;
+  min-height: 44px;
+}
+#bg-herbaquizz :is(.field input, .field textarea, .field select, .search-field input, .collect-form input):focus {
+  border-color: var(--bg-green);
+  outline: 2px solid var(--bg-green);
+  outline-offset: 2px;
+  box-shadow: none;
+}
+#bg-herbaquizz .search-field { color: #53665a; }
+#bg-herbaquizz :is(.project-grid) {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(14px, 2vw, 22px);
+}
+#bg-herbaquizz .cover-composition h2,
+#bg-herbaquizz .picker-intro h2,
+#bg-herbaquizz .review-cover h2,
+#bg-herbaquizz .botanical-intro h3 { font-family: var(--bg-font); font-weight: 700; }
+#bg-herbaquizz .collect-button { width: 100%; }
+
+@media (min-width: 701px) {
+  #bg-herbaquizz .hbq-test-grid.is-single .hbq-test-card {
+    display: grid;
+    grid-template-columns: minmax(200px, 380px) minmax(0, 1fr);
+    align-items: stretch;
+  }
+  #bg-herbaquizz .hbq-test-grid.is-single .hbq-test-cover {
+    align-self: stretch;
+    width: 100%;
+    height: 100%;
+    max-height: 285px;
+    aspect-ratio: 4 / 3;
+  }
+  #bg-herbaquizz .hbq-test-grid.is-single .hbq-test-body {
+    justify-content: center;
+    padding: 22px 28px;
+  }
+  #bg-herbaquizz .hbq-test-grid.is-single .hbq-test-body .hbq-button {
+    width: auto;
+    margin-top: 12px;
+  }
+}
+@media (max-width: 900px) {
+  #bg-herbaquizz .wizard-steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  #bg-herbaquizz .hbq-test-grid,
+  #bg-herbaquizz .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #bg-herbaquizz :is(.quiz-result-grid, .player-container .quiz-result-grid) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  #bg-herbaquizz .quiz-welcome { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  #bg-herbaquizz .hbq-test-grid,
+  #bg-herbaquizz .project-grid,
+  #bg-herbaquizz .quiz-answers,
+  #bg-herbaquizz :is(.quiz-result-grid, .player-container .quiz-result-grid) { grid-template-columns: minmax(0, 1fr); }
+  #bg-herbaquizz .wizard-steps button {
+    flex-direction: column;
+    justify-content: center;
+    min-height: 64px;
+    padding: 8px 4px;
+    font-size: .78rem;
+    text-align: center;
+  }
+  #bg-herbaquizz .hbq-visitor-header { align-items: stretch; }
+  #bg-herbaquizz .hbq-test-body .hbq-button,
+  #bg-herbaquizz .hbq-visitor-header .hbq-button { width: 100%; }
+}
+@media (max-width: 480px) {
+  #bg-herbaquizz .mode-dashboard .app-header {
+    flex-wrap: wrap;
+    align-items: center;
+    height: auto;
+    row-gap: 8px;
+    padding-block: 10px;
+  }
+  #bg-herbaquizz .mode-dashboard .app-header .header-actions {
+    flex: 1 1 100%;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin-left: 0;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 4px 12px;
+  }
+  #bg-herbaquizz .mode-dashboard .header-actions .text-button {
+    white-space: normal;
+  }
+  #bg-herbaquizz .project-actions {
+    flex-wrap: wrap;
+    align-items: center;
+    row-gap: 8px;
+  }
+  #bg-herbaquizz .project-actions > * {
+    max-width: 100%;
+  }
+  #bg-herbaquizz .project-actions > div {
+    display: flex;
+    flex: 1 0 auto;
+    flex-wrap: wrap;
+    max-width: 100%;
+  }
+  #bg-herbaquizz .project-action {
+    flex: none;
+  }
+  #bg-herbaquizz .hbq-visitor { padding-block: 20px; }
+  #bg-herbaquizz .hbq-visitor-header {
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  #bg-herbaquizz .hbq-visitor-header h1 { margin-bottom: 4px; }
+  #bg-herbaquizz .hbq-visitor-header p { line-height: 1.45; }
+  #bg-herbaquizz .hbq-test-grid.is-single .hbq-test-cover {
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    aspect-ratio: 16 / 7;
+  }
+  #bg-herbaquizz .hbq-test-grid.is-single .hbq-test-body {
+    gap: 6px;
+    padding: 10px 12px 12px;
+  }
+  #bg-herbaquizz .wizard-steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+#bg-herbaquizz :is(.mode-dashboard, .mode-studio) :is(.button, .icon-button, .project-action, .wizard-steps button, .wizard-steps button > span) {
+  border-radius: 8px;
+}
+#bg-herbaquizz .project-cover:has(.project-welcome) {
+  display: block;
+  height: auto;
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
+  text-align: left;
+  background: var(--q-bg, #fff);
+  color: var(--q-text, var(--bg-ink));
+}
+#bg-herbaquizz .project-cover:focus-visible {
+  outline: 2px solid var(--bg-green);
+  outline-offset: -3px;
+}
+#bg-herbaquizz .project-welcome {
+  display: block;
+  min-width: 0;
+  max-width: 100%;
+  pointer-events: none;
+  white-space: normal;
+}
+#bg-herbaquizz .project-welcome .quiz-brand {
+  padding: 12px 14px 0;
+  font-size: .85rem;
+  font-weight: 700;
+}
+#bg-herbaquizz .project-welcome .quiz-brand-mark {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+}
+#bg-herbaquizz .project-welcome .quiz-welcome {
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, .82fr);
+  gap: 10px 12px;
+  align-items: center;
+  min-height: 0;
+  padding: 8px 14px 14px;
+}
+#bg-herbaquizz .project-welcome .quiz-welcome-copy {
+  min-width: 0;
+}
+#bg-herbaquizz .project-welcome .quiz-welcome-title {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  min-width: 0;
+  max-width: 100%;
+  margin: 6px 0 0;
+  font-family: var(--bg-font);
+  font-size: clamp(1.05rem, 1.6vw, 1.35rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  color: var(--bg-dark);
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+#bg-herbaquizz .project-welcome .quiz-welcome-copy > p {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  min-width: 0;
+  max-width: 100%;
+  margin: 6px 0 10px;
+  font-size: .82rem;
+  line-height: 1.45;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+#bg-herbaquizz .project-welcome .quiz-primary {
+  max-width: 100%;
+  min-height: 36px;
+  padding: 6px 10px;
+  font-size: .78rem;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+#bg-herbaquizz .project-welcome .quiz-duration { margin-top: 6px; font-size: .72rem; }
+#bg-herbaquizz .project-welcome .quiz-welcome-visual {
+  height: 132px;
+  min-height: 132px;
+  max-height: 148px;
+  border-radius: 8px;
+  background: var(--bg-soft);
+}
+#bg-herbaquizz .project-welcome .quiz-welcome-visual img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+@media (max-width: 480px) {
+  #bg-herbaquizz .project-welcome .quiz-welcome { grid-template-columns: minmax(0, 1fr); }
+  #bg-herbaquizz .project-welcome .quiz-welcome-visual {
+    height: 112px;
+    min-height: 112px;
+    max-height: 128px;
+  }
+}
+@media (max-width: 360px) {
+  #bg-herbaquizz :is(a, button, input, select, textarea, summary):focus-visible {
+    outline-offset: 2px;
+  }
+  #bg-herbaquizz .project-cover:focus-visible { outline-offset: -3px; }
+}
+@media (min-width: 701px) and (max-width: 880px) {
+  html.bg-tests .bg-menu > li > a,
+  html.bg-tests .bg-nav .bg-menu-trigger {
+    padding-inline: 8px;
+  }
+}

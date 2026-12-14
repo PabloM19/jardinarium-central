@@ -1,0 +1,1328 @@
+<!DOCTYPE html>
+<html lang="es" prefix="og: https://ogp.me/ns#">
+<head><meta charset="UTF-8"><script>if(navigator.userAgent.match(/MSIE|Internet Explorer/i)||navigator.userAgent.match(/Trident\/7\..*?rv:11/i)){var href=document.location.href;if(!href.match(/[?&]nowprocket/)){if(href.indexOf("?")==-1){if(href.indexOf("#")==-1){document.location.href=href+"?nowprocket=1"}else{document.location.href=href.replace("#","?nowprocket=1#")}}else{if(href.indexOf("#")==-1){document.location.href=href+"&nowprocket=1"}else{document.location.href=href.replace("#","&nowprocket=1#")}}}}</script><script>class RocketLazyLoadScripts{constructor(){this.v="1.2.4",this.triggerEvents=["keydown","mousedown","mousemove","touchmove","touchstart","touchend","wheel"],this.userEventHandler=this._triggerListener.bind(this),this.touchStartHandler=this._onTouchStart.bind(this),this.touchMoveHandler=this._onTouchMove.bind(this),this.touchEndHandler=this._onTouchEnd.bind(this),this.clickHandler=this._onClick.bind(this),this.interceptedClicks=[],window.addEventListener("pageshow",t=>{this.persisted=t.persisted}),window.addEventListener("DOMContentLoaded",()=>{this._preconnect3rdParties()}),this.delayedScripts={normal:[],async:[],defer:[]},this.trash=[],this.allJQueries=[]}_addUserInteractionListener(t){if(document.hidden){t._triggerListener();return}this.triggerEvents.forEach(e=>window.addEventListener(e,t.userEventHandler,{passive:!0})),window.addEventListener("touchstart",t.touchStartHandler,{passive:!0}),window.addEventListener("mousedown",t.touchStartHandler),document.addEventListener("visibilitychange",t.userEventHandler)}_removeUserInteractionListener(){this.triggerEvents.forEach(t=>window.removeEventListener(t,this.userEventHandler,{passive:!0})),document.removeEventListener("visibilitychange",this.userEventHandler)}_onTouchStart(t){"HTML"!==t.target.tagName&&(window.addEventListener("touchend",this.touchEndHandler),window.addEventListener("mouseup",this.touchEndHandler),window.addEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.addEventListener("mousemove",this.touchMoveHandler),t.target.addEventListener("click",this.clickHandler),this._renameDOMAttribute(t.target,"onclick","rocket-onclick"),this._pendingClickStarted())}_onTouchMove(t){window.removeEventListener("touchend",this.touchEndHandler),window.removeEventListener("mouseup",this.touchEndHandler),window.removeEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.removeEventListener("mousemove",this.touchMoveHandler),t.target.removeEventListener("click",this.clickHandler),this._renameDOMAttribute(t.target,"rocket-onclick","onclick"),this._pendingClickFinished()}_onTouchEnd(){window.removeEventListener("touchend",this.touchEndHandler),window.removeEventListener("mouseup",this.touchEndHandler),window.removeEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.removeEventListener("mousemove",this.touchMoveHandler)}_onClick(t){t.target.removeEventListener("click",this.clickHandler),this._renameDOMAttribute(t.target,"rocket-onclick","onclick"),this.interceptedClicks.push(t),t.preventDefault(),t.stopPropagation(),t.stopImmediatePropagation(),this._pendingClickFinished()}_replayClicks(){window.removeEventListener("touchstart",this.touchStartHandler,{passive:!0}),window.removeEventListener("mousedown",this.touchStartHandler),this.interceptedClicks.forEach(t=>{t.target.dispatchEvent(new MouseEvent("click",{view:t.view,bubbles:!0,cancelable:!0}))})}_waitForPendingClicks(){return new Promise(t=>{this._isClickPending?this._pendingClickFinished=t:t()})}_pendingClickStarted(){this._isClickPending=!0}_pendingClickFinished(){this._isClickPending=!1}_renameDOMAttribute(t,e,r){t.hasAttribute&&t.hasAttribute(e)&&(event.target.setAttribute(r,event.target.getAttribute(e)),event.target.removeAttribute(e))}_triggerListener(){this._removeUserInteractionListener(this),"loading"===document.readyState?document.addEventListener("DOMContentLoaded",this._loadEverythingNow.bind(this)):this._loadEverythingNow()}_preconnect3rdParties(){let t=[];document.querySelectorAll("script[type=rocketlazyloadscript][data-rocket-src]").forEach(e=>{let r=e.getAttribute("data-rocket-src");if(r&&0!==r.indexOf("data:")){0===r.indexOf("//")&&(r=location.protocol+r);try{let i=new URL(r).origin;i!==location.origin&&t.push({src:i,crossOrigin:e.crossOrigin||"module"===e.getAttribute("data-rocket-type")})}catch(n){}}}),t=[...new Map(t.map(t=>[JSON.stringify(t),t])).values()],this._batchInjectResourceHints(t,"preconnect")}async _loadEverythingNow(){this.lastBreath=Date.now(),this._delayEventListeners(),this._delayJQueryReady(this),this._handleDocumentWrite(),this._registerAllDelayedScripts(),this._preloadAllScripts(),await this._loadScriptsFromList(this.delayedScripts.normal),await this._loadScriptsFromList(this.delayedScripts.defer),await this._loadScriptsFromList(this.delayedScripts.async);try{await this._triggerDOMContentLoaded(),await this._pendingWebpackRequests(this),await this._triggerWindowLoad()}catch(t){console.error(t)}window.dispatchEvent(new Event("rocket-allScriptsLoaded")),this._waitForPendingClicks().then(()=>{this._replayClicks()}),this._emptyTrash()}_registerAllDelayedScripts(){document.querySelectorAll("script[type=rocketlazyloadscript]").forEach(t=>{t.hasAttribute("data-rocket-src")?t.hasAttribute("async")&&!1!==t.async?this.delayedScripts.async.push(t):t.hasAttribute("defer")&&!1!==t.defer||"module"===t.getAttribute("data-rocket-type")?this.delayedScripts.defer.push(t):this.delayedScripts.normal.push(t):this.delayedScripts.normal.push(t)})}async _transformScript(t){if(await this._littleBreath(),!0===t.noModule&&"noModule"in HTMLScriptElement.prototype){t.setAttribute("data-rocket-status","skipped");return}return new Promise(navigator.userAgent.indexOf("Firefox/")>0||""===navigator.vendor?e=>{let r=document.createElement("script");[...t.attributes].forEach(t=>{let e=t.nodeName;"type"!==e&&("data-rocket-type"===e&&(e="type"),"data-rocket-src"===e&&(e="src"),r.setAttribute(e,t.nodeValue))}),t.text&&(r.text=t.text),r.hasAttribute("src")?(r.addEventListener("load",e),r.addEventListener("error",e)):(r.text=t.text,e());try{t.parentNode.replaceChild(r,t)}catch(i){e()}}:e=>{function r(){t.setAttribute("data-rocket-status","failed"),e()}try{let i=t.getAttribute("data-rocket-type"),n=t.getAttribute("data-rocket-src");i?(t.type=i,t.removeAttribute("data-rocket-type")):t.removeAttribute("type"),t.addEventListener("load",function r(){t.setAttribute("data-rocket-status","executed"),e()}),t.addEventListener("error",r),n?(t.removeAttribute("data-rocket-src"),t.src=n):t.src="data:text/javascript;base64,"+window.btoa(unescape(encodeURIComponent(t.text)))}catch(s){r()}})}async _loadScriptsFromList(t){let e=t.shift();return e&&e.isConnected?(await this._transformScript(e),this._loadScriptsFromList(t)):Promise.resolve()}_preloadAllScripts(){this._batchInjectResourceHints([...this.delayedScripts.normal,...this.delayedScripts.defer,...this.delayedScripts.async],"preload")}_batchInjectResourceHints(t,e){var r=document.createDocumentFragment();t.forEach(t=>{let i=t.getAttribute&&t.getAttribute("data-rocket-src")||t.src;if(i){let n=document.createElement("link");n.href=i,n.rel=e,"preconnect"!==e&&(n.as="script"),t.getAttribute&&"module"===t.getAttribute("data-rocket-type")&&(n.crossOrigin=!0),t.crossOrigin&&(n.crossOrigin=t.crossOrigin),t.integrity&&(n.integrity=t.integrity),r.appendChild(n),this.trash.push(n)}}),document.head.appendChild(r)}_delayEventListeners(){let t={};function e(e,r){!function e(r){!t[r]&&(t[r]={originalFunctions:{add:r.addEventListener,remove:r.removeEventListener},eventsToRewrite:[]},r.addEventListener=function(){arguments[0]=i(arguments[0]),t[r].originalFunctions.add.apply(r,arguments)},r.removeEventListener=function(){arguments[0]=i(arguments[0]),t[r].originalFunctions.remove.apply(r,arguments)});function i(e){return t[r].eventsToRewrite.indexOf(e)>=0?"rocket-"+e:e}}(e),t[e].eventsToRewrite.push(r)}function r(t,e){let r=t[e];Object.defineProperty(t,e,{get:()=>r||function(){},set(i){t["rocket"+e]=r=i}})}e(document,"DOMContentLoaded"),e(window,"DOMContentLoaded"),e(window,"load"),e(window,"pageshow"),e(document,"readystatechange"),r(document,"onreadystatechange"),r(window,"onload"),r(window,"onpageshow")}_delayJQueryReady(t){let e;function r(t){return t.split(" ").map(t=>"load"===t||0===t.indexOf("load.")?"rocket-jquery-load":t).join(" ")}function i(i){if(i&&i.fn&&!t.allJQueries.includes(i)){i.fn.ready=i.fn.init.prototype.ready=function(e){return t.domReadyFired?e.bind(document)(i):document.addEventListener("rocket-DOMContentLoaded",()=>e.bind(document)(i)),i([])};let n=i.fn.on;i.fn.on=i.fn.init.prototype.on=function(){return this[0]===window&&("string"==typeof arguments[0]||arguments[0]instanceof String?arguments[0]=r(arguments[0]):"object"==typeof arguments[0]&&Object.keys(arguments[0]).forEach(t=>{let e=arguments[0][t];delete arguments[0][t],arguments[0][r(t)]=e})),n.apply(this,arguments),this},t.allJQueries.push(i)}e=i}i(window.jQuery),Object.defineProperty(window,"jQuery",{get:()=>e,set(t){i(t)}})}async _pendingWebpackRequests(t){let e=document.querySelector("script[data-webpack]");async function r(){return new Promise(t=>{e.addEventListener("load",t),e.addEventListener("error",t)})}e&&(await r(),await t._requestAnimFrame(),await t._pendingWebpackRequests(t))}async _triggerDOMContentLoaded(){this.domReadyFired=!0,await this._littleBreath(),document.dispatchEvent(new Event("rocket-DOMContentLoaded")),await this._littleBreath(),window.dispatchEvent(new Event("rocket-DOMContentLoaded")),await this._littleBreath(),document.dispatchEvent(new Event("rocket-readystatechange")),await this._littleBreath(),document.rocketonreadystatechange&&document.rocketonreadystatechange()}async _triggerWindowLoad(){await this._littleBreath(),window.dispatchEvent(new Event("rocket-load")),await this._littleBreath(),window.rocketonload&&window.rocketonload(),await this._littleBreath(),this.allJQueries.forEach(t=>t(window).trigger("rocket-jquery-load")),await this._littleBreath();let t=new Event("rocket-pageshow");t.persisted=this.persisted,window.dispatchEvent(t),await this._littleBreath(),window.rocketonpageshow&&window.rocketonpageshow({persisted:this.persisted})}_handleDocumentWrite(){let t=new Map;document.write=document.writeln=function(e){let r=document.currentScript;r||console.error("WPRocket unable to document.write this: "+e);let i=document.createRange(),n=r.parentElement,s=t.get(r);void 0===s&&(s=r.nextSibling,t.set(r,s));let a=document.createDocumentFragment();i.setStart(a,0),a.appendChild(i.createContextualFragment(e)),n.insertBefore(a,s)}}async _littleBreath(){Date.now()-this.lastBreath>45&&(await this._requestAnimFrame(),this.lastBreath=Date.now())}async _requestAnimFrame(){return document.hidden?new Promise(t=>setTimeout(t)):new Promise(t=>requestAnimationFrame(t))}_emptyTrash(){this.trash.forEach(t=>t.remove())}static run(){let t=new RocketLazyLoadScripts;t._addUserInteractionListener(t)}}RocketLazyLoadScripts.run();</script>
+	
+		<script id="cookieyes" type="text/javascript" nitro-exclude src="https://cdn-cookieyes.com/client_data/f29190ae4f34424b45245432/script.js"></script>
+<!-- Optimización para motores de búsqueda de Rank Math -  https://rankmath.com/ -->
+<title>Productos Destacados y Consejos Teresa - Jardinarium Garden Cornellà</title>
+<meta name="description" content="4,95€"/>
+<meta name="robots" content="index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>
+<link rel="canonical" href="https://jardinariumgarden.com/productos-destacados-y-consejos/" />
+<meta property="og:locale" content="es_ES" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Productos Destacados y Consejos Teresa - Jardinarium Garden Cornellà" />
+<meta property="og:description" content="4,95€" />
+<meta property="og:url" content="https://jardinariumgarden.com/productos-destacados-y-consejos/" />
+<meta property="og:site_name" content="Jardinarium Garden Cornellà" />
+<meta property="og:updated_time" content="2026-08-25T11:53:06+00:00" />
+<meta property="og:image" content="https://jardinariumgarden.com/wp-content/uploads/2026/08/Captura-de-pantalla-2026-08-25-103958.jpg" />
+<meta property="og:image:secure_url" content="https://jardinariumgarden.com/wp-content/uploads/2026/08/Captura-de-pantalla-2026-08-25-103958.jpg" />
+<meta property="og:image:width" content="533" />
+<meta property="og:image:height" content="297" />
+<meta property="og:image:alt" content="Productos Destacados y Consejos Teresa" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="article:published_time" content="2025-11-19T12:41:01+00:00" />
+<meta property="article:modified_time" content="2026-08-25T11:53:06+00:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Productos Destacados y Consejos Teresa - Jardinarium Garden Cornellà" />
+<meta name="twitter:description" content="4,95€" />
+<meta name="twitter:image" content="https://jardinariumgarden.com/wp-content/uploads/2026/08/Captura-de-pantalla-2026-08-25-103958.jpg" />
+<meta name="twitter:label1" content="Tiempo de lectura" />
+<meta name="twitter:data1" content="3 minutos" />
+<script type="application/ld+json" class="rank-math-schema">{"@context":"https://schema.org","@graph":[{"@type":["Organization","Person"],"@id":"https://jardinariumgarden.com/#person","name":"Jardinarium Garden Cornell\u00e0","url":"https://jardinariumgarden.com","logo":{"@type":"ImageObject","@id":"https://jardinariumgarden.com/#logo","url":"https://jardinariumgarden.com/wp-content/uploads/2025/07/cornella-150x150.png","contentUrl":"https://jardinariumgarden.com/wp-content/uploads/2025/07/cornella-150x150.png","caption":"Jardinarium Garden Cornell\u00e0","inLanguage":"es"},"image":{"@id":"https://jardinariumgarden.com/#logo"}},{"@type":"WebSite","@id":"https://jardinariumgarden.com/#website","url":"https://jardinariumgarden.com","name":"Jardinarium Garden Cornell\u00e0","publisher":{"@id":"https://jardinariumgarden.com/#person"},"inLanguage":"es"},{"@type":"ImageObject","@id":"https://jardinariumgarden.com/wp-content/uploads/2026/08/Captura-de-pantalla-2026-08-25-103958.jpg","url":"https://jardinariumgarden.com/wp-content/uploads/2026/08/Captura-de-pantalla-2026-08-25-103958.jpg","width":"533","height":"297","inLanguage":"es"},{"@type":"WebPage","@id":"https://jardinariumgarden.com/productos-destacados-y-consejos/#webpage","url":"https://jardinariumgarden.com/productos-destacados-y-consejos/","name":"Productos Destacados y Consejos Teresa - Jardinarium Garden Cornell\u00e0","datePublished":"2025-11-19T12:41:01+00:00","dateModified":"2026-08-25T11:53:06+00:00","isPartOf":{"@id":"https://jardinariumgarden.com/#website"},"primaryImageOfPage":{"@id":"https://jardinariumgarden.com/wp-content/uploads/2026/08/Captura-de-pantalla-2026-08-25-103958.jpg"},"inLanguage":"es"},{"@type":"Person","@id":"https://jardinariumgarden.com/author/gloriaeinnova-es/","name":"gloria@einnova.es","url":"https://jardinariumgarden.com/author/gloriaeinnova-es/","image":{"@type":"ImageObject","@id":"https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/img/default_avatar.jpg","url":"https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/img/default_avatar.jpg","caption":"gloria@einnova.es","inLanguage":"es"},"sameAs":["https://jardinariumgarden.com"]},{"@type":"Article","headline":"Productos Destacados y Consejos Teresa - Jardinarium Garden Cornell\u00e0","datePublished":"2025-11-19T12:41:01+00:00","dateModified":"2026-08-25T11:53:06+00:00","author":{"@id":"https://jardinariumgarden.com/author/gloriaeinnova-es/","name":"gloria@einnova.es"},"publisher":{"@id":"https://jardinariumgarden.com/#person"},"description":"4,95\u20ac","name":"Productos Destacados y Consejos Teresa - Jardinarium Garden Cornell\u00e0","@id":"https://jardinariumgarden.com/productos-destacados-y-consejos/#richSnippet","isPartOf":{"@id":"https://jardinariumgarden.com/productos-destacados-y-consejos/#webpage"},"image":{"@id":"https://jardinariumgarden.com/wp-content/uploads/2026/08/Captura-de-pantalla-2026-08-25-103958.jpg"},"inLanguage":"es","mainEntityOfPage":{"@id":"https://jardinariumgarden.com/productos-destacados-y-consejos/#webpage"}}]}</script>
+<!-- /Plugin Rank Math WordPress SEO -->
+
+<link rel='dns-prefetch' href='//www.googletagmanager.com' />
+<link rel="alternate" type="application/rss+xml" title="Jardinarium Garden Cornellà &raquo; Feed" href="https://jardinariumgarden.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Jardinarium Garden Cornellà &raquo; Feed de los comentarios" href="https://jardinariumgarden.com/comments/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://jardinariumgarden.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fjardinariumgarden.com%2Fproductos-destacados-y-consejos%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://jardinariumgarden.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fjardinariumgarden.com%2Fproductos-destacados-y-consejos%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link data-minify="1" rel='stylesheet' id='formidable-css' href='https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/formidable/css/formidableforms.css?ver=1795421483' media='all' />
+<link rel='stylesheet' id='menu-icons-extra-css' href='https://jardinariumgarden.com/wp-content/plugins/menu-icons/css/extra.min.css?ver=0.13.27' media='all' />
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<link data-minify="1" rel='stylesheet' id='cr-frontend-css-css' href='https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/customer-reviews-woocommerce/css/frontend.css?ver=1795421483' media='all' />
+<link data-minify="1" rel='stylesheet' id='cr-badges-css-css' href='https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/customer-reviews-woocommerce/css/badges.css?ver=1795421483' media='all' />
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:root { --wp--style--global--content-size: 800px;--wp--style--global--wide-size: 1200px; }:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.wp-site-blocks) > * { margin-block-start: 24px; margin-block-end: 0; }:where(.wp-site-blocks) > :first-child { margin-block-start: 0; }:where(.wp-site-blocks) > :last-child { margin-block-end: 0; }:root { --wp--style--block-gap: 24px; }:root :where(.is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.is-layout-flow) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.is-layout-constrained) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-flex){gap: 24px;}:root :where(.is-layout-grid){gap: 24px;}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:root :where(.wp-block-icon svg){width: 24px;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+:root :where(.wp-block-woocommerce-product-filter-chips-is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.wp-block-woocommerce-product-filter-chips-is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.wp-block-woocommerce-product-filter-chips-is-layout-flow) > *{margin-block-start: 0.5em;margin-block-end: 0;}:root :where(.wp-block-woocommerce-product-filter-chips-is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.wp-block-woocommerce-product-filter-chips-is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.wp-block-woocommerce-product-filter-chips-is-layout-constrained) > *{margin-block-start: 0.5em;margin-block-end: 0;}:root :where(.wp-block-woocommerce-product-filter-chips-is-layout-flex){gap: 0.5em;}:root :where(.wp-block-woocommerce-product-filter-chips-is-layout-grid){gap: 0.5em;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+<link data-minify="1" rel='stylesheet' id='jardinarium-css-css' href='https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/chatbot-jardinarium/assets/chatbot.css?ver=1795421483' media='all' />
+<link data-minify="1" rel='stylesheet' id='woocommerce-layout-css' href='https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=1795421483' media='all' />
+<link data-minify="1" rel='stylesheet' id='woocommerce-smallscreen-css' href='https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/woocommerce/assets/css/woocommerce-smallscreen.css?ver=1795421483' media='only screen and (max-width: 768px)' />
+<link data-minify="1" rel='stylesheet' id='woocommerce-general-css' href='https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/woocommerce/assets/css/woocommerce.css?ver=1795421483' media='all' />
+<style id="woocommerce-inline-inline-css">
+.woocommerce form .form-row .required { visibility: visible; }
+/*# sourceURL=woocommerce-inline-inline-css */
+</style>
+<link data-minify="1" rel='stylesheet' id='ea11y-skip-link-css' href='https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/pojo-accessibility/assets/build/skip-link.css?ver=1795421483' media='all' />
+<link data-minify="1" rel='stylesheet' id='hello-elementor-css' href='https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/themes/hello-elementor/assets/css/reset.css?ver=1795421483' media='all' />
+<link data-minify="1" rel='stylesheet' id='hello-elementor-theme-style-css' href='https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/themes/hello-elementor/assets/css/theme.css?ver=1795421483' media='all' />
+<link data-minify="1" rel='stylesheet' id='hello-elementor-header-footer-css' href='https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/themes/hello-elementor/assets/css/header-footer.css?ver=1795421483' media='all' />
+<link rel='stylesheet' id='elementor-frontend-css' href='https://jardinariumgarden.com/wp-content/uploads/elementor/css/custom-frontend.min.css?ver=1795421480' media='all' />
+<link rel='stylesheet' id='elementor-post-5-css' href='https://jardinariumgarden.com/wp-content/uploads/elementor/css/post-5.css?ver=1795421480' media='all' />
+<link rel='stylesheet' id='widget-heading-css' href='https://jardinariumgarden.com/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=4.4.1' media='all' />
+<link rel='stylesheet' id='e-popup-css' href='https://jardinariumgarden.com/wp-content/plugins/elementor-pro/assets/css/conditionals/popup.min.css?ver=4.4.1' media='all' />
+<link rel='stylesheet' id='elementor-post-1258-css' href='https://jardinariumgarden.com/wp-content/uploads/elementor/css/post-1258.css?ver=1795421480' media='all' />
+<link rel='stylesheet' id='widget-image-css' href='https://jardinariumgarden.com/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.4.1' media='all' />
+<link data-minify="1" rel='stylesheet' id='swiper-css' href='https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=1795421483' media='all' />
+<link rel='stylesheet' id='e-swiper-css' href='https://jardinariumgarden.com/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css?ver=4.4.1' media='all' />
+<link rel='stylesheet' id='widget-nested-carousel-css' href='https://jardinariumgarden.com/wp-content/plugins/elementor-pro/assets/css/widget-nested-carousel.min.css?ver=4.4.1' media='all' />
+<link rel='stylesheet' id='widget-video-css' href='https://jardinariumgarden.com/wp-content/plugins/elementor/assets/css/widget-video.min.css?ver=4.4.1' media='all' />
+<link rel='stylesheet' id='widget-menu-anchor-css' href='https://jardinariumgarden.com/wp-content/plugins/elementor/assets/css/widget-menu-anchor.min.css?ver=4.4.1' media='all' />
+<link rel='stylesheet' id='elementor-post-2358-css' href='https://jardinariumgarden.com/wp-content/uploads/elementor/css/post-2358.css?ver=1795421569' media='all' />
+<link rel='stylesheet' id='elementor-post-1209-css' href='https://jardinariumgarden.com/wp-content/uploads/elementor/css/post-1209.css?ver=1795421480' media='all' />
+<link rel='stylesheet' id='elementor-post-1205-css' href='https://jardinariumgarden.com/wp-content/uploads/elementor/css/post-1205.css?ver=1795421482' media='all' />
+<link rel='stylesheet' id='elementor-post-1200-css' href='https://jardinariumgarden.com/wp-content/uploads/elementor/css/post-1200.css?ver=1795421480' media='all' />
+<link rel='stylesheet' id='elementor-post-1196-css' href='https://jardinariumgarden.com/wp-content/uploads/elementor/css/post-1196.css?ver=1795421482' media='all' />
+<link rel='stylesheet' id='elementor-post-1190-css' href='https://jardinariumgarden.com/wp-content/uploads/elementor/css/post-1190.css?ver=1795421482' media='all' />
+<link rel='stylesheet' id='elementor-post-1163-css' href='https://jardinariumgarden.com/wp-content/uploads/elementor/css/post-1163.css?ver=1795421480' media='all' />
+<link rel='stylesheet' id='elementor-post-1151-css' href='https://jardinariumgarden.com/wp-content/uploads/elementor/css/post-1151.css?ver=1795421480' media='all' />
+<link rel='stylesheet' id='photoswipe-css' href='https://jardinariumgarden.com/wp-content/plugins/woocommerce/assets/css/photoswipe/photoswipe.min.css?ver=11.3.1' media='all' />
+<link rel='stylesheet' id='photoswipe-default-skin-css' href='https://jardinariumgarden.com/wp-content/plugins/woocommerce/assets/css/photoswipe/default-skin/default-skin.min.css?ver=11.3.1' media='all' />
+<link data-minify="1" rel='stylesheet' id='woobewoo-pf-frontend-4-css' href='https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/woo-product-filter/modules/woofilters/css/frontend-4/filter.css?ver=1795421483' media='all' />
+<link data-minify="1" rel='stylesheet' id='woobewoo-pf-frontend-4-conditions-css' href='https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/woo-product-filter/modules/conditions/css/frontend-4/conditions.css?ver=1795421483' media='all' />
+<link data-minify="1" rel='stylesheet' id='woobewoo-pf-measures-css' href='https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/woo-product-filter/modules/measures/css/frontend.measures.css?ver=1795421483' media='all' />
+<link data-minify="1" rel='stylesheet' id='woobewoo-pf-results-css' href='https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/woo-product-filter/modules/results/css/frontend.results.css?ver=1795421483' media='all' />
+<link data-minify="1" rel='stylesheet' id='woobewoo-pf-links-css' href='https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/woo-product-filter/modules/links/css/frontend.links.css?ver=1795421483' media='all' />
+<link rel='stylesheet' id='um_modal-css' href='https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/css/um-modal.min.css?ver=2.14.2' media='all' />
+<link rel='stylesheet' id='um_ui-css' href='https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/libs/jquery-ui/jquery-ui.min.css?ver=1.13.2' media='all' />
+<link rel='stylesheet' id='um_tipsy-css' href='https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/libs/tipsy/tipsy.min.css?ver=1.0.0a' media='all' />
+<link data-minify="1" rel='stylesheet' id='um_raty-css' href='https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/ultimate-member/assets/libs/raty/um-raty.min.css?ver=1795421484' media='all' />
+<link rel='stylesheet' id='select2-css' href='https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/libs/select2/select2.min.css?ver=4.0.13' media='all' />
+<link rel='stylesheet' id='um_fileupload-css' href='https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/css/um-fileupload.min.css?ver=2.14.2' media='all' />
+<link rel='stylesheet' id='um_confirm-css' href='https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/libs/um-confirm/um-confirm.min.css?ver=1.0' media='all' />
+<link rel='stylesheet' id='um_notice-css' href='https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/libs/um-notice/um-notice.min.css?ver=1.0' media='all' />
+<link rel='stylesheet' id='um_datetime-css' href='https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/libs/pickadate/default.min.css?ver=3.6.2' media='all' />
+<link rel='stylesheet' id='um_datetime_date-css' href='https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/libs/pickadate/default.date.min.css?ver=3.6.2' media='all' />
+<link rel='stylesheet' id='um_datetime_time-css' href='https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/libs/pickadate/default.time.min.css?ver=3.6.2' media='all' />
+<link data-minify="1" rel='stylesheet' id='um_fonticons_ii-css' href='https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/ultimate-member/assets/libs/legacy/fonticons/fonticons-ii.min.css?ver=1795421484' media='all' />
+<link data-minify="1" rel='stylesheet' id='um_fonticons_fa-css' href='https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/ultimate-member/assets/libs/legacy/fonticons/fonticons-fa.min.css?ver=1795421484' media='all' />
+<link data-minify="1" rel='stylesheet' id='um_fontawesome-css' href='https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/ultimate-member/assets/css/um-fontawesome.min.css?ver=1795421484' media='all' />
+<link rel='stylesheet' id='um_common-css' href='https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/css/common.min.css?ver=2.14.2' media='all' />
+<link rel='stylesheet' id='um_responsive-css' href='https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/css/um-responsive.min.css?ver=2.14.2' media='all' />
+<link rel='stylesheet' id='um_styles-css' href='https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/css/um-styles.min.css?ver=2.14.2' media='all' />
+<link rel='stylesheet' id='um_crop-css' href='https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/libs/cropper/cropper.min.css?ver=1.6.1' media='all' />
+<link rel='stylesheet' id='um_profile-css' href='https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/css/um-profile.min.css?ver=2.14.2' media='all' />
+<link rel='stylesheet' id='um_account-css' href='https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/css/um-account.min.css?ver=2.14.2' media='all' />
+<link rel='stylesheet' id='um_misc-css' href='https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/css/um-misc.min.css?ver=2.14.2' media='all' />
+<link rel='stylesheet' id='um_default_css-css' href='https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/css/um-old-default.min.css?ver=2.14.2' media='all' />
+<link data-minify="1" rel='stylesheet' id='elementor-gf-local-roboto-css' href='https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/uploads/elementor/google-fonts/css/roboto.css?ver=1795421484' media='all' />
+<link data-minify="1" rel='stylesheet' id='elementor-gf-local-quicksand-css' href='https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/uploads/elementor/google-fonts/css/quicksand.css?ver=1795421484' media='all' />
+<link data-minify="1" rel='stylesheet' id='elementor-gf-local-bodonimoda-css' href='https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/uploads/elementor/google-fonts/css/bodonimoda.css?ver=1795421484' media='all' />
+<script type="rocketlazyloadscript" id="jquery-core-js" data-rocket-src="https://jardinariumgarden.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" defer></script>
+<script type="rocketlazyloadscript" id="jquery-migrate-js" data-rocket-src="https://jardinariumgarden.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" defer></script>
+<script type="rocketlazyloadscript" data-wp-strategy="defer" id="wc-jquery-blockui-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.11.3.1" defer></script>
+<script id="wc-add-to-cart-js-extra">
+var wc_add_to_cart_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-ajax=%%endpoint%%","i18n_view_cart":"Ver carrito","cart_url":"https://jardinariumgarden.com/carrito/","is_cart":"","cart_redirect_after_add":"no"};
+//# sourceURL=wc-add-to-cart-js-extra
+</script>
+<script type="rocketlazyloadscript" data-wp-strategy="defer" defer id="wc-add-to-cart-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=11.3.1"></script>
+<script type="rocketlazyloadscript" data-wp-strategy="defer" id="wc-js-cookie-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.11.3.1" defer></script>
+<script type="rocketlazyloadscript" data-wp-strategy="defer" defer id="wc-photoswipe-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/woocommerce/assets/js/photoswipe/photoswipe.min.js?ver=4.1.1-wc.11.3.1"></script>
+<script type="rocketlazyloadscript" data-wp-strategy="defer" defer id="wc-photoswipe-ui-default-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/woocommerce/assets/js/photoswipe/photoswipe-ui-default.min.js?ver=4.1.1-wc.11.3.1"></script>
+
+<!-- Fragmento de código de la etiqueta de Google (gtag.js) añadida por Site Kit -->
+<!-- Fragmento de código de Google Analytics añadido por Site Kit -->
+<script type="rocketlazyloadscript" id="google_gtagjs-js" data-rocket-src="https://www.googletagmanager.com/gtag/js?id=GT-NCG8MC9K" async></script>
+<script type="rocketlazyloadscript" id="google_gtagjs-js-after">
+window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}
+gtag("set","linker",{"domains":["jardinariumgarden.com"]});
+gtag("js", new Date());
+gtag("set", "developer_id.dZTNiMT", true);
+gtag("config", "GT-NCG8MC9K");
+ window._googlesitekit = window._googlesitekit || {}; window._googlesitekit.throttledEvents = []; window._googlesitekit.gtagEvent = (name, data) => { var key = JSON.stringify( { name, data } ); if ( !! window._googlesitekit.throttledEvents[ key ] ) { return; } window._googlesitekit.throttledEvents[ key ] = true; setTimeout( () => { delete window._googlesitekit.throttledEvents[ key ]; }, 5 ); gtag( "event", name, { ...data, event_source: "site-kit", ...( data && data.user_data ? {"developer_id.dZjRkOT":true} : {} ) } ); }; 
+//# sourceURL=google_gtagjs-js-after
+</script>
+<script type="rocketlazyloadscript" id="um-gdpr-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/js/um-gdpr.min.js?ver=2.14.2" defer></script>
+<link rel="https://api.w.org/" href="https://jardinariumgarden.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://jardinariumgarden.com/wp-json/wp/v2/pages/2358" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://jardinariumgarden.com/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.1.5" />
+<link rel='shortlink' href='https://jardinariumgarden.com/?p=2358' />
+<meta name="generator" content="Site Kit by Google 1.192.0" /><meta name="ti-site-data" content="eyJyIjoiMTowITc6MSEzMDoyIiwibyI6Imh0dHBzOlwvXC9qYXJkaW5hcml1bWdhcmRlbi5jb20/dGktb25saW5lLXVzZXJzLWdvb2dsZT0xJmFtcDtwPSUyRnByb2R1Y3Rvcy1kZXN0YWNhZG9zLXktY29uc2Vqb3MlMkYmYW1wO193cG5vbmNlPWU1YjY3ZDAxYjYifQ==" />	<noscript><style>.woocommerce-product-gallery{ opacity: 1 !important; }</style></noscript>
+	<meta name="generator" content="Elementor 4.4.1; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap">
+			<style>
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+			</style>
+						<meta name="theme-color" content="#F9F9F9">
+			<link rel="icon" href="https://jardinariumgarden.com/wp-content/uploads/2025/07/cornella-copia-e1764670602634-100x100.png" sizes="32x32" />
+<link rel="icon" href="https://jardinariumgarden.com/wp-content/uploads/2025/07/cornella-copia-e1764670602634.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://jardinariumgarden.com/wp-content/uploads/2025/07/cornella-copia-e1764670602634.png" />
+<meta name="msapplication-TileImage" content="https://jardinariumgarden.com/wp-content/uploads/2025/07/cornella-copia-e1764670602634.png" />
+<noscript><style id="rocket-lazyload-nojs-css">.rll-youtube-player, [data-lazy-src]{display:none !important;}</style></noscript>	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" /></head>
+<body class="wp-singular page-template page-template-elementor_canvas page page-id-2358 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor theme-hello-elementor woocommerce-no-js ally-default hello-elementor-default elementor-default elementor-template-canvas elementor-kit-5 elementor-page elementor-page-2358">
+			<script type="rocketlazyloadscript">
+			const onSkipLinkClick = () => {
+				const htmlElement = document.querySelector('html');
+
+				htmlElement.style['scroll-behavior'] = 'smooth';
+
+				setTimeout( () => htmlElement.style['scroll-behavior'] = null, 1000 );
+			}
+			document.addEventListener("DOMContentLoaded", () => {
+				if (!document.querySelector('#content')) {
+					document.querySelector('.ea11y-skip-to-content-link').remove();
+				}
+			});
+		</script>
+		<nav aria-label="Saltar a la navegación del contenido">
+			<a class="ea11y-skip-to-content-link"
+				href="#content"
+				tabindex="-1"
+				onclick="onSkipLinkClick()"
+			>
+				Ir al contenido
+				<svg width="24" height="24" viewBox="0 0 24 24" fill="none" role="presentation">
+					<path d="M18 6V12C18 12.7956 17.6839 13.5587 17.1213 14.1213C16.5587 14.6839 15.7956 15 15 15H5M5 15L9 11M5 15L9 19"
+								stroke="black"
+								stroke-width="1.5"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+					/>
+				</svg>
+			</a>
+			<div class="ea11y-skip-to-content-backdrop"></div>
+		</nav>
+
+				<div data-elementor-type="wp-page" data-elementor-id="2358" class="elementor elementor-2358" data-elementor-post-type="page">
+				<div class="elementor-element elementor-element-5ae975e e-flex e-con-boxed e-con e-parent" data-id="5ae975e" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-cb3e95e elementor-widget elementor-widget-html" data-id="cb3e95e" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
+					<style>
+#ea11y-root, .jardinarium-fab, .cky-consent-container { display: none !important; }
+html, body { margin:0 !important; padding:0 !important; }
+</style>
+
+<script type="rocketlazyloadscript">
+(function () {
+  function el() { return document.getElementById('jard-frag'); }
+
+  function measure() {
+    const t = el();
+    if (!t) return 0;
+    const r = t.getBoundingClientRect();
+    return Math.ceil(r.height) + 2;
+  }
+
+  function send(tag, hOverride) {
+    const h = (typeof hOverride === 'number') ? hOverride : measure();
+    if (h <= 0) return;
+    parent.postMessage({ type: 'JARD_IFRAME_HEIGHT', height: h, tag }, '*');
+  }
+
+  function settle(tag, frames) {
+    let best = 0, i = 0;
+    const tick = () => {
+      const h = measure();
+      if (h > best) best = h;
+      i++;
+      if (i >= frames) { if (best > 0) send(tag, best); return; }
+      requestAnimationFrame(tick);
+    };
+    tick();
+  }
+
+  function start() {
+    // envíos rápidos + refinado
+    send('start-now');
+    settle('start-settle', 12);
+    setTimeout(() => settle('t400', 12), 400);
+    setTimeout(() => settle('t900', 12), 900);
+
+    // observar el bloque real
+    if (window.ResizeObserver) {
+      const ro = new ResizeObserver(() => settle('RO', 12));
+      ro.observe(el());
+    }
+
+    // ping desde el host
+    addEventListener('message', (e) => {
+      if (!e.data || e.data.type !== 'JARD_PING_HEIGHT') return;
+      settle('ping', 12);
+    });
+
+    // al cruzar breakpoints
+    let rt;
+    addEventListener('resize', () => {
+      clearTimeout(rt);
+      rt = setTimeout(() => settle('resize', 12), 120);
+    });
+  }
+
+  function boot() {
+    // esperar a que exista #jard-frag aunque se inyecte tarde
+    let tries = 0;
+    const timer = setInterval(() => {
+      tries++;
+      if (el()) { clearInterval(timer); start(); }
+      if (tries > 200) { clearInterval(timer); console.log('[REUTILIZABLE] No encuentro #jard-frag'); }
+    }, 50);
+  }
+
+  // ✅ Arranca siempre, aunque load ya haya pasado
+  if (document.readyState === 'complete' || document.readyState === 'interactive') {
+    boot();
+  } else {
+    addEventListener('DOMContentLoaded', boot);
+  }
+})();
+</script>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-28c85c2 e-flex e-con-boxed e-con e-parent" data-id="28c85c2" data-element_type="container" data-e-type="container" id="jard-frag">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-4de60a3 e-con-full e-flex e-con e-child" data-id="4de60a3" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+				<div class="elementor-element elementor-element-d1a25e1 elementor-widget elementor-widget-heading" data-id="d1a25e1" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">TU ESPACIO DE NATURALEZA E INSPIRACIÓN</h2>				</div>
+		<div class="elementor-element elementor-element-cd598aa e-grid e-con-full e-con e-child" data-id="cd598aa" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-c60df1b e-con-full e-flex e-con e-child" data-id="c60df1b" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+				<div class="elementor-element elementor-element-3558187 elementor-widget elementor-widget-image" data-id="3558187" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+																<a href="https://jardinarium.com/blog/strelitzia/" target="_blank" rel="noopener">
+							<img fetchpriority="high" decoding="async" width="533" height="297" src="https://jardinariumgarden.com/wp-content/uploads/2026/08/Captura-de-pantalla-2026-08-25-103958.jpg" class="attachment-full size-full wp-image-3255" alt="" srcset="https://jardinariumgarden.com/wp-content/uploads/2026/08/Captura-de-pantalla-2026-08-25-103958.jpg 533w, https://jardinariumgarden.com/wp-content/uploads/2026/08/Captura-de-pantalla-2026-08-25-103958-300x167.jpg 300w" sizes="(max-width: 533px) 100vw, 533px" />								</a>
+															</div>
+				<div class="elementor-element elementor-element-54e1454 elementor-widget elementor-widget-heading" data-id="54e1454" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default"><a href="https://jardinarium.com/blog/tareas-de-septiembre/" target="_blank" rel="noopener"> Septiembre, el mes donde vuelven las rutinas, y con ello, llegan nuevas tareas para tu jardín, terraza o huerto. Nuestros jardines y terrazas, han sufrido altas temperaturas y necesitan prepararse para la próxima estación...</a></h3>				</div>
+				</div>
+		<div class="elementor-element elementor-element-7f71083 e-con-full e-flex e-con e-child" data-id="7f71083" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+				<div class="elementor-element elementor-element-28d5e00 elementor-widget elementor-widget-image" data-id="28d5e00" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+																<a href="https://jardinarium.com/blog/regar-las-plantas-en-vacaciones/" target="_blank" rel="noopener">
+							<img decoding="async" width="641" height="456" src="https://jardinariumgarden.com/wp-content/uploads/2026/08/Captura-de-pantalla-2026-08-25-103839.jpg" class="attachment-full size-full wp-image-3256" alt="" srcset="https://jardinariumgarden.com/wp-content/uploads/2026/08/Captura-de-pantalla-2026-08-25-103839.jpg 641w, https://jardinariumgarden.com/wp-content/uploads/2026/08/Captura-de-pantalla-2026-08-25-103839-300x213.jpg 300w" sizes="(max-width: 641px) 100vw, 641px" />								</a>
+															</div>
+				<div class="elementor-element elementor-element-7dfb1a5 elementor-widget elementor-widget-heading" data-id="7dfb1a5" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default"><a href="https://jardinarium.com/blog/plantas-interior-para-el-otono/" target="_blank" rel="noopener">El otoño es una época del año en la que disfrutamos de la vuelta a casa después de las vacaciones. Es un momento en el que debemos prestar especial atención a nuestras plantas de interior...</a></h3>				</div>
+				</div>
+		<div class="elementor-element elementor-element-5300640 e-con-full e-flex e-con e-child" data-id="5300640" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+				<div class="elementor-element elementor-element-74f904b elementor-widget elementor-widget-image" data-id="74f904b" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+																<a href="https://jardinarium.com/blog/cactus-vs-crasas-cuales-son-las-diferencias/" target="_blank" rel="noopener">
+							<img decoding="async" width="624" height="426" src="https://jardinariumgarden.com/wp-content/uploads/2026/08/Captura-de-pantalla-2026-08-25-104102.jpg" class="attachment-full size-full wp-image-3257" alt="" srcset="https://jardinariumgarden.com/wp-content/uploads/2026/08/Captura-de-pantalla-2026-08-25-104102.jpg 624w, https://jardinariumgarden.com/wp-content/uploads/2026/08/Captura-de-pantalla-2026-08-25-104102-300x205.jpg 300w" sizes="(max-width: 624px) 100vw, 624px" />								</a>
+															</div>
+				<div class="elementor-element elementor-element-526b1ce elementor-widget elementor-widget-heading" data-id="526b1ce" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default"><a href="https://jardinarium.com/blog/en-octubre-que-no-falte-el-ciclamen/" target="_blank" rel="noopener">El ciclamen se encuentra entre las más bellas plantas de flor y es perfecta tanto para interior como para exterior. Esta planta generalmente florece en otoño e invierno...</a></h3>				</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-2523aa0 elementor-align-center elementor-widget elementor-widget-button" data-id="2523aa0" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+										<a class="elementor-button elementor-button-link elementor-size-sm" href="https://jardinarium.com/blog/" target="_blank" rel="noopener">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">VER MÁS...</span>
+					</span>
+					</a>
+								</div>
+				</div>
+		<div class="elementor-element elementor-element-5b05ba7 e-flex e-con-boxed e-con e-child" data-id="5b05ba7" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-368de3e elementor-widget elementor-widget-heading" data-id="368de3e" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">PRODUCTOS DESTACADOS</h2>				</div>
+				<div class="elementor-element elementor-element-d8f4190 elementor-arrows-position-outside elementor-pagination-type-bullets elementor-pagination-position-outside elementor-widget elementor-widget-n-carousel" data-id="d8f4190" data-element_type="widget" data-e-type="widget" data-settings="{&quot;carousel_items&quot;:[{&quot;slide_title&quot;:&quot;Slide #1&quot;,&quot;_id&quot;:&quot;0906971&quot;},{&quot;slide_title&quot;:&quot;Slide #1&quot;,&quot;_id&quot;:&quot;4749deb&quot;},{&quot;slide_title&quot;:&quot;huerto 1&quot;,&quot;_id&quot;:&quot;f5bd4a5&quot;},{&quot;slide_title&quot;:&quot;huerto 2&quot;,&quot;_id&quot;:&quot;8da4c06&quot;},{&quot;slide_title&quot;:&quot;huerto 3&quot;,&quot;_id&quot;:&quot;aedea41&quot;},{&quot;slide_title&quot;:&quot;huerto 4&quot;,&quot;_id&quot;:&quot;7cc93bc&quot;},{&quot;slide_title&quot;:&quot;huerto 5&quot;,&quot;_id&quot;:&quot;7d054a3&quot;},{&quot;slide_title&quot;:&quot;huerto 6&quot;,&quot;_id&quot;:&quot;1c56733&quot;},{&quot;slide_title&quot;:&quot;huerto 7&quot;,&quot;_id&quot;:&quot;ad9f280&quot;},{&quot;slide_title&quot;:&quot;huerto 8&quot;,&quot;_id&quot;:&quot;9969fa6&quot;},{&quot;slide_title&quot;:&quot;huerto 8&quot;,&quot;_id&quot;:&quot;d6df022&quot;},{&quot;slide_title&quot;:&quot;huerto 9&quot;,&quot;_id&quot;:&quot;e09abaf&quot;},{&quot;slide_title&quot;:&quot;huerto 10&quot;,&quot;_id&quot;:&quot;f9b096e&quot;},{&quot;slide_title&quot;:&quot;huerto 11&quot;,&quot;_id&quot;:&quot;fc08a6a&quot;},{&quot;slide_title&quot;:&quot;huerto 11&quot;,&quot;_id&quot;:&quot;99a8165&quot;}],&quot;slides_to_show&quot;:&quot;2&quot;,&quot;slides_to_scroll&quot;:&quot;1&quot;,&quot;slides_to_show_tablet&quot;:&quot;2&quot;,&quot;slides_to_show_mobile&quot;:&quot;1&quot;,&quot;autoplay&quot;:&quot;yes&quot;,&quot;autoplay_speed&quot;:5000,&quot;pause_on_hover&quot;:&quot;yes&quot;,&quot;pause_on_interaction&quot;:&quot;yes&quot;,&quot;infinite&quot;:&quot;yes&quot;,&quot;speed&quot;:500,&quot;offset_sides&quot;:&quot;none&quot;,&quot;arrows&quot;:&quot;yes&quot;,&quot;pagination&quot;:&quot;bullets&quot;,&quot;image_spacing_custom&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:10,&quot;sizes&quot;:[]},&quot;image_spacing_custom_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;image_spacing_custom_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="nested-carousel.default">
+							<div class="e-n-carousel swiper" role="region" aria-roledescription="carousel" aria-label="Carousel" dir="ltr">
+			<div class="swiper-wrapper" aria-live="off">
+										<div class="swiper-slide" data-slide="1" role="group" aria-roledescription="slide" aria-label="1 of 15">
+							<div class="elementor-element elementor-element-92c80e9 e-flex e-con-boxed e-con e-child" data-id="92c80e9" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-aa2c01c e-con-full e-flex e-con e-child" data-id="aa2c01c" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-4784b0f elementor-widget elementor-widget-image" data-id="4784b0f" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<picture loading="lazy" decoding="async" class="attachment-full size-full wp-image-2107">
+<source type="image/webp" srcset="https://jardinariumgarden.com/wp-content/uploads/2025/11/6.jpg.webp 2400w, https://jardinariumgarden.com/wp-content/uploads/2025/11/6-1200x600.jpg.webp 1200w, https://jardinariumgarden.com/wp-content/uploads/2025/11/6-300x150.jpg.webp 300w, https://jardinariumgarden.com/wp-content/uploads/2025/11/6-1024x512.jpg.webp 1024w, https://jardinariumgarden.com/wp-content/uploads/2025/11/6-768x384.jpg.webp 768w" sizes="(max-width: 2400px) 100vw, 2400px"/>
+<img loading="lazy" decoding="async" width="2400" height="1200" src="https://jardinariumgarden.com/wp-content/uploads/2025/11/6.jpg" alt="" srcset="https://jardinariumgarden.com/wp-content/uploads/2025/11/6.jpg 2400w, https://jardinariumgarden.com/wp-content/uploads/2025/11/6-1200x600.jpg 1200w, https://jardinariumgarden.com/wp-content/uploads/2025/11/6-300x150.jpg 300w, https://jardinariumgarden.com/wp-content/uploads/2025/11/6-1024x512.jpg 1024w, https://jardinariumgarden.com/wp-content/uploads/2025/11/6-768x384.jpg 768w" sizes="(max-width: 2400px) 100vw, 2400px"/>
+</picture>
+															</div>
+				<div class="elementor-element elementor-element-405f047 elementor-widget elementor-widget-text-editor" data-id="405f047" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>4,95€</p>								</div>
+				<div class="elementor-element elementor-element-38367fa elementor-widget elementor-widget-heading" data-id="38367fa" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h5 class="elementor-heading-title elementor-size-default">Abono JARDINARIUM flor, terrazas y patios
+<br><br>
+Envase de 1 litro</h5>				</div>
+				</div>
+					</div>
+				</div>
+								</div>
+											<div class="swiper-slide" data-slide="2" role="group" aria-roledescription="slide" aria-label="2 of 15">
+							<div class="elementor-element elementor-element-2b3861e e-flex e-con-boxed e-con e-child" data-id="2b3861e" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-a1faac2 e-con-full e-flex e-con e-child" data-id="a1faac2" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-a26b225 elementor-widget elementor-widget-image" data-id="a26b225" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<picture loading="lazy" decoding="async" class="attachment-full size-full wp-image-2106">
+<source type="image/webp" srcset="https://jardinariumgarden.com/wp-content/uploads/2025/11/5.jpg.webp 2400w, https://jardinariumgarden.com/wp-content/uploads/2025/11/5-300x150.jpg.webp 300w, https://jardinariumgarden.com/wp-content/uploads/2025/11/5-1024x512.jpg.webp 1024w, https://jardinariumgarden.com/wp-content/uploads/2025/11/5-768x384.jpg.webp 768w" sizes="(max-width: 2400px) 100vw, 2400px"/>
+<img loading="lazy" decoding="async" width="2400" height="1200" src="https://jardinariumgarden.com/wp-content/uploads/2025/11/5.jpg" alt="" srcset="https://jardinariumgarden.com/wp-content/uploads/2025/11/5.jpg 2400w, https://jardinariumgarden.com/wp-content/uploads/2025/11/5-1200x600.jpg 1200w, https://jardinariumgarden.com/wp-content/uploads/2025/11/5-300x150.jpg 300w, https://jardinariumgarden.com/wp-content/uploads/2025/11/5-1024x512.jpg 1024w, https://jardinariumgarden.com/wp-content/uploads/2025/11/5-768x384.jpg 768w" sizes="(max-width: 2400px) 100vw, 2400px"/>
+</picture>
+															</div>
+				<div class="elementor-element elementor-element-071494f elementor-widget elementor-widget-text-editor" data-id="071494f" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>6,95€</p>								</div>
+				<div class="elementor-element elementor-element-da9a27b elementor-widget elementor-widget-heading" data-id="da9a27b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h5 class="elementor-heading-title elementor-size-default">Abono JARDINARIUM césped y jardines 
+
+Envase de 2 Kg</h5>				</div>
+				</div>
+					</div>
+				</div>
+								</div>
+											<div class="swiper-slide" data-slide="3" role="group" aria-roledescription="slide" aria-label="3 of 15">
+							<div class="elementor-element elementor-element-b9dba60 e-flex e-con-boxed e-con e-child" data-id="b9dba60" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-eebaccc e-con-full e-flex e-con e-child" data-id="eebaccc" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-d0a6031 elementor-widget elementor-widget-image" data-id="d0a6031" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<picture loading="lazy" decoding="async" class="attachment-full size-full wp-image-3236">
+<source type="image/webp" srcset="https://jardinariumgarden.com/wp-content/uploads/2026/08/1.png.webp 1250w, https://jardinariumgarden.com/wp-content/uploads/2026/08/1-300x300.png.webp 300w, https://jardinariumgarden.com/wp-content/uploads/2026/08/1-1024x1024.png.webp 1024w, https://jardinariumgarden.com/wp-content/uploads/2026/08/1-150x150.png.webp 150w, https://jardinariumgarden.com/wp-content/uploads/2026/08/1-768x768.png.webp 768w, https://jardinariumgarden.com/wp-content/uploads/2026/08/1-1200x1200.png.webp 1200w, https://jardinariumgarden.com/wp-content/uploads/2026/08/1-100x100.png.webp 100w" sizes="(max-width: 1250px) 100vw, 1250px"/>
+<img loading="lazy" decoding="async" width="1250" height="1250" src="https://jardinariumgarden.com/wp-content/uploads/2026/08/1.png" alt="" srcset="https://jardinariumgarden.com/wp-content/uploads/2026/08/1.png 1250w, https://jardinariumgarden.com/wp-content/uploads/2026/08/1-300x300.png 300w, https://jardinariumgarden.com/wp-content/uploads/2026/08/1-1024x1024.png 1024w, https://jardinariumgarden.com/wp-content/uploads/2026/08/1-150x150.png 150w, https://jardinariumgarden.com/wp-content/uploads/2026/08/1-768x768.png 768w, https://jardinariumgarden.com/wp-content/uploads/2026/08/1-1200x1200.png 1200w, https://jardinariumgarden.com/wp-content/uploads/2026/08/1-100x100.png 100w" sizes="(max-width: 1250px) 100vw, 1250px"/>
+</picture>
+															</div>
+				<div class="elementor-element elementor-element-983566d elementor-widget elementor-widget-text-editor" data-id="983566d" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>4,95 €</p>								</div>
+				<div class="elementor-element elementor-element-d761fc1 elementor-widget elementor-widget-heading" data-id="d761fc1" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h5 class="elementor-heading-title elementor-size-default">COMPO. Fertilizante especialmente formulado para los ciclámenes. Potencia el crecimiento y la floración. 
+<br><br>
+Envase de 250 ml
+</h5>				</div>
+				</div>
+					</div>
+				</div>
+								</div>
+											<div class="swiper-slide" data-slide="4" role="group" aria-roledescription="slide" aria-label="4 of 15">
+							<div class="elementor-element elementor-element-5a0a27a e-flex e-con-boxed e-con e-child" data-id="5a0a27a" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-c860db0 e-con-full e-flex e-con e-child" data-id="c860db0" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-37ade00 elementor-widget elementor-widget-image" data-id="37ade00" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<picture loading="lazy" decoding="async" class="attachment-full size-full wp-image-3237">
+<source type="image/webp" srcset="https://jardinariumgarden.com/wp-content/uploads/2026/08/3.png.webp 1200w, https://jardinariumgarden.com/wp-content/uploads/2026/08/3-300x300.png.webp 300w, https://jardinariumgarden.com/wp-content/uploads/2026/08/3-1024x1024.png.webp 1024w, https://jardinariumgarden.com/wp-content/uploads/2026/08/3-150x150.png.webp 150w, https://jardinariumgarden.com/wp-content/uploads/2026/08/3-768x768.png.webp 768w, https://jardinariumgarden.com/wp-content/uploads/2026/08/3-100x100.png.webp 100w" sizes="(max-width: 1200px) 100vw, 1200px"/>
+<img loading="lazy" decoding="async" width="1200" height="1200" src="https://jardinariumgarden.com/wp-content/uploads/2026/08/3.png" alt="" srcset="https://jardinariumgarden.com/wp-content/uploads/2026/08/3.png 1200w, https://jardinariumgarden.com/wp-content/uploads/2026/08/3-300x300.png 300w, https://jardinariumgarden.com/wp-content/uploads/2026/08/3-1024x1024.png 1024w, https://jardinariumgarden.com/wp-content/uploads/2026/08/3-150x150.png 150w, https://jardinariumgarden.com/wp-content/uploads/2026/08/3-768x768.png 768w, https://jardinariumgarden.com/wp-content/uploads/2026/08/3-100x100.png 100w" sizes="(max-width: 1200px) 100vw, 1200px"/>
+</picture>
+															</div>
+				<div class="elementor-element elementor-element-baf2e44 elementor-widget elementor-widget-text-editor" data-id="baf2e44" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>9,99€</p>								</div>
+				<div class="elementor-element elementor-element-4d8d7b5 elementor-widget elementor-widget-heading" data-id="4d8d7b5" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h5 class="elementor-heading-title elementor-size-default">COMPO. Bio Granuplant. <br>Capa de drenaje para macetas y jardineras que evita el encharcamiento y la pudrición de las raíces.<br> <br>Envase de 6 litros
+</h5>				</div>
+				</div>
+					</div>
+				</div>
+								</div>
+											<div class="swiper-slide" data-slide="5" role="group" aria-roledescription="slide" aria-label="5 of 15">
+							<div class="elementor-element elementor-element-da38bdd e-flex e-con-boxed e-con e-child" data-id="da38bdd" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-2b230ad e-con-full e-flex e-con e-child" data-id="2b230ad" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-e843e92 elementor-widget elementor-widget-image" data-id="e843e92" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<picture loading="lazy" decoding="async" class="attachment-full size-full wp-image-3238">
+<source type="image/webp" srcset="https://jardinariumgarden.com/wp-content/uploads/2026/08/5.png.webp 1250w, https://jardinariumgarden.com/wp-content/uploads/2026/08/5-300x300.png.webp 300w, https://jardinariumgarden.com/wp-content/uploads/2026/08/5-1024x1024.png.webp 1024w, https://jardinariumgarden.com/wp-content/uploads/2026/08/5-150x150.png.webp 150w, https://jardinariumgarden.com/wp-content/uploads/2026/08/5-768x768.png.webp 768w, https://jardinariumgarden.com/wp-content/uploads/2026/08/5-1200x1200.png.webp 1200w, https://jardinariumgarden.com/wp-content/uploads/2026/08/5-100x100.png.webp 100w" sizes="(max-width: 1250px) 100vw, 1250px"/>
+<img loading="lazy" decoding="async" width="1250" height="1250" src="https://jardinariumgarden.com/wp-content/uploads/2026/08/5.png" alt="" srcset="https://jardinariumgarden.com/wp-content/uploads/2026/08/5.png 1250w, https://jardinariumgarden.com/wp-content/uploads/2026/08/5-300x300.png 300w, https://jardinariumgarden.com/wp-content/uploads/2026/08/5-1024x1024.png 1024w, https://jardinariumgarden.com/wp-content/uploads/2026/08/5-150x150.png 150w, https://jardinariumgarden.com/wp-content/uploads/2026/08/5-768x768.png 768w, https://jardinariumgarden.com/wp-content/uploads/2026/08/5-1200x1200.png 1200w, https://jardinariumgarden.com/wp-content/uploads/2026/08/5-100x100.png 100w" sizes="(max-width: 1250px) 100vw, 1250px"/>
+</picture>
+															</div>
+				<div class="elementor-element elementor-element-f2f53e7 elementor-widget elementor-widget-text-editor" data-id="f2f53e7" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>4,45€</p>								</div>
+				<div class="elementor-element elementor-element-ea150bb elementor-widget elementor-widget-heading" data-id="ea150bb" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h5 class="elementor-heading-title elementor-size-default">FLOWER. Substrato para plantas verdes. Contiene los nutrientes necesarios para el correcto enraizamiento y crecimiento de las plantas. <br><br>
+Envase de 10 litros</h5>				</div>
+				</div>
+					</div>
+				</div>
+								</div>
+											<div class="swiper-slide" data-slide="6" role="group" aria-roledescription="slide" aria-label="6 of 15">
+							<div class="elementor-element elementor-element-b60a88a e-flex e-con-boxed e-con e-child" data-id="b60a88a" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-3b6d8a4 e-con-full e-flex e-con e-child" data-id="3b6d8a4" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-402069a elementor-widget elementor-widget-image" data-id="402069a" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="1250" height="1250" src="https://jardinariumgarden.com/wp-content/uploads/2026/08/6.png" class="attachment-full size-full wp-image-3239" alt="" srcset="https://jardinariumgarden.com/wp-content/uploads/2026/08/6.png 1250w, https://jardinariumgarden.com/wp-content/uploads/2026/08/6-300x300.png 300w, https://jardinariumgarden.com/wp-content/uploads/2026/08/6-1024x1024.png 1024w, https://jardinariumgarden.com/wp-content/uploads/2026/08/6-150x150.png 150w, https://jardinariumgarden.com/wp-content/uploads/2026/08/6-768x768.png 768w, https://jardinariumgarden.com/wp-content/uploads/2026/08/6-1200x1200.png 1200w, https://jardinariumgarden.com/wp-content/uploads/2026/08/6-100x100.png 100w" sizes="(max-width: 1250px) 100vw, 1250px" />															</div>
+				<div class="elementor-element elementor-element-196dfbd elementor-widget elementor-widget-text-editor" data-id="196dfbd" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>6,49€</p>								</div>
+				<div class="elementor-element elementor-element-376dbec elementor-widget elementor-widget-heading" data-id="376dbec" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h5 class="elementor-heading-title elementor-size-default"><br>MASSÓ. Ferroplus corrige la clorosis férrica en plantas en maceta, logrando un verdor intenso y duradero. <br><br> Envase de 250 ml
+</h5>				</div>
+				</div>
+					</div>
+				</div>
+								</div>
+											<div class="swiper-slide" data-slide="7" role="group" aria-roledescription="slide" aria-label="7 of 15">
+							<div class="elementor-element elementor-element-1b021f6 e-flex e-con-boxed e-con e-child" data-id="1b021f6" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-adfadba e-con-full e-flex e-con e-child" data-id="adfadba" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-85c9a5d elementor-widget elementor-widget-image" data-id="85c9a5d" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="1250" height="1250" src="https://jardinariumgarden.com/wp-content/uploads/2026/08/8.png" class="attachment-full size-full wp-image-3240" alt="" srcset="https://jardinariumgarden.com/wp-content/uploads/2026/08/8.png 1250w, https://jardinariumgarden.com/wp-content/uploads/2026/08/8-300x300.png 300w, https://jardinariumgarden.com/wp-content/uploads/2026/08/8-1024x1024.png 1024w, https://jardinariumgarden.com/wp-content/uploads/2026/08/8-150x150.png 150w, https://jardinariumgarden.com/wp-content/uploads/2026/08/8-768x768.png 768w, https://jardinariumgarden.com/wp-content/uploads/2026/08/8-1200x1200.png 1200w, https://jardinariumgarden.com/wp-content/uploads/2026/08/8-100x100.png 100w" sizes="(max-width: 1250px) 100vw, 1250px" />															</div>
+				<div class="elementor-element elementor-element-26f2fa9 elementor-widget elementor-widget-text-editor" data-id="26f2fa9" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>10,99€</p>								</div>
+				<div class="elementor-element elementor-element-5b4ff58 elementor-widget elementor-widget-heading" data-id="5b4ff58" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h5 class="elementor-heading-title elementor-size-default">FLOWER. Fertilizante para plantas verdes. Favorece el crecimiento y la salud de tus plantas.<br><br>
+ Envase de 1 litro</h5>				</div>
+				</div>
+					</div>
+				</div>
+								</div>
+											<div class="swiper-slide" data-slide="8" role="group" aria-roledescription="slide" aria-label="8 of 15">
+							<div class="elementor-element elementor-element-3f03c99 e-flex e-con-boxed e-con e-child" data-id="3f03c99" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-dcfa3c9 e-con-full e-flex e-con e-child" data-id="dcfa3c9" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-a02c620 elementor-widget elementor-widget-image" data-id="a02c620" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+												<figure class="wp-caption">
+										<img loading="lazy" decoding="async" width="1250" height="1250" src="https://jardinariumgarden.com/wp-content/uploads/2026/08/2026_CAMPANA-OTONO.png" class="attachment-full size-full wp-image-3241" alt="" srcset="https://jardinariumgarden.com/wp-content/uploads/2026/08/2026_CAMPANA-OTONO.png 1250w, https://jardinariumgarden.com/wp-content/uploads/2026/08/2026_CAMPANA-OTONO-300x300.png 300w, https://jardinariumgarden.com/wp-content/uploads/2026/08/2026_CAMPANA-OTONO-1024x1024.png 1024w, https://jardinariumgarden.com/wp-content/uploads/2026/08/2026_CAMPANA-OTONO-150x150.png 150w, https://jardinariumgarden.com/wp-content/uploads/2026/08/2026_CAMPANA-OTONO-768x768.png 768w, https://jardinariumgarden.com/wp-content/uploads/2026/08/2026_CAMPANA-OTONO-1200x1200.png 1200w, https://jardinariumgarden.com/wp-content/uploads/2026/08/2026_CAMPANA-OTONO-100x100.png 100w" sizes="(max-width: 1250px) 100vw, 1250px" />											<figcaption class="widget-image-caption wp-caption-text"></figcaption>
+										</figure>
+									</div>
+				<div class="elementor-element elementor-element-3c20f10 elementor-widget elementor-widget-text-editor" data-id="3c20f10" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>3,99€</p>								</div>
+				<div class="elementor-element elementor-element-0a436c5 elementor-widget elementor-widget-heading" data-id="0a436c5" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h5 class="elementor-heading-title elementor-size-default">FLOWER. Fertilizante para plantas verdes en forma de clavos. Cómodos y fáciles de aplicar.
+<br><br>
+Envase de 20 unidades</h5>				</div>
+				</div>
+					</div>
+				</div>
+								</div>
+											<div class="swiper-slide" data-slide="9" role="group" aria-roledescription="slide" aria-label="9 of 15">
+							<div class="elementor-element elementor-element-f9d157a e-flex e-con-boxed e-con e-child" data-id="f9d157a" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-fd77551 e-con-full e-flex e-con e-child" data-id="fd77551" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-f6867e2 elementor-widget elementor-widget-image" data-id="f6867e2" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="1250" height="1250" src="https://jardinariumgarden.com/wp-content/uploads/2026/08/9.png" class="attachment-full size-full wp-image-3242" alt="" srcset="https://jardinariumgarden.com/wp-content/uploads/2026/08/9.png 1250w, https://jardinariumgarden.com/wp-content/uploads/2026/08/9-300x300.png 300w, https://jardinariumgarden.com/wp-content/uploads/2026/08/9-1024x1024.png 1024w, https://jardinariumgarden.com/wp-content/uploads/2026/08/9-150x150.png 150w, https://jardinariumgarden.com/wp-content/uploads/2026/08/9-768x768.png 768w, https://jardinariumgarden.com/wp-content/uploads/2026/08/9-1200x1200.png 1200w, https://jardinariumgarden.com/wp-content/uploads/2026/08/9-100x100.png 100w" sizes="(max-width: 1250px) 100vw, 1250px" />															</div>
+				<div class="elementor-element elementor-element-ea7519e elementor-widget elementor-widget-text-editor" data-id="ea7519e" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>9,95€</p>								</div>
+				<div class="elementor-element elementor-element-cc47ce7 elementor-widget elementor-widget-heading" data-id="cc47ce7" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h5 class="elementor-heading-title elementor-size-default"><br> FLOWER. Vitcomplex es un multicorrector de carencias y deficiencias de las plantas.<br>El sistema más eficaz anti-mosquitos.<br><br>Envase de 100ml</h5>				</div>
+				</div>
+					</div>
+				</div>
+								</div>
+											<div class="swiper-slide" data-slide="10" role="group" aria-roledescription="slide" aria-label="10 of 15">
+							<div class="elementor-element elementor-element-430b6ee e-flex e-con-boxed e-con e-child" data-id="430b6ee" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-61cd3d0 e-con-full e-flex e-con e-child" data-id="61cd3d0" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-05e3a82 elementor-widget elementor-widget-image" data-id="05e3a82" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="1250" height="1250" src="https://jardinariumgarden.com/wp-content/uploads/2026/08/10.png" class="attachment-full size-full wp-image-3243" alt="" srcset="https://jardinariumgarden.com/wp-content/uploads/2026/08/10.png 1250w, https://jardinariumgarden.com/wp-content/uploads/2026/08/10-300x300.png 300w, https://jardinariumgarden.com/wp-content/uploads/2026/08/10-1024x1024.png 1024w, https://jardinariumgarden.com/wp-content/uploads/2026/08/10-150x150.png 150w, https://jardinariumgarden.com/wp-content/uploads/2026/08/10-768x768.png 768w, https://jardinariumgarden.com/wp-content/uploads/2026/08/10-1200x1200.png 1200w, https://jardinariumgarden.com/wp-content/uploads/2026/08/10-100x100.png 100w" sizes="(max-width: 1250px) 100vw, 1250px" />															</div>
+				<div class="elementor-element elementor-element-dd2d019 elementor-widget elementor-widget-text-editor" data-id="dd2d019" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>7,49€</p>								</div>
+				<div class="elementor-element elementor-element-70f8aaf elementor-widget elementor-widget-heading" data-id="70f8aaf" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h5 class="elementor-heading-title elementor-size-default">MASSÓ. Fertilizante líquido específico para plantas acidófilas. Favorece el crecimiento y la floración<br>	<br>Envase de 1 litro
+</h5>				</div>
+				</div>
+					</div>
+				</div>
+								</div>
+											<div class="swiper-slide" data-slide="11" role="group" aria-roledescription="slide" aria-label="11 of 15">
+							<div class="elementor-element elementor-element-37662ed e-flex e-con-boxed e-con e-child" data-id="37662ed" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-a1b04fe e-con-full e-flex e-con e-child" data-id="a1b04fe" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-dd3836a elementor-widget elementor-widget-image" data-id="dd3836a" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="1250" height="1250" src="https://jardinariumgarden.com/wp-content/uploads/2026/08/11.png" class="attachment-full size-full wp-image-3244" alt="" srcset="https://jardinariumgarden.com/wp-content/uploads/2026/08/11.png 1250w, https://jardinariumgarden.com/wp-content/uploads/2026/08/11-300x300.png 300w, https://jardinariumgarden.com/wp-content/uploads/2026/08/11-1024x1024.png 1024w, https://jardinariumgarden.com/wp-content/uploads/2026/08/11-150x150.png 150w, https://jardinariumgarden.com/wp-content/uploads/2026/08/11-768x768.png 768w, https://jardinariumgarden.com/wp-content/uploads/2026/08/11-1200x1200.png 1200w, https://jardinariumgarden.com/wp-content/uploads/2026/08/11-100x100.png 100w" sizes="(max-width: 1250px) 100vw, 1250px" />															</div>
+				<div class="elementor-element elementor-element-dbade84 elementor-widget elementor-widget-text-editor" data-id="dbade84" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>8,49€</p>								</div>
+				<div class="elementor-element elementor-element-8276790 elementor-widget elementor-widget-heading" data-id="8276790" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h5 class="elementor-heading-title elementor-size-default">MASSÓ. Abono ECO universal, ideal para la huerta y los frutales. También adecuada para todo tipo de árboles y plantas ornamentales.
+<br><br>Envase de 800g</h5>				</div>
+				</div>
+					</div>
+				</div>
+								</div>
+											<div class="swiper-slide" data-slide="12" role="group" aria-roledescription="slide" aria-label="12 of 15">
+							<div class="elementor-element elementor-element-5af598a e-flex e-con-boxed e-con e-child" data-id="5af598a" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-7d8d877 e-con-full e-flex e-con e-child" data-id="7d8d877" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-93706f2 elementor-widget elementor-widget-image" data-id="93706f2" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="1250" height="1250" src="https://jardinariumgarden.com/wp-content/uploads/2026/08/12.png" class="attachment-full size-full wp-image-3245" alt="" srcset="https://jardinariumgarden.com/wp-content/uploads/2026/08/12.png 1250w, https://jardinariumgarden.com/wp-content/uploads/2026/08/12-300x300.png 300w, https://jardinariumgarden.com/wp-content/uploads/2026/08/12-1024x1024.png 1024w, https://jardinariumgarden.com/wp-content/uploads/2026/08/12-150x150.png 150w, https://jardinariumgarden.com/wp-content/uploads/2026/08/12-768x768.png 768w, https://jardinariumgarden.com/wp-content/uploads/2026/08/12-1200x1200.png 1200w, https://jardinariumgarden.com/wp-content/uploads/2026/08/12-100x100.png 100w" sizes="(max-width: 1250px) 100vw, 1250px" />															</div>
+				<div class="elementor-element elementor-element-966dc90 elementor-widget elementor-widget-text-editor" data-id="966dc90" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>8,49€</p>								</div>
+				<div class="elementor-element elementor-element-c4de2e9 elementor-widget elementor-widget-heading" data-id="c4de2e9" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h5 class="elementor-heading-title elementor-size-default">MASSÓ. Abono ECO específico para arbustos de flor, rosales... Favorece una floración abundante y duradera.<br><br>Envase de 800g
+</h5>				</div>
+				</div>
+					</div>
+				</div>
+								</div>
+											<div class="swiper-slide" data-slide="13" role="group" aria-roledescription="slide" aria-label="13 of 15">
+							<div class="elementor-element elementor-element-2744ecd e-flex e-con-boxed e-con e-child" data-id="2744ecd" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-9883484 e-con-full e-flex e-con e-child" data-id="9883484" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-6c7ebc0 elementor-widget elementor-widget-image" data-id="6c7ebc0" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="1250" height="1250" src="https://jardinariumgarden.com/wp-content/uploads/2026/08/13.png" class="attachment-full size-full wp-image-3246" alt="" srcset="https://jardinariumgarden.com/wp-content/uploads/2026/08/13.png 1250w, https://jardinariumgarden.com/wp-content/uploads/2026/08/13-300x300.png 300w, https://jardinariumgarden.com/wp-content/uploads/2026/08/13-1024x1024.png 1024w, https://jardinariumgarden.com/wp-content/uploads/2026/08/13-150x150.png 150w, https://jardinariumgarden.com/wp-content/uploads/2026/08/13-768x768.png 768w, https://jardinariumgarden.com/wp-content/uploads/2026/08/13-1200x1200.png 1200w, https://jardinariumgarden.com/wp-content/uploads/2026/08/13-100x100.png 100w" sizes="(max-width: 1250px) 100vw, 1250px" />															</div>
+				<div class="elementor-element elementor-element-9708408 elementor-widget elementor-widget-text-editor" data-id="9708408" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>8,49€</p>								</div>
+				<div class="elementor-element elementor-element-f91a31a elementor-widget elementor-widget-heading" data-id="f91a31a" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h5 class="elementor-heading-title elementor-size-default">MASSÓ. Abono ECO específico para plantas acidófilas. Mantienen el PH ideal para el desarrollo y crecimiento de estas plantas.<br><br>Envase de 800g</h5>				</div>
+				</div>
+					</div>
+				</div>
+								</div>
+											<div class="swiper-slide" data-slide="14" role="group" aria-roledescription="slide" aria-label="14 of 15">
+							<div class="elementor-element elementor-element-12cef7b e-flex e-con-boxed e-con e-child" data-id="12cef7b" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-25de8a0 e-con-full e-flex e-con e-child" data-id="25de8a0" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-b44e9d4 elementor-widget elementor-widget-image" data-id="b44e9d4" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="1250" height="1250" src="https://jardinariumgarden.com/wp-content/uploads/2026/08/2.png" class="attachment-full size-full wp-image-3247" alt="" srcset="https://jardinariumgarden.com/wp-content/uploads/2026/08/2.png 1250w, https://jardinariumgarden.com/wp-content/uploads/2026/08/2-300x300.png 300w, https://jardinariumgarden.com/wp-content/uploads/2026/08/2-1024x1024.png 1024w, https://jardinariumgarden.com/wp-content/uploads/2026/08/2-150x150.png 150w, https://jardinariumgarden.com/wp-content/uploads/2026/08/2-768x768.png 768w, https://jardinariumgarden.com/wp-content/uploads/2026/08/2-1200x1200.png 1200w, https://jardinariumgarden.com/wp-content/uploads/2026/08/2-100x100.png 100w" sizes="(max-width: 1250px) 100vw, 1250px" />															</div>
+				<div class="elementor-element elementor-element-d91c569 elementor-widget elementor-widget-text-editor" data-id="d91c569" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>46,45€</p>								</div>
+				<div class="elementor-element elementor-element-fbc07fb elementor-widget elementor-widget-heading" data-id="fbc07fb" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h5 class="elementor-heading-title elementor-size-default">GARDENA. Set de corta setos + tijeras de podar
+Ideal para podar árboles y arbustos. mangos ergonómicos y acabados de gran calidad</h5>				</div>
+				</div>
+					</div>
+				</div>
+								</div>
+											<div class="swiper-slide" data-slide="15" role="group" aria-roledescription="slide" aria-label="15 of 15">
+							<div class="elementor-element elementor-element-4f9800a e-flex e-con-boxed e-con e-child" data-id="4f9800a" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-3fc4ab3 e-con-full e-flex e-con e-child" data-id="3fc4ab3" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-e58a4b1 elementor-widget elementor-widget-image" data-id="e58a4b1" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="1100" height="1100" src="https://jardinariumgarden.com/wp-content/uploads/2026/08/4.png" class="attachment-full size-full wp-image-3248" alt="" srcset="https://jardinariumgarden.com/wp-content/uploads/2026/08/4.png 1100w, https://jardinariumgarden.com/wp-content/uploads/2026/08/4-300x300.png 300w, https://jardinariumgarden.com/wp-content/uploads/2026/08/4-1024x1024.png 1024w, https://jardinariumgarden.com/wp-content/uploads/2026/08/4-150x150.png 150w, https://jardinariumgarden.com/wp-content/uploads/2026/08/4-768x768.png 768w, https://jardinariumgarden.com/wp-content/uploads/2026/08/4-100x100.png 100w" sizes="(max-width: 1100px) 100vw, 1100px" />															</div>
+				<div class="elementor-element elementor-element-8d93438 elementor-widget elementor-widget-text-editor" data-id="8d93438" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Desde 13,95 € /unidad</p>								</div>
+				<div class="elementor-element elementor-element-4b0366b elementor-widget elementor-widget-heading" data-id="4b0366b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h5 class="elementor-heading-title elementor-size-default">Tijeras de Poda JARDINOR. Una tijera de mano específica para cada tarea
+</h5>				</div>
+				</div>
+					</div>
+				</div>
+								</div>
+								</div>
+		</div>
+					<div class="elementor-swiper-button elementor-swiper-button-prev" role="button" tabindex="0" aria-label="Anterior">
+				<svg aria-hidden="true" class="e-font-icon-svg e-eicon-chevron-left" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M646 125C629 125 613 133 604 142L308 442C296 454 292 471 292 487 292 504 296 521 308 533L604 854C617 867 629 875 646 875 663 875 679 871 692 858 704 846 713 829 713 812 713 796 708 779 692 767L438 487 692 225C700 217 708 204 708 187 708 171 704 154 692 142 675 129 663 125 646 125Z"></path></svg>			</div>
+			<div class="elementor-swiper-button elementor-swiper-button-next" role="button" tabindex="0" aria-label="Siguiente">
+				<svg aria-hidden="true" class="e-font-icon-svg e-eicon-chevron-right" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M696 533C708 521 713 504 713 487 713 471 708 454 696 446L400 146C388 133 375 125 354 125 338 125 325 129 313 142 300 154 292 171 292 187 292 204 296 221 308 233L563 492 304 771C292 783 288 800 288 817 288 833 296 850 308 863 321 871 338 875 354 875 371 875 388 867 400 854L696 533Z"></path></svg>			</div>
+					<div class="swiper-pagination"></div>
+						</div>
+				<div class="elementor-element elementor-element-67bac1d elementor-widget elementor-widget-image" data-id="67bac1d" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="2400" height="1200" src="https://jardinariumgarden.com/wp-content/uploads/2025/12/BANNER-NUESTRA-MARCA.png" class="attachment-full size-full wp-image-2449" alt="" srcset="https://jardinariumgarden.com/wp-content/uploads/2025/12/BANNER-NUESTRA-MARCA.png 2400w, https://jardinariumgarden.com/wp-content/uploads/2025/12/BANNER-NUESTRA-MARCA-300x150.png 300w, https://jardinariumgarden.com/wp-content/uploads/2025/12/BANNER-NUESTRA-MARCA-1024x512.png 1024w, https://jardinariumgarden.com/wp-content/uploads/2025/12/BANNER-NUESTRA-MARCA-768x384.png 768w, https://jardinariumgarden.com/wp-content/uploads/2025/12/BANNER-NUESTRA-MARCA-1536x768.png 1536w, https://jardinariumgarden.com/wp-content/uploads/2025/12/BANNER-NUESTRA-MARCA-2048x1024.png 2048w, https://jardinariumgarden.com/wp-content/uploads/2025/12/BANNER-NUESTRA-MARCA-1200x600.png 1200w" sizes="(max-width: 2400px) 100vw, 2400px" />															</div>
+				<div class="elementor-element elementor-element-c4b6256 elementor-widget elementor-widget-image" data-id="c4b6256" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="2400" height="1200" src="https://jardinariumgarden.com/wp-content/uploads/2025/12/BANNER-ABONO-JARDINARIUM.png" class="attachment-full size-full wp-image-2452" alt="" srcset="https://jardinariumgarden.com/wp-content/uploads/2025/12/BANNER-ABONO-JARDINARIUM.png 2400w, https://jardinariumgarden.com/wp-content/uploads/2025/12/BANNER-ABONO-JARDINARIUM-300x150.png 300w, https://jardinariumgarden.com/wp-content/uploads/2025/12/BANNER-ABONO-JARDINARIUM-1024x512.png 1024w, https://jardinariumgarden.com/wp-content/uploads/2025/12/BANNER-ABONO-JARDINARIUM-768x384.png 768w, https://jardinariumgarden.com/wp-content/uploads/2025/12/BANNER-ABONO-JARDINARIUM-1536x768.png 1536w, https://jardinariumgarden.com/wp-content/uploads/2025/12/BANNER-ABONO-JARDINARIUM-2048x1024.png 2048w, https://jardinariumgarden.com/wp-content/uploads/2025/12/BANNER-ABONO-JARDINARIUM-1200x600.png 1200w" sizes="(max-width: 2400px) 100vw, 2400px" />															</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-7678058 e-flex e-con-boxed e-con e-child" data-id="7678058" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-578c46e elementor-widget elementor-widget-heading" data-id="578c46e" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">¡IDEAS, TRUCOS Y CONSEJOS!</h2>				</div>
+		<div class="elementor-element elementor-element-1b1f567 e-con-full e-flex e-con e-child" data-id="1b1f567" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-83304b9 e-con-full e-flex e-con e-child" data-id="83304b9" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-2f20576 elementor-widget elementor-widget-video" data-id="2f20576" data-element_type="widget" data-e-type="widget" data-settings="{&quot;youtube_url&quot;:&quot;https:\/\/www.youtube.com\/shorts\/QcYM2MWE27c&quot;,&quot;show_image_overlay&quot;:&quot;yes&quot;,&quot;image_overlay&quot;:{&quot;url&quot;:&quot;https:\/\/jardinariumgarden.com\/wp-content\/uploads\/2025\/07\/rocalla.jpg&quot;,&quot;id&quot;:93,&quot;size&quot;:&quot;&quot;,&quot;alt&quot;:&quot;&quot;,&quot;source&quot;:&quot;library&quot;},&quot;video_type&quot;:&quot;youtube&quot;,&quot;controls&quot;:&quot;yes&quot;}" data-widget_type="video.default">
+							<div class="elementor-wrapper elementor-open-inline">
+			<div class="elementor-video"></div>				<div class="elementor-custom-embed-image-overlay" style="background-image: url(https://jardinariumgarden.com/wp-content/uploads/2025/07/rocalla.jpg);">
+																<div class="elementor-custom-embed-play" role="button" aria-label="Reproducir vídeo" tabindex="0">
+							<svg aria-hidden="true" class="e-font-icon-svg e-eicon-play" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M838 162C746 71 633 25 500 25 371 25 258 71 163 162 71 254 25 367 25 500 25 633 71 746 163 837 254 929 367 979 500 979 633 979 746 933 838 837 929 746 975 633 975 500 975 367 929 254 838 162M808 192C892 279 933 379 933 500 933 621 892 725 808 808 725 892 621 938 500 938 379 938 279 896 196 808 113 725 67 621 67 500 67 379 108 279 196 192 279 108 383 62 500 62 621 62 721 108 808 192M438 392V642L642 517 438 392Z"></path></svg>						</div>
+									</div>
+					</div>
+						</div>
+				</div>
+		<div class="elementor-element elementor-element-0d69c74 e-con-full e-flex e-con e-child" data-id="0d69c74" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-3cf7703 elementor-widget elementor-widget-text-editor" data-id="3cf7703" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p><strong>En nuestro espacio Vídeos Tutoriales de </strong><strong>Jardinarium, hemos recopilado los mejores vídeos </strong><strong>para que aprendas y disfrutes de la jardinería y </strong><strong>decoración. </strong></p><p><strong>¡No te los pierdas!</strong></p><p><strong>Aprende a hacer una bonita cesta con platas colgantes, o </strong><strong>una mini rocalla con cactus, cómo plantar geranios&#8230; y </strong><strong>¡mucho más!</strong></p>								</div>
+				<div class="elementor-element elementor-element-520212c elementor-hidden-mobile elementor-widget elementor-widget-menu-anchor" data-id="520212c" data-element_type="widget" data-e-type="widget" data-widget_type="menu-anchor.default">
+							<div class="elementor-menu-anchor" id="donde-estamos"></div>
+						</div>
+		<div class="elementor-element elementor-element-2200be9 e-con-full e-flex e-con e-child" data-id="2200be9" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-6ba9003 elementor-view-default elementor-widget elementor-widget-icon" data-id="6ba9003" data-element_type="widget" data-e-type="widget" data-widget_type="icon.default">
+							<div class="elementor-icon-wrapper">
+			<a class="elementor-icon" href="/videos-tutoriales/">
+			<svg xmlns="http://www.w3.org/2000/svg" id="Capa_1" viewBox="0 0 109.73 109.73"><circle cx="54.86" cy="54.86" r="54.86" fill="#00643e"></circle><path d="M89.43,56.93c.06-.09.1-.18.15-.28.07-.12.14-.24.19-.37.05-.12.08-.24.11-.36.03-.11.08-.22.1-.33.04-.22.07-.45.07-.68,0-.02,0-.03,0-.05s0-.03,0-.05c0-.23-.02-.46-.07-.68-.02-.11-.07-.22-.1-.33-.04-.12-.06-.25-.11-.36-.05-.13-.12-.24-.19-.36-.05-.09-.09-.19-.15-.28-.14-.2-.29-.4-.47-.57h0s-28.27-28.27-28.27-28.27c-1.46-1.46-3.82-1.46-5.28,0-1.46,1.46-1.46,3.82,0,5.28l21.9,21.9H23.4c-2.06,0-3.73,1.67-3.73,3.73s1.67,3.73,3.73,3.73h53.91l-21.9,21.9c-1.46,1.46-1.46,3.82,0,5.28.73.73,1.68,1.09,2.64,1.09s1.91-.36,2.64-1.09l28.27-28.27c.17-.17.33-.37.47-.57Z" fill="#fff"></path></svg>			</a>
+		</div>
+						</div>
+				<div class="elementor-element elementor-element-df059d2 elementor-widget-mobile__width-initial elementor-widget elementor-widget-heading" data-id="df059d2" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default"><a href="/videos-tutoriales/">¡QUIERO VERLOS!</a></h3>				</div>
+				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-38d6391 e-con-full e-flex e-con e-child" data-id="38d6391" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-465a1d4 elementor-widget elementor-widget-image" data-id="465a1d4" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="1200" height="500" src="https://jardinariumgarden.com/wp-content/uploads/2025/12/BANNER-PROMO.png" class="attachment-full size-full wp-image-2450" alt="" srcset="https://jardinariumgarden.com/wp-content/uploads/2025/12/BANNER-PROMO.png 1200w, https://jardinariumgarden.com/wp-content/uploads/2025/12/BANNER-PROMO-300x125.png 300w, https://jardinariumgarden.com/wp-content/uploads/2025/12/BANNER-PROMO-1024x427.png 1024w, https://jardinariumgarden.com/wp-content/uploads/2025/12/BANNER-PROMO-768x320.png 768w" sizes="(max-width: 1200px) 100vw, 1200px" />															</div>
+				<div class="elementor-element elementor-element-da32af4 elementor-widget elementor-widget-image" data-id="da32af4" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="1200" height="500" src="https://jardinariumgarden.com/wp-content/uploads/2025/12/BANNER-HERRAMIENTAS.png" class="attachment-full size-full wp-image-2451" alt="" srcset="https://jardinariumgarden.com/wp-content/uploads/2025/12/BANNER-HERRAMIENTAS.png 1200w, https://jardinariumgarden.com/wp-content/uploads/2025/12/BANNER-HERRAMIENTAS-300x125.png 300w, https://jardinariumgarden.com/wp-content/uploads/2025/12/BANNER-HERRAMIENTAS-1024x427.png 1024w, https://jardinariumgarden.com/wp-content/uploads/2025/12/BANNER-HERRAMIENTAS-768x320.png 768w" sizes="(max-width: 1200px) 100vw, 1200px" />															</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+				</div>
+		
+<div id="um_upload_single" style="display:none;"></div>
+
+<div id="um_view_photo" style="display:none;">
+	<a href="javascript:void(0);" data-action="um_remove_modal" class="um-modal-close" aria-label="Cerrar la vista emergente de la foto">
+		<i class="um-faicon-times"></i>
+	</a>
+
+	<div class="um-modal-body photo">
+		<div class="um-modal-photo"></div>
+	</div>
+</div>
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/hello-elementor/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<div id="jardinarium-chatbot" class="jardinarium-chatbot" aria-hidden="true"></div>			<script type="rocketlazyloadscript">
+				const registerAllyAction = () => {
+					if ( ! window?.ElementorProFrontendConfig || ! window?.elementorFrontend?.utils?.urlActions ) {
+						return;
+					}
+
+					elementorFrontend.utils.urlActions.addAction( 'allyWidget:open', () => {
+						if (window?.ea11yWidget?.widget?.open) {
+							return window.ea11yWidget.widget.isOpen()
+								? window.ea11yWidget.widget.close()
+								: window.ea11yWidget.widget.open();
+						}
+					} );
+				};
+
+				const waitingLimit = 30;
+				let retryCounter = 0;
+
+				const waitForElementorPro = () => {
+					return new Promise( ( resolve ) => {
+						const intervalId = setInterval( () => {
+							if ( retryCounter === waitingLimit ) {
+								resolve( null );
+							}
+
+							retryCounter++;
+
+							if ( window.elementorFrontend && window?.elementorFrontend?.utils?.urlActions ) {
+								clearInterval( intervalId );
+								resolve( window.elementorFrontend );
+							}
+								}, 100 ); // Check every 100 milliseconds for availability of elementorFrontend
+					});
+				};
+
+				waitForElementorPro().then( () => { registerAllyAction(); });
+			</script>
+					<div data-elementor-type="popup" data-elementor-id="1258" class="elementor elementor-1258 elementor-location-popup" data-elementor-settings="{&quot;a11y_navigation&quot;:&quot;yes&quot;,&quot;triggers&quot;:[],&quot;timing&quot;:[]}" data-elementor-post-type="elementor_library">
+			<div class="elementor-element elementor-element-0eb7e17 e-flex e-con-boxed e-con e-parent" data-id="0eb7e17" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-fe0bcc4 e-con-full e-flex e-con e-child" data-id="fe0bcc4" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-cadeb46 e-con-full e-flex e-con e-child" data-id="cadeb46" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+				</div>
+		<div class="elementor-element elementor-element-fc6b172 e-con-full e-flex e-con e-child" data-id="fc6b172" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-d3d5a6d elementor-widget elementor-widget-heading" data-id="d3d5a6d" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">SOLICITUD DE ADHESIÓN AL CLUB JARDINARIUM</h2>				</div>
+				<div class="elementor-element elementor-element-763892a elementor-widget elementor-widget-text-editor" data-id="763892a" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Rellena los siguientes campos (obligatorios) con tus datos personales.</p><p><strong>Empieza a disfrutar desde el primer día:</strong> con tu primera compra comenzarás a acumular puntos y ventajas exclusivas.</p>								</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-4e1aaf6 elementor-widget elementor-widget-shortcode" data-id="4e1aaf6" data-element_type="widget" data-e-type="widget" data-widget_type="shortcode.default">
+							<div class="elementor-shortcode">
+<div class="um um-register um-1214">
+	<div class="um-form" data-mode="register">
+		<form method="post" action="">
+			<div class="um-row _um_row_1 " style="margin: 0 0 30px 0;"><div class="um-col-121"><div  id="um_field_1214_first_name" class="um-field um-field-text  um-field-first_name um-field-text um-field-type_text" data-key="first_name"><div class="um-field-label"><label for="first_name-1214">Nombre y apellidos</label><div class="um-clear"></div></div><div class="um-field-area"><input  autocomplete="off" class="um-form-field valid not-required " type="text" name="first_name-1214" id="first_name-1214" value="" placeholder="" data-validate="" data-key="first_name"  aria-invalid="false" />
+
+						</div></div><div  id="um_field_1214_NIF" class="um-field um-field-text  um-field-NIF um-field-text um-field-type_text" data-key="NIF"><div class="um-field-label"><label for="NIF-1214">NIF<span class="um-req" title="Obligatorio">*</span></label><div class="um-clear"></div></div><div class="um-field-area"><input  autocomplete="off" class="um-form-field valid " type="text" name="NIF-1214" id="NIF-1214" value="" placeholder="" data-validate="" data-key="NIF"  aria-invalid="false" />
+
+						</div></div><div  id="um_field_1214_last_name" class="um-field um-field-text  um-field-last_name um-field-text um-field-type_text" data-key="last_name"><div class="um-field-label"><label for="last_name-1214">Calle o vía</label><div class="um-clear"></div></div><div class="um-field-area"><input  autocomplete="off" class="um-form-field valid not-required " type="text" name="last_name-1214" id="last_name-1214" value="" placeholder="" data-validate="" data-key="last_name"  aria-invalid="false" />
+
+						</div></div><div  id="um_field_1214_Numero_" class="um-field um-field-text  um-field-Numero_ um-field-text um-field-type_text" data-key="Numero_"><div class="um-field-label"><label for="Numero_-1214">Número, escalera, piso, puerta</label><div class="um-clear"></div></div><div class="um-field-area"><input  autocomplete="off" class="um-form-field valid not-required " type="text" name="Numero_-1214" id="Numero_-1214" value="" placeholder="" data-validate="" data-key="Numero_"  aria-invalid="false" />
+
+						</div></div><div  id="um_field_1214_Poblacion" class="um-field um-field-text  um-field-Poblacion um-field-text um-field-type_text" data-key="Poblacion"><div class="um-field-label"><label for="Poblacion-1214">Población</label><div class="um-clear"></div></div><div class="um-field-area"><input  autocomplete="off" class="um-form-field valid not-required " type="text" name="Poblacion-1214" id="Poblacion-1214" value="" placeholder="" data-validate="" data-key="Poblacion"  aria-invalid="false" />
+
+						</div></div><div  id="um_field_1214_Codigo_postal" class="um-field um-field-tel  um-field-Codigo_postal um-field-tel um-field-type_tel" data-key="Codigo_postal"><div class="um-field-label"><label for="Codigo_postal-1214">Código postal</label><div class="um-clear"></div></div><div class="um-field-area"><input  autocomplete="off" class="um-form-field valid not-required " type="tel" name="Codigo_postal-1214" id="Codigo_postal-1214" value="" placeholder="" data-validate="" data-key="Codigo_postal"  aria-invalid="false" />
+
+						</div></div><div  id="um_field_1214_mobile_number" class="um-field um-field-tel  um-field-mobile_number um-field-tel um-field-type_tel" data-key="mobile_number"><div class="um-field-label"><label for="mobile_number-1214">Teléfono<span class="um-req" title="Obligatorio">*</span></label><div class="um-clear"></div></div><div class="um-field-area"><input  autocomplete="off" class="um-form-field valid " type="tel" name="mobile_number-1214" id="mobile_number-1214" value="" placeholder="" data-validate="phone_number" data-key="mobile_number"  aria-invalid="false" />
+
+						</div></div></div><div class="um-col-122"><div  id="um_field_1214_user_email" class="um-field um-field-text  um-field-user_email um-field-text um-field-type_text" data-key="user_email"><div class="um-field-label"><label for="user_email-1214">Correo electrónico</label><div class="um-clear"></div></div><div class="um-field-area"><input  autocomplete="off" class="um-form-field valid not-required " type="text" name="user_email-1214" id="user_email-1214" value="" placeholder="" data-validate="unique_email" data-key="user_email"  aria-invalid="false" />
+
+						</div></div><div  id="um_field_1214_Bases" class="um-field um-field-checkbox  um-field-Bases um-field-checkbox um-field-type_checkbox" data-key="Bases"  aria-invalid="false" ><div class="um-field-label"><label for="Bases-1214">He leído y acepto las Bases y Condiciones<span class="um-req" title="Obligatorio">*</span></label><div class="um-clear"></div></div><div class="um-field-area"><label class="um-field-checkbox  um-field-half  um-field-radio-state-disabled"><input   type="checkbox" name="Bases[]" value="He leído y acepto las Bases y Condiciones"  /><span class="um-field-checkbox-state"><i class="um-icon-android-checkbox-outline-blank"></i></span><span class="um-field-checkbox-option">He leído y acepto las Bases y Condiciones</span></label><div class="um-clear"></div></div></div><div  id="um_field_1214_Privacidad" class="um-field um-field-checkbox  um-field-Privacidad um-field-checkbox um-field-type_checkbox" data-key="Privacidad"  aria-invalid="false" ><div class="um-field-label"><label for="Privacidad-1214">He leído y acepto la Política de Privacidad<span class="um-req" title="Obligatorio">*</span></label><div class="um-clear"></div></div><div class="um-field-area"><label class="um-field-checkbox  um-field-half  um-field-radio-state-disabled"><input   type="checkbox" name="Privacidad[]" value="He leído y acepto la Política de Privacidad en https://jardinariumgarden.com/politica-de-privacidad/"  /><span class="um-field-checkbox-state"><i class="um-icon-android-checkbox-outline-blank"></i></span><span class="um-field-checkbox-option">He leído y acepto la Política de Privacidad en https://jardinariumgarden.com/politica-de-privacidad/</span></label><div class="um-clear"></div></div></div></div><div class="um-clear"></div></div>	<input type="hidden" name="form_id" id="form_id_1214" value="1214" />
+		<p class="um_request_name">
+		<label for="um_request_1214">Only fill in if you are not human</label>
+		<input type="hidden" name="um_request" id="um_request_1214" class="input" value="" size="25" autocomplete="off" />
+	</p>
+	<input type="hidden" id="_wpnonce" name="_wpnonce" value="4170fd5972" /><input type="hidden" name="_wp_http_referer" value="/productos-destacados-y-consejos/" />
+	<div class="um-col-alt">
+
+		
+			<div class="um-center">
+				<input type="submit" value="Enviar solicitud" class="um-button" id="um-submit-btn" />
+			</div>
+
+		
+		<div class="um-clear"></div>
+
+	</div>
+
+			</form>
+	</div>
+</div>
+<style>
+			.um-1214.um {
+			max-width: 1500px;
+		}
+		</style>
+</div>
+						</div>
+					</div>
+				</div>
+				</div>
+				<div data-elementor-type="popup" data-elementor-id="1209" class="elementor elementor-1209 elementor-location-popup" data-elementor-settings="{&quot;a11y_navigation&quot;:&quot;yes&quot;,&quot;triggers&quot;:[],&quot;timing&quot;:[]}" data-elementor-post-type="elementor_library">
+			<div class="elementor-element elementor-element-0f2850b e-flex e-con-boxed e-con e-parent" data-id="0f2850b" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-0357600 elementor-widget__width-initial elementor-widget-mobile__width-inherit elementor-widget elementor-widget-heading" data-id="0357600" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h4 class="elementor-heading-title elementor-size-default">Introduce tu usuario y contraseña</h4>				</div>
+				<div class="elementor-element elementor-element-48b4c97 elementor-widget__width-inherit elementor-widget elementor-widget-shortcode" data-id="48b4c97" data-element_type="widget" data-e-type="widget" data-widget_type="shortcode.default">
+							<div class="elementor-shortcode">
+<div class="um um-login um-1215">
+	<div class="um-form">
+		<form method="post" action="" autocomplete="off">
+			<div class="um-row _um_row_1 " style="margin: 0 0 30px 0;"><div class="um-col-1"><div  id="um_field_1215_username" class="um-field um-field-text  um-field-username um-field-text um-field-type_text" data-key="username"><div class="um-field-label"><label for="username-1215">Correo electrónico:<span class="um-req" title="Obligatorio">*</span></label><div class="um-clear"></div></div><div class="um-field-area"><input  autocomplete="off" class="um-form-field valid " type="text" name="username-1215" id="username-1215" value="" placeholder="" data-validate="" data-key="username"  aria-invalid="false" />
+
+						</div></div><div  id="um_field_1215_user_password" class="um-field um-field-password  um-field-user_password um-field-password um-field-type_password" data-key="user_password"><div class="um-field-label"><label for="user_password-1215">Contraseña<span class="um-req" title="Obligatorio">*</span></label><div class="um-clear"></div></div><div class="um-field-area"><input class="um-form-field valid " type="password" name="user_password-1215" id="user_password-1215" value="" placeholder="" data-validate="" data-key="user_password"  aria-invalid="false" />
+
+							</div></div></div></div>	<input type="hidden" name="form_id" id="form_id_1215" value="1215" />
+		<p class="um_request_name">
+		<label for="um_request_1215">Only fill in if you are not human</label>
+		<input type="hidden" name="um_request" id="um_request_1215" class="input" value="" size="25" autocomplete="off" />
+	</p>
+	<input type="hidden" id="_wpnonce" name="_wpnonce" value="9528b2f72f" /><input type="hidden" name="_wp_http_referer" value="/productos-destacados-y-consejos/" />
+	<div class="um-col-alt">
+
+		
+			<div class="um-center">
+				<input type="submit" value="Entrar" class="um-button" id="um-submit-btn" />
+			</div>
+
+		
+		<div class="um-clear"></div>
+
+	</div>
+
+	
+	<div class="um-col-alt-b">
+		<a href="https://jardinariumgarden.com/password-reset/" class="um-link-alt">
+			¿Has olvidado tu contraseña?		</a>
+	</div>
+
+			</form>
+	</div>
+</div>
+</div>
+						</div>
+				<div class="elementor-element elementor-element-1f14437 elementor-widget-mobile__width-inherit elementor-widget elementor-widget-heading" data-id="1f14437" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h4 class="elementor-heading-title elementor-size-default">¿Todavía no eres socio del CLUB Jardinarium?...</h4>				</div>
+				<div class="elementor-element elementor-element-225d634 elementor-widget elementor-widget-button" data-id="225d634" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+										<a class="elementor-button elementor-button-link elementor-size-sm" href="#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjEyNTgiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Apúntate</span>
+					</span>
+					</a>
+								</div>
+				<div class="elementor-element elementor-element-84905b4 elementor-widget__width-initial elementor-widget-mobile__width-inherit elementor-widget elementor-widget-heading" data-id="84905b4" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default">Tendrás ventajas y descuentos
+en cualquier centro Jardinarium</h3>				</div>
+					</div>
+				</div>
+				</div>
+				<div data-elementor-type="popup" data-elementor-id="1205" class="elementor elementor-1205 elementor-location-popup" data-elementor-settings="{&quot;a11y_navigation&quot;:&quot;yes&quot;,&quot;triggers&quot;:[],&quot;timing&quot;:[]}" data-elementor-post-type="elementor_library">
+			<div class="elementor-element elementor-element-7975f2c e-flex e-con-boxed e-con e-parent" data-id="7975f2c" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-3b4de85 elementor-widget elementor-widget-heading" data-id="3b4de85" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Genial</h2>				</div>
+				<div class="elementor-element elementor-element-50844d6 elementor-widget elementor-widget-heading" data-id="50844d6" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default">¡Tu petición se ha recibido
+correctamente y te esperamos!</h3>				</div>
+				<div class="elementor-element elementor-element-cd64013 elementor-widget elementor-widget-heading" data-id="cd64013" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default">Recibirás un correo con la confimación
+de tu asistencia al taller.<br>
+Si quieres que te enviemos
+información sobre próximos talleres,
+clica aquí</h3>				</div>
+					</div>
+				</div>
+				</div>
+				<div data-elementor-type="popup" data-elementor-id="1200" class="elementor elementor-1200 elementor-location-popup" data-elementor-settings="{&quot;a11y_navigation&quot;:&quot;yes&quot;,&quot;triggers&quot;:[],&quot;timing&quot;:[]}" data-elementor-post-type="elementor_library">
+			<div class="elementor-element elementor-element-911f490 e-flex e-con-boxed e-con e-parent" data-id="911f490" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-825c06e elementor-widget elementor-widget-heading" data-id="825c06e" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">NUEVO CATÁLOGO MOBILIARIO EXTERIOR</h2>				</div>
+				<div class="elementor-element elementor-element-1856531 elementor-widget elementor-widget-button" data-id="1856531" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+										<a class="elementor-button elementor-button-link elementor-size-sm" href="https://jardinariumgarden.com/wp-content/uploads/2025/10/catalogo25_muebles_jardinarium.pdf">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">¡Descárgalo!</span>
+					</span>
+					</a>
+								</div>
+					</div>
+				</div>
+				</div>
+				<div data-elementor-type="popup" data-elementor-id="1196" class="elementor elementor-1196 elementor-location-popup" data-elementor-settings="{&quot;a11y_navigation&quot;:&quot;yes&quot;,&quot;triggers&quot;:[],&quot;timing&quot;:[]}" data-elementor-post-type="elementor_library">
+			<div class="elementor-element elementor-element-424401a e-flex e-con-boxed e-con e-parent" data-id="424401a" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-5dcee63 elementor-widget elementor-widget-heading" data-id="5dcee63" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">GENIAL</h2>				</div>
+				<div class="elementor-element elementor-element-4be326a elementor-widget elementor-widget-heading" data-id="4be326a" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default">¡Ya puedes disfrutar de las ventajas
+de ser del Club Jardinarium!</h3>				</div>
+					</div>
+				</div>
+				</div>
+				<div data-elementor-type="popup" data-elementor-id="1190" class="elementor elementor-1190 elementor-location-popup" data-elementor-settings="{&quot;a11y_navigation&quot;:&quot;yes&quot;,&quot;triggers&quot;:[],&quot;timing&quot;:[]}" data-elementor-post-type="elementor_library">
+			<div class="elementor-element elementor-element-0260cd7 e-flex e-con-boxed e-con e-parent" data-id="0260cd7" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-ff229a0 elementor-widget elementor-widget-heading" data-id="ff229a0" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">GENIAL</h2>				</div>
+				<div class="elementor-element elementor-element-ed12470 elementor-widget elementor-widget-heading" data-id="ed12470" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default">¡Ya estás suscrito correctamente a
+nuestro newsletter!</h3>				</div>
+					</div>
+				</div>
+				</div>
+				<div data-elementor-type="popup" data-elementor-id="1163" class="elementor elementor-1163 elementor-location-popup" data-elementor-settings="{&quot;triggers&quot;:[],&quot;timing&quot;:[]}" data-elementor-post-type="elementor_library">
+			<div class="elementor-element elementor-element-357a948 e-flex e-con-boxed e-con e-parent" data-id="357a948" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-19ec576 e-con-full e-flex e-con e-child" data-id="19ec576" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+				<div class="elementor-element elementor-element-122e287 elementor-widget elementor-widget-heading" data-id="122e287" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">CLUB</h2>				</div>
+				<div class="elementor-element elementor-element-18b7071 elementor-widget__width-initial elementor-widget elementor-widget-image" data-id="18b7071" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img width="346" height="346" src="https://jardinariumgarden.com/wp-content/uploads/2025/09/logo_jardinarium-nobackground-e1758277587289.png" class="attachment-full size-full wp-image-1168" alt="" srcset="https://jardinariumgarden.com/wp-content/uploads/2025/09/logo_jardinarium-nobackground-e1758277587289.png 346w, https://jardinariumgarden.com/wp-content/uploads/2025/09/logo_jardinarium-nobackground-e1758277587289-100x100.png 100w, https://jardinariumgarden.com/wp-content/uploads/2025/09/logo_jardinarium-nobackground-e1758277587289-300x300.png 300w, https://jardinariumgarden.com/wp-content/uploads/2025/09/logo_jardinarium-nobackground-e1758277587289-150x150.png 150w" sizes="(max-width: 346px) 100vw, 346px" />															</div>
+				</div>
+		<div class="elementor-element elementor-element-aa81e13 e-con-full e-flex e-con e-child" data-id="aa81e13" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+		<div class="elementor-element elementor-element-fcbc14e e-con-full e-flex e-con e-child" data-id="fcbc14e" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-8cc543b elementor-widget elementor-widget-heading" data-id="8cc543b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">APÚNTATE</h2>				</div>
+				<div class="elementor-element elementor-element-fd56431 elementor-widget elementor-widget-heading" data-id="fd56431" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default">y tendrás ventajas y descuentos en cualquier centro Jardinarium</h3>				</div>
+				<div class="elementor-element elementor-element-aa8c4c9 elementor-widget elementor-widget-text-editor" data-id="aa8c4c9" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p><strong><span style="text-decoration: underline;"><a href="#">Bases y condiciones</a></span></strong></p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-ebacd6a elementor-align-center elementor-widget elementor-widget-button" data-id="ebacd6a" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+										<a class="elementor-button elementor-button-link elementor-size-sm" href="#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjEyNTgiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Quiero ser miembro</span>
+					</span>
+					</a>
+								</div>
+				</div>
+					</div>
+				</div>
+				</div>
+				<div data-elementor-type="popup" data-elementor-id="1151" class="elementor elementor-1151 elementor-location-popup" data-elementor-settings="{&quot;triggers&quot;:[],&quot;timing&quot;:[]}" data-elementor-post-type="elementor_library">
+			<div class="elementor-element elementor-element-3105eb1 e-flex e-con-boxed e-con e-parent" data-id="3105eb1" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-e088605 e-con-full e-flex e-con e-child" data-id="e088605" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+				<div class="elementor-element elementor-element-7ef958c elementor-widget elementor-widget-heading" data-id="7ef958c" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">NEWSLETTER</h2>				</div>
+				<div class="elementor-element elementor-element-2f8f956 elementor-widget elementor-widget-heading" data-id="2f8f956" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">JARDINARIUM<i> &amp;inspiration&amp;news</i></h2>				</div>
+				</div>
+		<div class="elementor-element elementor-element-e46329d e-con-full e-flex e-con e-child" data-id="e46329d" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+		<div class="elementor-element elementor-element-0a14bbc e-con-full e-flex e-con e-child" data-id="0a14bbc" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-715e10a elementor-widget elementor-widget-heading" data-id="715e10a" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">ÚNETE</h2>				</div>
+				<div class="elementor-element elementor-element-dc946dd elementor-widget elementor-widget-heading" data-id="dc946dd" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default">y recibirás las novedades, trucos prácticas y tendencias en jardinería y decoración</h3>				</div>
+				</div>
+				<div class="elementor-element elementor-element-73715e3 elementor-widget__width-inherit elementor-widget elementor-widget-formidable" data-id="73715e3" data-element_type="widget" data-e-type="widget" data-widget_type="formidable.default">
+				<div class="elementor-widget-container">
+					<div class="frm_forms  with_frm_style frm_style_estilo-de-formidable" id="frm_form_4_container" data-token="6e07c0ec2ccfa7d5db078a4d41e05b0a">
+<form enctype="multipart/form-data" method="post" class="frm-show-form  frm_js_validate  frm_ajax_submit " id="form_newsletter2" data-frm-error-config="{&quot;includeAlertRole&quot;:false,&quot;focusFirstError&quot;:false,&quot;focusErrorSummary&quot;:true}" data-token="6e07c0ec2ccfa7d5db078a4d41e05b0a">
+<div class="frm_form_fields ">
+<fieldset>
+<legend class="frm_screen_reader">Newsletter corta</legend>
+
+<div class="frm_fields_container">
+<input type="hidden" name="frm_action" value="create" />
+<input type="hidden" name="form_id" value="4" />
+<input type="hidden" name="frm_hide_fields_4" id="frm_hide_fields_4" value="" />
+<input type="hidden" name="form_key" value="newsletter2" />
+<input type="hidden" name="item_meta[0]" value="" />
+<input type="hidden" id="frm_submit_entry_4" name="frm_submit_entry_4" value="cc7749e481" /><input type="hidden" name="_wp_http_referer" value="/productos-destacados-y-consejos/" /><div id="frm_field_32_container" class="frm_form_field form-field  frm_required_field frm_top_container frm12 frm_first">
+	<label for="field_90h5p2" id="field_90h5p2_label" class="frm_primary_label">Correo eletrónico
+		<span class="frm_required" aria-hidden="true">*</span>
+	</label>
+	<input type="email" id="field_90h5p2" name="item_meta[32]" value=""  data-reqmsg="Correo eletrónico no puede estar en blanco." aria-required="true" data-invmsg="Correo eletrónico no es válido" aria-invalid="false"  />
+	
+	
+</div>
+<div id="frm_field_36_container" class="frm_form_field form-field  frm_required_field frm_top_container frm_first vertical_radio">
+	<div  id="field_9z4432_label" class="frm_primary_label"><a href="#">Política de privacidad </a>
+		<span class="frm_required" aria-hidden="true">*</span>
+	</div>
+	<div class="frm_opt_container" aria-labelledby="field_9z4432_label" role="group">		<div class="frm_checkbox" id="frm_checkbox_36-0">			<label >
+			<input type="checkbox" name="item_meta[36][]" id="field_9z4432-0" value="Acepto y he leído la política de privacidad"  data-reqmsg="&lt;a href=&quot;#&quot;&gt;Política de privacidad &lt;/a&gt; no puede estar en blanco." data-invmsg="&lt;a href=&quot;#&quot;&gt;Política de privacidad &lt;/a&gt; no es válido"   aria-required="true"  /> Acepto y he leído la política de privacidad</label></div>
+</div>
+	
+	
+</div>
+<div id="frm_field_37_container" class="frm_form_field form-field  frm_first">
+	<div class="frm_submit frm_flex">
+<button class="frm_button_submit" type="submit"  >Quiero recibir el newsletter</button>
+
+
+
+</div>
+</div>
+	<input type="hidden" name="item_key" value="" />
+			<div id="frm_field_63_container">
+			<label for="field_9pgd1" >
+				Si eres humano, deja este campo en blanco.			</label>
+			<input  id="field_9pgd1" type="text" class="frm_form_field form-field frm_verify" name="item_meta[63]" value=""  />
+		</div>
+		<input name="frm_state" type="hidden" value="cwKH6vjr2uaQQLCAv3VhVQ5dzvqntYLOnMrjky/Pz6M=" /></div>
+</fieldset>
+</div>
+
+</form>
+</div>
+				</div>
+				</div>
+				</div>
+					</div>
+				</div>
+				</div>
+					<script type="rocketlazyloadscript">
+				( () => {
+					const lazyloadRunObserver = () => {
+						const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
+						const lazyloadBackgroundObserver = new IntersectionObserver( ( entries ) => {
+							entries.forEach( ( entry ) => {
+								if ( entry.isIntersecting ) {
+									let lazyloadBackground = entry.target;
+									if( lazyloadBackground ) {
+										lazyloadBackground.classList.add( 'e-lazyloaded' );
+									}
+									lazyloadBackgroundObserver.unobserve( entry.target );
+								}
+							});
+						}, { rootMargin: '200px 0px 200px 0px' } );
+						lazyloadBackgrounds.forEach( ( lazyloadBackground ) => {
+							lazyloadBackgroundObserver.observe( lazyloadBackground );
+						} );
+					};
+					const events = [
+						'DOMContentLoaded',
+						'elementor/lazyload/observe',
+					];
+					events.forEach( ( event ) => {
+						document.addEventListener( event, lazyloadRunObserver );
+					} );
+				} )();
+			</script>
+			
+<div class="cr-pswp pswp" tabindex="-1" role="dialog" aria-hidden="true">
+	<div class="pswp__bg"></div>
+	<div class="pswp__scroll-wrap">
+		<div class="pswp__container">
+			<div class="pswp__item"></div>
+			<div class="pswp__item"></div>
+			<div class="pswp__item"></div>
+		</div>
+		<div class="pswp__ui pswp__ui--hidden">
+			<div class="pswp__top-bar">
+				<div class="pswp__counter"></div>
+				<button class="pswp__button pswp__button--close" aria-label="Cerrar (Esc)"></button>
+				<button class="pswp__button pswp__button--share" aria-label="Compartir"></button>
+				<button class="pswp__button pswp__button--fs" aria-label="Cambiar a pantalla completa"></button>
+				<button class="pswp__button pswp__button--zoom" aria-label="Acercar/alejar"></button>
+				<div class="pswp__preloader">
+					<div class="pswp__preloader__icn">
+						<div class="pswp__preloader__cut">
+							<div class="pswp__preloader__donut"></div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+				<div class="pswp__share-tooltip"></div>
+			</div>
+			<button class="pswp__button pswp__button--arrow--left" aria-label="Anterior (flecha izquierda)"></button>
+			<button class="pswp__button pswp__button--arrow--right" aria-label="Siguiente (flecha derecha)"></button>
+			<div class="pswp__caption">
+				<div class="pswp__caption__center"></div>
+			</div>
+		</div>
+	</div>
+</div>
+<script type="rocketlazyloadscript" id="wc-no-js">
+		(function () {
+			var c = document.body.className;
+			c = c.replace(/woocommerce-no-js/, 'woocommerce-js');
+			document.body.className = c;
+		})();
+		
+</script>
+<script id="cr-frontend-js-js-extra">
+var cr_ajax_object = {"ajax_url":"https://jardinariumgarden.com/wp-admin/admin-ajax.php"};
+var cr_ajax_object = {"ajax_url":"https://jardinariumgarden.com/wp-admin/admin-ajax.php","disable_lightbox":"0","flags_url":"https://jardinariumgarden.com/wp-content/plugins/customer-reviews-woocommerce/img/flags/"};
+//# sourceURL=cr-frontend-js-js-extra
+</script>
+<script type="rocketlazyloadscript" data-minify="1" id="cr-frontend-js-js" data-rocket-src="https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/customer-reviews-woocommerce/js/frontend.js?ver=1794557678" defer></script>
+<script type="rocketlazyloadscript" data-minify="1" id="cr-colcade-js" data-rocket-src="https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/customer-reviews-woocommerce/js/colcade.js?ver=1794557678" defer></script>
+<script id="jardinarium-js-js-extra">
+var JardinariumAssets = {"chatIcon":"https://jardinariumgarden.com/wp-content/plugins/chatbot-jardinarium/assets/boton-chat.svg"};
+var JardinariumCfg = {"restUrl":"https://jardinariumgarden.com/wp-json/jardinarium-bot/v1/msg","nonce":"fcd7f19c78"};
+var JardinariumEmail = {"guideUrl":"https://jardinariumgarden.com/wp-json/jardinarium-bot/v1/guide"};
+//# sourceURL=jardinarium-js-js-extra
+</script>
+<script type="rocketlazyloadscript" data-minify="1" id="jardinarium-js-js" data-rocket-src="https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/chatbot-jardinarium/assets/chatbot.js?ver=1794557678" defer></script>
+<script id="woocommerce-js-extra">
+var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-ajax=%%endpoint%%","i18n_password_show":"Mostrar contrase\u00f1a","i18n_password_hide":"Ocultar contrase\u00f1a"};
+//# sourceURL=woocommerce-js-extra
+</script>
+<script type="rocketlazyloadscript" data-wp-strategy="defer" id="woocommerce-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=11.3.1" defer></script>
+<script type="rocketlazyloadscript" data-minify="1" id="hello-theme-frontend-js" data-rocket-src="https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/themes/hello-elementor/assets/js/hello-frontend.js?ver=1794557678" defer></script>
+<script type="rocketlazyloadscript" id="elementor-webpack-runtime-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.4.1" defer></script>
+<script type="rocketlazyloadscript" id="elementor-frontend-modules-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.4.1" defer></script>
+<script type="rocketlazyloadscript" id="jquery-ui-core-js-before">window.addEventListener('DOMContentLoaded', function() {
+jQuery.uiBackCompat = true;
+//# sourceURL=jquery-ui-core-js-before
+});</script>
+<script type="rocketlazyloadscript" id="jquery-ui-core-js" data-rocket-src="https://jardinariumgarden.com/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2" defer></script>
+<script type="rocketlazyloadscript" id="elementor-frontend-js-before">
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Compartir en Facebook","shareOnX":"Compartir en X","pinIt":"Pinear","download":"Descargar","downloadImage":"Descargar imagen","fullscreen":"Pantalla completa","zoom":"Zoom","share":"Compartir","playVideo":"Reproducir v\u00eddeo","previous":"Anterior","next":"Siguiente","close":"Cerrar","a11yCarouselPrevSlideMessage":"Diapositiva anterior","a11yCarouselNextSlideMessage":"Diapositiva siguiente","a11yCarouselFirstSlideMessage":"Esta es la primera diapositiva","a11yCarouselLastSlideMessage":"Esta es la \u00faltima diapositiva","a11yCarouselPaginationBulletMessage":"Ir a la diapositiva"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1026,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"M\u00f3vil vertical","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"M\u00f3vil horizontal","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tableta vertical","value":1025,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tableta horizontal","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Port\u00e1til","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Pantalla grande","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":true},"version":"4.4.1","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"e_optimized_markup":true,"theme_builder_v2":true,"hello-theme-header-footer":true,"e_mcp_revision_snapshots":true,"nested-elements":true,"import-export-customization":true,"e_pro_atomic_form":true,"e_pro_collection_loop":true,"mega-menu":true},"urls":{"assets":"https:\/\/jardinariumgarden.com\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/jardinariumgarden.com\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/jardinariumgarden.com\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"940368acac","atomicFormsSendForm":"1062b421b8"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"body_background_background":"classic","viewport_tablet":1025,"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description","woocommerce_notices_elements":[],"hello_header_logo_type":"logo","hello_header_menu_layout":"horizontal","hello_footer_logo_type":"logo"},"post":{"id":2358,"title":"Productos%20Destacados%20y%20Consejos%20Teresa%20-%20Jardinarium%20Garden%20Cornell%C3%A0","excerpt":"","featuredImage":false}};
+//# sourceURL=elementor-frontend-js-before
+</script>
+<script type="rocketlazyloadscript" id="elementor-frontend-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.4.1" defer></script>
+<script type="rocketlazyloadscript" id="swiper-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5" defer></script>
+<script type="rocketlazyloadscript" id="sourcebuster-js-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js?ver=11.3.1" defer></script>
+<script id="wc-order-attribution-js-extra">
+var wc_order_attribution = {"params":{"lifetime":1.0e-5,"session":30,"base64":false,"ajaxurl":"https://jardinariumgarden.com/wp-admin/admin-ajax.php","prefix":"wc_order_attribution_","allowTracking":true},"fields":{"source_type":"current.typ","referrer":"current_add.rf","utm_campaign":"current.cmp","utm_source":"current.src","utm_medium":"current.mdm","utm_content":"current.cnt","utm_id":"current.id","utm_term":"current.trm","utm_source_platform":"current.plt","utm_creative_format":"current.fmt","utm_marketing_tactic":"current.tct","session_entry":"current_add.ep","session_start_time":"current_add.fd","session_pages":"session.pgs","session_count":"udata.vst","user_agent":"udata.uag"}};
+//# sourceURL=wc-order-attribution-js-extra
+</script>
+<script type="rocketlazyloadscript" id="wc-order-attribution-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js?ver=11.3.1" defer></script>
+<script type="rocketlazyloadscript" data-minify="1" id="woobewoo-pf-frontend-4-slider-js" data-rocket-src="https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/woo-product-filter/modules/woofilters/js/frontend-4/slider.js?ver=1795421484" defer></script>
+<script type="rocketlazyloadscript" data-minify="1" id="woobewoo-pf-frontend-4-swatches-js" data-rocket-src="https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/woo-product-filter/modules/woofilters/js/frontend-4/swatches.js?ver=1795421484" defer></script>
+<script type="rocketlazyloadscript" data-minify="1" id="woobewoo-pf-frontend-4-drawer-js" data-rocket-src="https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/woo-product-filter/modules/woofilters/js/frontend-4/drawer.js?ver=1795421484" defer></script>
+<script type="rocketlazyloadscript" data-minify="1" id="woobewoo-pf-frontend-4-finder-js" data-rocket-src="https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/woo-product-filter/modules/woofilters/js/frontend-4/finder.js?ver=1795421484" defer></script>
+<script type="rocketlazyloadscript" data-minify="1" id="woobewoo-pf-frontend-4-bar-js" data-rocket-src="https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/woo-product-filter/modules/woofilters/js/frontend-4/bar.js?ver=1795421484" defer></script>
+<script id="woobewoo-pf-frontend-4-js-extra">
+var wpf4Config = {"ajax":"https://jardinariumgarden.com/wp-admin/admin-ajax.php","action":"woobewoo_pf_query","reload":"","selectors":["ul.products",".wc-block-product-template",".wc-block-grid__products",".products",".elementor-widget-woocommerce-products .products",".woocommerce ul.products"],"addon":{"wrappers":[".eael-product-grid",".eael-woo-product-gallery",".hfe-woo-products-wrapper",".uael-woo-products",".uael-woocommerce",".bdt-wc-products",".bdt-ep-wc-products",".bdt-wc-carousel",".jet-woo-products",".dipl_woo_products"],"actions":["load_more","woo_product_pagination_product","woo_product_pagination","get_woo_products","uael_get_products","divi_filter_loadmore_ajax_handler","bdt_ep_products_load_more","element_pack_load_more"]},"i18n":{"products":"%s products","product":"%s product","showResults":"Show %s results","showResult":"Show %s result","match":"%s products match","filters":"Filtros","clearAll":"Clear all","close":"Close filters","remove":"remove","remembered":"You filtered by %s last time.","useAgain":"Use it again?","showMore":"Mostrar m\u00e1s","loading":"Loading\u2026","error":"Something went wrong. Try again.","upTo":"up to %s","from":"from %s","to":"%1$s to %2$s","question":"Question %1$d of %2$d","next":"Next: %s","showAll":"Show results","back":"Back","skipAll":"Skip to all products","under":"Under %s","over":"Over %s","any":"Any","leftIn":"%1$d left in %2$s","picked":"%s, picked","stepDone":"Step %d done","stepCurrent":"Step %d, current","step":"Step %d","finderHelp":"%1$s products so far. Pick one to narrow it down.","and":"and","inStock":"In stock only","starsUp":"%d stars and up","noOptions":"Nothing left to pick here."},"currency":{"symbol":"\u20ac","position":"right_space","decimals":2,"dec":",","thou":"."}};
+//# sourceURL=woobewoo-pf-frontend-4-js-extra
+</script>
+<script type="rocketlazyloadscript" data-minify="1" id="woobewoo-pf-frontend-4-js" data-rocket-src="https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/woo-product-filter/modules/woofilters/js/frontend-4/filter.js?ver=1795421484" defer></script>
+<script type="rocketlazyloadscript" data-minify="1" id="woobewoo-pf-frontend-4-conditions-js" data-rocket-src="https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/woo-product-filter/modules/conditions/js/frontend-4/conditions.js?ver=1795421484" defer></script>
+<script type="rocketlazyloadscript" data-minify="1" id="woobewoo-pf-results-js" data-rocket-src="https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/woo-product-filter/modules/results/js/frontend.results.js?ver=1795421484" defer></script>
+<script id="woobewoo-pf-links-js-extra">
+var wpfLinks = {"rest":"https://jardinariumgarden.com/wp-json/wpf/v1/short-links","nonce":"fcd7f19c78","clean":"0","base":"","segments":{"category":"category","tag":"tag","brand":"brand","author":"author","price":"price","stock":"stock","sale":"sale","featured":"featured","rating":"rating","sort":"sort","page":"page","q":"search"},"attributes":[],"metaKeys":[],"blockKeys":[],"i18n":{"copied":"Link copied","failed":"Could not create the link. Try again.","working":"Making your link","qr":"QR code for this selection"}};
+//# sourceURL=woobewoo-pf-links-js-extra
+</script>
+<script type="rocketlazyloadscript" data-minify="1" id="woobewoo-pf-links-js" data-rocket-src="https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/woo-product-filter/modules/links/js/frontend.links.js?ver=1795421484" defer></script>
+<script type="rocketlazyloadscript" id="googlesitekit-events-provider-content-events-js-before">
+window._googlesitekit = window._googlesitekit || {};
+window._googlesitekit.contentEvents = {"postID":2358,"isReadableSinglePost":false,"hasVimeoEmbed":false,"wordCount":0,"estimatedReadTimeSeconds":0,"isLastPageOfMultiPagePost":false,"readTimeThresholdPercent":85,"minimumReadTimeSeconds":5};
+//# sourceURL=googlesitekit-events-provider-content-events-js-before
+</script>
+<script type="rocketlazyloadscript" id="googlesitekit-events-provider-content-events-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-content-events-90bacb156ab34fa090db.js" defer></script>
+<script type="rocketlazyloadscript" id="googlesitekit-events-provider-woocommerce-js-before">
+window._googlesitekit.wcdata = window._googlesitekit.wcdata || {};
+window._googlesitekit.wcdata.products = [];
+window._googlesitekit.wcdata.add_to_cart = null;
+window._googlesitekit.wcdata.currency = "EUR";
+window._googlesitekit.wcdata.currencyMinorUnit = 2;
+window._googlesitekit.wcdata.eventsToTrack = ["add_to_cart","purchase"];
+//# sourceURL=googlesitekit-events-provider-woocommerce-js-before
+</script>
+<script type="rocketlazyloadscript" id="googlesitekit-events-provider-woocommerce-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-woocommerce-6578612452b5920ad014.js" defer></script>
+<script type="rocketlazyloadscript" id="underscore-js" data-rocket-src="https://jardinariumgarden.com/wp-includes/js/underscore.min.js?ver=1.13.8" defer></script>
+<script id="wp-util-js-extra">
+var _wpUtilSettings = {"ajax":{"url":"/wp-admin/admin-ajax.php"}};
+//# sourceURL=wp-util-js-extra
+</script>
+<script type="rocketlazyloadscript" id="wp-util-js" data-rocket-src="https://jardinariumgarden.com/wp-includes/js/wp-util.min.js?ver=7.1.5" defer></script>
+<script type="rocketlazyloadscript" id="wp-hooks-js" data-rocket-src="https://jardinariumgarden.com/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255"></script>
+<script type="rocketlazyloadscript" id="wp-i18n-js" data-rocket-src="https://jardinariumgarden.com/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216"></script>
+<script type="rocketlazyloadscript" id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script type="rocketlazyloadscript" id="um_tipsy-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/libs/tipsy/tipsy.min.js?ver=1.0.0a" defer></script>
+<script type="rocketlazyloadscript" id="um_confirm-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/libs/um-confirm/um-confirm.min.js?ver=1.0" defer></script>
+<script type="rocketlazyloadscript" id="um_notice-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/libs/um-notice/um-notice.min.js?ver=1.0" defer></script>
+<script type="rocketlazyloadscript" id="um_datetime-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/libs/pickadate/picker.min.js?ver=3.6.2" defer></script>
+<script type="rocketlazyloadscript" id="um_datetime_date-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/libs/pickadate/picker.date.min.js?ver=3.6.2" defer></script>
+<script type="rocketlazyloadscript" id="um_datetime_time-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/libs/pickadate/picker.time.min.js?ver=3.6.2" defer></script>
+<script type="rocketlazyloadscript" id="um_datetime_locale-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/libs/pickadate/translations/es_ES.min.js?ver=3.6.2" defer></script>
+<script id="um_common-js-extra">
+var um_common_variables = {"locale":"es_ES"};
+var um_common_variables = {"locale":"es_ES"};
+//# sourceURL=um_common-js-extra
+</script>
+<script type="rocketlazyloadscript" id="um_common-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/js/common.min.js?ver=2.14.2" defer></script>
+<script type="rocketlazyloadscript" id="um_crop-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/libs/cropper/cropper.min.js?ver=1.6.1" defer></script>
+<script id="um_frontend_common-js-extra">
+var um_frontend_common_variables = [];
+//# sourceURL=um_frontend_common-js-extra
+</script>
+<script type="rocketlazyloadscript" id="um_frontend_common-js-translations">
+( function( domain, translations ) {
+	var localeData = translations.locale_data[ domain ] || translations.locale_data.messages;
+	localeData[""].domain = domain;
+	wp.i18n.setLocaleData( localeData, domain );
+} )( "ultimate-member", {"translation-revision-date":"2026-10-28 20:50:15+0000","generator":"GlotPress\/4.1.0","domain":"messages","locale_data":{"messages":{"":{"domain":"messages","plural-forms":"nplurals=2; plural=n != 1;","lang":"es"},"This link leads to a 3rd-party website. Make sure the link is safe and you really want to go to this website: ":["Este enlace lleva a una web de terceros. Aseg\u00farate de que el enlace es seguro y de que realmente quieres ir a esta web: "]}},"comment":{"reference":"assets\/js\/common-frontend.js"}} );
+//# sourceURL=um_frontend_common-js-translations
+</script>
+<script type="rocketlazyloadscript" id="um_frontend_common-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/js/common-frontend.min.js?ver=2.14.2" defer></script>
+<script type="rocketlazyloadscript" id="um_modal-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/js/um-modal.min.js?ver=2.14.2" defer></script>
+<script type="rocketlazyloadscript" id="um_jquery_form-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/libs/jquery-form/jquery-form.min.js?ver=2.14.2" defer></script>
+<script type="rocketlazyloadscript" id="um_fileupload-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/libs/fileupload/jquery.uploadfile.min.js?ver=3.1.2" defer></script>
+<script type="rocketlazyloadscript" id="um_functions-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/js/um-functions.min.js?ver=2.14.2" defer></script>
+<script type="rocketlazyloadscript" id="um_responsive-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/js/um-responsive.min.js?ver=2.14.2" defer></script>
+<script type="rocketlazyloadscript" id="um_conditional-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/js/um-conditional.min.js?ver=2.14.2" defer></script>
+<script type="rocketlazyloadscript" id="select2-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/libs/select2/select2.full.min.js?ver=4.0.13" defer></script>
+<script type="rocketlazyloadscript" data-minify="1" id="um_select2_locale-js" data-rocket-src="https://jardinariumgarden.com/wp-content/cache/min/1/wp-content/plugins/ultimate-member/assets/libs/select2/i18n/es.js?ver=1794557678" defer></script>
+<script type="rocketlazyloadscript" id="um_raty-js-translations">
+( function( domain, translations ) {
+	var localeData = translations.locale_data[ domain ] || translations.locale_data.messages;
+	localeData[""].domain = domain;
+	wp.i18n.setLocaleData( localeData, domain );
+} )( "ultimate-member", {"translation-revision-date":"2026-10-28 20:50:15+0000","generator":"GlotPress\/4.1.0","domain":"messages","locale_data":{"messages":{"":{"domain":"messages","plural-forms":"nplurals=2; plural=n != 1;","lang":"es"},"Cancel this rating!":["\u00a1Cancelar esta puntuaci\u00f3n!"],"Not rated yet!":["\u00a1A\u00fan no puntuado!"]}},"comment":{"reference":"assets\/libs\/raty\/um-raty.js"}} );
+//# sourceURL=um_raty-js-translations
+</script>
+<script type="rocketlazyloadscript" id="um_raty-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/libs/raty/um-raty.min.js?ver=2.6.0" defer></script>
+<script id="um_scripts-js-extra">
+var um_scripts = {"max_upload_size":"2097152","nonce":"c4fb5246e9"};
+//# sourceURL=um_scripts-js-extra
+</script>
+<script type="rocketlazyloadscript" id="um_scripts-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/js/um-scripts.min.js?ver=2.14.2" defer></script>
+<script type="rocketlazyloadscript" id="um_profile-js-translations">
+( function( domain, translations ) {
+	var localeData = translations.locale_data[ domain ] || translations.locale_data.messages;
+	localeData[""].domain = domain;
+	wp.i18n.setLocaleData( localeData, domain );
+} )( "ultimate-member", {"translation-revision-date":"2026-10-28 20:50:15+0000","generator":"GlotPress\/4.1.0","domain":"messages","locale_data":{"messages":{"":{"domain":"messages","plural-forms":"nplurals=2; plural=n != 1;","lang":"es"},"Are you sure that you want to delete this user?":["\u00bfSeguro que quieres borrar este usuario?"],"Upload a cover photo":["Subir una foto de portada"]}},"comment":{"reference":"assets\/js\/um-profile.js"}} );
+//# sourceURL=um_profile-js-translations
+</script>
+<script type="rocketlazyloadscript" id="um_profile-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/js/um-profile.min.js?ver=2.14.2" defer></script>
+<script type="rocketlazyloadscript" id="um_account-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/ultimate-member/assets/js/um-account.min.js?ver=2.14.2" defer></script>
+<script type="rocketlazyloadscript" id="elementor-pro-frontend-js-before">
+var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/jardinariumgarden.com\/wp-admin\/admin-ajax.php","nonce":"9af7d120c8","urls":{"assets":"https:\/\/jardinariumgarden.com\/wp-content\/plugins\/elementor-pro\/assets\/","rest":"https:\/\/jardinariumgarden.com\/wp-json\/"},"settings":{"lazy_load_background_images":true},"popup":{"hasPopUps":true},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"},"x-twitter":{"title":"X"},"threads":{"title":"Threads"}},"woocommerce":{"menu_cart":{"cart_page_url":"https:\/\/jardinariumgarden.com\/carrito\/","checkout_page_url":"https:\/\/jardinariumgarden.com\/finalizar-compra\/","fragments_nonce":"a2de29970b"}},"facebook_sdk":{"lang":"es_ES","app_id":""},"lottie":{"defaultAnimationUrl":"https:\/\/jardinariumgarden.com\/wp-content\/plugins\/elementor-pro\/modules\/lottie\/assets\/animations\/default.json"}};
+//# sourceURL=elementor-pro-frontend-js-before
+</script>
+<script type="rocketlazyloadscript" id="elementor-pro-frontend-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.4.1" defer></script>
+<script type="rocketlazyloadscript" id="pro-elements-handlers-js" data-rocket-src="https://jardinariumgarden.com/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=4.4.1" defer></script>
+		<style>
+			.unlimited-elements-background-overlay{
+				position:absolute;
+				top:0px;
+				left:0px;
+				width:100%;
+				height:100%;
+				z-index:0;
+			}
+
+			.unlimited-elements-background-overlay.uc-bg-front{
+				z-index:999;
+			}
+		</style>
+
+		<script type="rocketlazyloadscript" data-rocket-type='text/javascript'>window.addEventListener('DOMContentLoaded', function() {
+
+			jQuery(document).ready(function(){
+					
+				function ucBackgroundOverlayPutStart(){
+				
+					var objBG = jQuery(".unlimited-elements-background-overlay").not(".uc-bg-attached");
+
+					if(objBG.length == 0)
+						return(false);
+
+					objBG.each(function(index, bgElement){
+
+						var objBgElement = jQuery(bgElement);
+
+						var targetID = objBgElement.data("forid");
+
+						var location = objBgElement.data("location");
+
+						switch(location){
+							case "body":
+							case "body_front":
+								var objTarget = jQuery("body");
+							break;
+							case "layout":
+							case "layout_front":
+								var objLayout = jQuery("*[data-id=\""+targetID+"\"]");
+								var objTarget = objLayout.parents(".elementor");
+								if(objTarget.length > 1)
+									objTarget = jQuery(objTarget[0]);
+							break;
+							default:
+								var objTarget = jQuery("*[data-id=\""+targetID+"\"]");
+							break;
+						}
+
+
+						if(objTarget.length == 0)
+							return(true);
+
+						var objVideoContainer = objTarget.children(".elementor-background-video-container");
+
+						if(objVideoContainer.length == 1)
+							objBgElement.detach().insertAfter(objVideoContainer).show();
+						else
+							objBgElement.detach().prependTo(objTarget).show();
+
+
+						var objTemplate = objBgElement.children("template");
+
+						if(objTemplate.length){
+							
+					        var clonedContent = objTemplate[0].content.cloneNode(true);
+
+					    	var objScripts = jQuery(clonedContent).find("script");
+					    	if(objScripts.length)
+					    		objScripts.attr("type","text/javascript");
+					        
+					        objBgElement.append(clonedContent);
+							
+							objTemplate.remove();
+						}
+
+						objBgElement.trigger("bg_attached");
+						objBgElement.addClass("uc-bg-attached");
+
+					});
+				}
+
+				ucBackgroundOverlayPutStart();
+
+				jQuery( document ).on( 'elementor/popup/show', ucBackgroundOverlayPutStart);
+				jQuery( "body" ).on( 'uc_dom_updated', ucBackgroundOverlayPutStart);
+
+			});
+
+
+		});</script>
+		<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://jardinariumgarden.com/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5"}}
+</script>
+<script type="rocketlazyloadscript" data-rocket-type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
+//# sourceURL=https://jardinariumgarden.com/wp-includes/js/wp-emoji-loader.min.js
+</script>
+<script type="rocketlazyloadscript">
+				( function() {
+					const style = document.createElement( 'style' );
+					style.appendChild( document.createTextNode( '#frm_field_63_container {visibility:hidden;overflow:hidden;width:0;height:0;position:absolute;}' ) );
+					document.head.appendChild( style );
+					document.currentScript?.remove();
+				} )();
+			</script><script>window.lazyLoadOptions={elements_selector:"iframe[data-lazy-src]",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:300,callback_loaded:function(element){if(element.tagName==="IFRAME"&&element.dataset.rocketLazyload=="fitvidscompatible"){if(element.classList.contains("lazyloaded")){if(typeof window.jQuery!="undefined"){if(jQuery.fn.fitVids){jQuery(element).parent().fitVids()}}}}}};window.addEventListener('LazyLoad::Initialized',function(e){var lazyLoadInstance=e.detail.instance;if(window.MutationObserver){var observer=new MutationObserver(function(mutations){var image_count=0;var iframe_count=0;var rocketlazy_count=0;mutations.forEach(function(mutation){for(var i=0;i<mutation.addedNodes.length;i++){if(typeof mutation.addedNodes[i].getElementsByTagName!=='function'){continue}
+if(typeof mutation.addedNodes[i].getElementsByClassName!=='function'){continue}
+images=mutation.addedNodes[i].getElementsByTagName('img');is_image=mutation.addedNodes[i].tagName=="IMG";iframes=mutation.addedNodes[i].getElementsByTagName('iframe');is_iframe=mutation.addedNodes[i].tagName=="IFRAME";rocket_lazy=mutation.addedNodes[i].getElementsByClassName('rocket-lazyload');image_count+=images.length;iframe_count+=iframes.length;rocketlazy_count+=rocket_lazy.length;if(is_image){image_count+=1}
+if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_count>0){lazyLoadInstance.update()}});var b=document.getElementsByTagName("body")[0];var config={childList:!0,subtree:!0};observer.observe(b,config)}},!1)</script><script data-no-minify="1" async src="https://jardinariumgarden.com/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js"></script>	<script>class RocketElementorAnimation{constructor(){this.deviceMode=document.createElement("span"),this.deviceMode.id="elementor-device-mode-wpr",this.deviceMode.setAttribute("class","elementor-screen-only"),document.body.appendChild(this.deviceMode)}_detectAnimations(){let t=getComputedStyle(this.deviceMode,":after").content.replace(/"/g,"");this.animationSettingKeys=this._listAnimationSettingsKeys(t),document.querySelectorAll(".elementor-invisible[data-settings]").forEach(t=>{const e=t.getBoundingClientRect();if(e.bottom>=0&&e.top<=window.innerHeight)try{this._animateElement(t)}catch(t){}})}_animateElement(t){const e=JSON.parse(t.dataset.settings),i=e._animation_delay||e.animation_delay||0,n=e[this.animationSettingKeys.find(t=>e[t])];if("none"===n)return void t.classList.remove("elementor-invisible");t.classList.remove(n),this.currentAnimation&&t.classList.remove(this.currentAnimation),this.currentAnimation=n;let s=setTimeout(()=>{t.classList.remove("elementor-invisible"),t.classList.add("animated",n),this._removeAnimationSettings(t,e)},i);window.addEventListener("rocket-startLoading",function(){clearTimeout(s)})}_listAnimationSettingsKeys(t="mobile"){const e=[""];switch(t){case"mobile":e.unshift("_mobile");case"tablet":e.unshift("_tablet");case"desktop":e.unshift("_desktop")}const i=[];return["animation","_animation"].forEach(t=>{e.forEach(e=>{i.push(t+e)})}),i}_removeAnimationSettings(t,e){this._listAnimationSettingsKeys().forEach(t=>delete e[t]),t.dataset.settings=JSON.stringify(e)}static run(){const t=new RocketElementorAnimation;requestAnimationFrame(t._detectAnimations.bind(t))}}document.addEventListener("DOMContentLoaded",RocketElementorAnimation.run);</script></body>
+</html>
+
+<!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me - Debug: cached@1795460951 -->

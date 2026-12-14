@@ -1,0 +1,57 @@
+:root { --ink: #073c2d; --green: #006341; --soft: #f3f6ef; --line: #dae5dc; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; color: var(--ink); font: 500 1rem/1.5 Quicksand, Arial, sans-serif; background: #fafbf8; }
+a { color: var(--green); text-decoration: none; font-weight: 700; }
+a:hover { color: var(--ink); }
+:focus-visible { outline: 2px solid #6f7800; outline-offset: 3px; }
+.wrap { width: min(1520px, calc(100% - clamp(32px, 7vw, 100px))); margin-inline: auto; }
+.top { background: var(--ink); color: white; padding: 30px 0 24px; }
+.top h1 { margin: 0; font-size: clamp(1.85rem, 4vw, 3.3rem); line-height: 1.1; }
+.top p { margin: 6px 0 18px; }
+.top nav, .actions { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; }
+.top a { color: #f1f5dc; }
+.top a:hover { color: #dbe76f; }
+main > section { padding-block: clamp(25px, 4vw, 44px); }
+main > section + section { border-top: 1px solid var(--line); }
+h2 { margin: 0 0 15px; font-size: clamp(1.4rem, 2.3vw, 2rem); }
+h3 { margin: 0; font-size: 1.25rem; }
+.note { color: #456157; margin: 0 0 14px; }
+.workspace { display: grid; gap: 16px; align-items: start; }
+.picker, .preview { border: 1px solid var(--line); border-radius: 14px; background: #fff; min-width: 0; }
+.picker { padding: 14px; }
+label, summary { font-weight: 700; cursor: pointer; }
+select, input, button, textarea { font: inherit; color: inherit; }
+select, input, textarea { width: 100%; border: 1px solid var(--line); padding: 8px 10px; border-radius: 8px; background: #fff; }
+.picker select { margin: 6px 0 10px; }
+#blocks { display: grid; max-height: 550px; overflow: auto; gap: 3px; padding: 3px; }
+button { cursor: pointer; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--soft); font-weight: 700; }
+button:disabled { opacity: .55; cursor: default; }
+#blocks button { text-align: left; border-color: transparent; background: white; }
+#blocks button:hover, #blocks button[aria-current] { background: #e8f0e7; color: var(--green); }
+.preview-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; padding: 14px 16px; }
+.preview > .note { padding: 0 16px; }
+.preview-surface { background: var(--soft); border-block: 1px solid var(--line); }
+iframe { display: block; width: 100%; height: clamp(420px, 66vh, 760px); margin-inline: auto; border: 0; background: #fff; }
+iframe.mobile { width: min(100%, 390px); }
+.preview details { padding: 13px 16px; }
+.implementation { padding-top: 10px; overflow-wrap: anywhere; }
+.implementation ul { margin: 0 0 14px; padding-left: 22px; max-height: 180px; overflow: auto; }
+.implementation textarea { display: block; resize: vertical; font: .83rem/1.4 ui-monospace, monospace; }
+.swatches, .asset-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(145px, 1fr)); gap: 12px; }
+.swatch, .asset { border: 1px solid var(--line); border-radius: 10px; background: #fff; overflow: hidden; }
+.swatch span { display: block; height: 58px; border-bottom: 1px solid var(--line); }
+.swatch code, .asset a { display: block; padding: 8px; overflow-wrap: anywhere; }
+.type-samples, .tokens { margin-top: 18px; }
+.type-sample, .tokens div { padding: 10px 0; border-bottom: 1px solid var(--line); }
+.type-sample code, .tokens dd { color: #456157; font-size: .85rem; }
+.type-sample p { margin: 4px 0 0; overflow-wrap: anywhere; }
+.tokens div { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 12px; }
+.tokens dd { margin: 0; font-family: ui-monospace, monospace; }
+.asset-filters { display: grid; gap: 10px; margin-bottom: 12px; }
+.asset img { display: block; width: 100%; height: 104px; object-fit: contain; padding: 8px; background: var(--soft); }
+.asset a { font-size: .86rem; }
+#asset-more { display: block; margin: 16px auto 0; }
+@media (min-width: 720px) { .asset-filters { grid-template-columns: minmax(0, 2fr) 1fr 1fr; } }
+@media (min-width: 900px) { .workspace { grid-template-columns: 220px minmax(0, 1fr); } .picker { position: sticky; top: 12px; } }
+@media (max-width: 520px) { #blocks { max-height: 220px; } }

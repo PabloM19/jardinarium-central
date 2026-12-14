@@ -1,0 +1,77 @@
+export const careIcons = {
+  Riego: 'pdf-6-3.jpg',
+  Luz: 'pdf-6-4.jpg',
+  Mantenimiento: 'pdf-6-5.jpg',
+  Temperatura: 'pdf-6-6.jpg',
+  Altura: 'pdf-6-7.jpg',
+  Floración: 'pdf-6-8.jpg',
+};
+
+export const plantCare = {
+  alegria: [
+    ['Riego', 'Riegos regulares, con el sustrato ligeramente húmedo y sin encharcar.'],
+    ['Luz', 'Semisombra o sombra luminosa.'],
+    ['Mantenimiento', 'Fácil cultivo y mantenimiento mínimo.'],
+    ['Temperatura', 'Ambientes suaves y protegida de las heladas.'],
+    ['Altura', 'Entre 30 y 60 cm de altura.'],
+    ['Floración', 'Abundante y continua desde la primavera hasta el otoño.'],
+  ],
+  nandina: [
+    ['Mantenimiento', 'Bajo mantenimiento.'],
+    ['Temperatura', 'Muy resistente al frío: tolera hasta −15 ºC una vez establecida.'],
+    ['Altura', 'Entre 60 y 90 cm de altura.'],
+  ],
+  tagete: [
+    ['Luz', 'Sol.'],
+    ['Mantenimiento', 'Fácil cultivo.'],
+    ['Temperatura', 'Tolera bien el calor.'],
+    ['Altura', 'Entre 30 y 90 cm de altura, según variedad y cultivo.'],
+    ['Floración', 'Abundante desde la primavera hasta el otoño, en amarillo y naranja.'],
+  ],
+  geranio: [
+    ['Riego', 'Tolera periodos cortos de sequía.'],
+    ['Luz', 'Exposición solar directa.'],
+    ['Mantenimiento', 'Pocos cuidados y bajo mantenimiento.'],
+    ['Temperatura', 'Soporta el calor.'],
+    ['Altura', 'Entre 30 y 60 cm de altura.'],
+    ['Floración', 'Prolongada, desde la primavera hasta el otoño.'],
+  ],
+  begonia: [
+    ['Riego', 'Riegos regulares, con el sustrato ligeramente húmedo y sin encharcar.'],
+    ['Luz', 'Semisombra; también en espacios con menos luz.'],
+    ['Mantenimiento', 'Fácil mantenimiento.'],
+    ['Temperatura', 'Climas templados, protegida de heladas intensas.'],
+    ['Altura', 'Entre 15 y 30 cm de altura.'],
+    ['Floración', 'Continua desde la primavera hasta el otoño y, en climas suaves, todo el año.'],
+  ],
+  gitanilla: [
+    ['Riego', 'Riegos moderados, sin encharcar; tolera sequía moderada.'],
+    ['Luz', 'Sol directo.'],
+    ['Mantenimiento', 'Fácil de cuidar.'],
+    ['Temperatura', 'Muy resistente al calor.'],
+    ['Floración', 'Abundante y continua desde la primavera hasta el otoño.'],
+  ],
+  'azalea-japonica': [
+    ['Riego', 'Riegos regulares con agua sin cal; no tolera la sequía.'],
+    ['Luz', 'Semisombra, protegida del sol intenso.'],
+    ['Mantenimiento', 'Moderado; agradece humedad ambiental constante.'],
+    ['Temperatura', 'Climas templados; no tolera el calor extremo.'],
+    ['Altura', 'Entre 50 cm y 1,5 m de altura.'],
+    ['Floración', 'Abundante en primavera y puede durar varias semanas.'],
+  ],
+  verbena: [
+    ['Riego', 'Riegos regulares, sin encharcar; tolera sequía moderada.'],
+    ['Luz', 'Sol directo.'],
+    ['Mantenimiento', 'Fácil de mantener.'],
+    ['Temperatura', 'Muy resistente al calor.'],
+    ['Floración', 'Continua desde la primavera hasta finales del verano o el otoño.'],
+  ],
+  'azalea-indica': [
+    ['Riego', 'Riegos frecuentes con agua de baja cal.'],
+    ['Luz', 'Semisombra; evitar el sol intenso.'],
+    ['Mantenimiento', 'Moderado.'],
+    ['Temperatura', 'Climas templados; no tolera el calor extremo.'],
+    ['Altura', 'Entre 50 cm y 1,2 m de altura.'],
+    ['Floración', 'Muy abundante en primavera y puede durar varias semanas.'],
+  ],
+};
