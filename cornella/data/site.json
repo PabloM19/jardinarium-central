@@ -1,0 +1,1721 @@
+{
+  "site": {
+    "name": "Jardinarium Garden Cornellà",
+    "address": "Carrer del Progrés, 10-12, 08940 Cornellà de Llobregat, Barcelona",
+    "phone": "686 35 47 31",
+    "email": "info@jardinariumgarden.com",
+    "logo": "assets/logo-cornella.png",
+    "hours": [],
+    "source": "https://jardinariumgarden.com/"
+  },
+  "hero": [
+    {
+      "title": "Tu garden en Cornellà",
+      "text": "Plantas, muebles y decoración en Carrer del Progrés. Pasa a ver ideas para casa, balcón, terraza y jardín.",
+      "image": "assets/hero-centro.webp",
+      "slug": "inicio"
+    },
+    {
+      "title": "La entrada del centro",
+      "text": "Jardinarium Garden te recibe en Cornellà de Llobregat. Llámanos al 686 35 47 31 o escríbenos a info@jardinariumgarden.com.",
+      "image": "assets/hero-entrada.webp",
+      "slug": "contacto"
+    }
+  ],
+  "items": [
+    {
+      "slug": "inicio",
+      "title": "Jardinarium Garden Cornellà",
+      "group": "inicio",
+      "summary": "En Cornellà puedes comprar plantas y complementos, y encontrar ideas para casa, terraza, balcón o jardín.",
+      "body": [
+        "Jardinarium Garden de Cornellà reúne plantas exóticas, verdes, de flor y colgantes, junto con muebles y accesorios para componer un ambiente.",
+        "Los rincones decorados del centro sirven de referencia si quieres renovar el hogar o el exterior. El equipo de la tienda te ayuda a elegir.",
+        "Tienes plantas de interior y de exterior, sustratos, riego, herramientas, muebles, decoración y barbacoas. También servicios de jardín, césped, plagas, transporte, regalo, plantación, alquiler y asesoramiento.",
+        "Puedes leer ideas de inspiración, apuntarte al boletín y conocer el Club Jardinarium, con ventajas en los centros del grupo.",
+        "Estamos en Carrer del Progrés, 10-12, 08940 Cornellà de Llobregat. Teléfonos 686 35 47 31 y 687 953 810. Correo info@jardinariumgarden.com."
+      ],
+      "image": "assets/hero-centro.webp",
+      "source": "https://jardinariumgarden.com/"
+    },
+    {
+      "slug": "plantas-de-interior",
+      "title": "Plantas de interior",
+      "group": "categorias",
+      "summary": "Plantas de interior para casa o trabajo, elegidas según la luz, el espacio y el estilo.",
+      "body": [
+        "Hay especies para dar vida a salones, dormitorios, oficinas y rincones con poca o mucha luz.",
+        "Si buscas algo fácil de cuidar, pide en tienda plantas resistentes y te orientamos según el sitio que tienes.",
+        "Completa la planta con un macetero a su escala y ven a ver cómo queda un rincón con verde de verdad."
+      ],
+      "image": "assets/cat-interior.webp",
+      "source": "https://jardinariumgarden.com/plantas-de-interior/"
+    },
+    {
+      "slug": "plantas-de-exterior",
+      "title": "Plantas de exterior",
+      "group": "categorias",
+      "summary": "Plantas de exterior para jardín, terraza y balcón, con especies que aguantan el clima mediterráneo.",
+      "body": [
+        "Hay variedad para mantener el verde durante el año y dar color a terrazas y jardines.",
+        "Además de la planta, te asesoramos en el riego y el mantenimiento, y puedes llevarte macetas, abonos y accesorios.",
+        "Pasa por el centro a verlas o entra en la tienda para ir marcando lo que te interesa."
+      ],
+      "image": "assets/cat-exterior.webp",
+      "source": "https://jardinariumgarden.com/plantas-de-exterior/"
+    },
+    {
+      "slug": "productos-y-servicios",
+      "title": "Productos y servicios",
+      "group": "servicios",
+      "summary": "Plantas de exterior e interior, decoración y los servicios de jardinería del centro.",
+      "body": [
+        "Para el exterior hay una selección mediterránea de jardín, terraza y balcón, con riego, macetas y abonos.",
+        "Para el interior, elige según la luz, el espacio y el estilo: plantas fáciles de cuidar y maceteros para cada rincón.",
+        "La decoración de interior reúne diseño y tendencia: velas, jarrones, cuadros y otros complementos, con ayuda para equilibrar el ambiente.",
+        "Obra y mantenimiento, césped, plagas, transporte, regalo, plantación, alquiler y asesoramiento se explican en su propia página."
+      ],
+      "image": "assets/cat-exterior.webp",
+      "source": "https://jardinariumgarden.com/productos-y-servicios/"
+    },
+    {
+      "slug": "sustratos-y-fertilizantes",
+      "title": "Sustratos y fertilizantes",
+      "group": "categorias",
+      "summary": "Sustratos y abonos para plantas de interior y de exterior, para apoyar el crecimiento y la floración.",
+      "body": [
+        "Una gama para mantener las plantas sanas y mejorar el jardín.",
+        "Encontrarás sustratos, abonos naturales, humus de lombriz, fertilizantes líquidos, fertilizantes sólidos y otros productos del mismo tipo.",
+        "En tienda te indicamos qué formato encaja con la planta y el tamaño de la maceta. La dosis va siempre en el envase."
+      ],
+      "image": "assets/prod-sustrato-flower.webp",
+      "source": "https://jardinariumgarden.com/sustratos-y-fertilizantes/"
+    },
+    {
+      "slug": "riego",
+      "title": "Riego",
+      "group": "categorias",
+      "summary": "Riego para jardín, terraza y plantas de interior: automático, por goteo y consejo de uso.",
+      "body": [
+        "La página presenta riego automático y por goteo, instalación, mantenimiento y ayuda para ajustar el agua al espacio.",
+        "La idea es regar con más tino, sin que la planta pase sed ni se encharque.",
+        "Si quieres instalarlo en tu casa, coméntalo en el centro de Cornellà para confirmar alcance y disponibilidad."
+      ],
+      "image": "assets/cat-riego.webp",
+      "source": "https://jardinariumgarden.com/riego/"
+    },
+    {
+      "slug": "herramientas-y-maquinaria",
+      "title": "Herramientas y maquinaria",
+      "group": "categorias",
+      "summary": "Herramientas manuales y maquinaria de jardinería, con consejo según el tamaño del jardín.",
+      "body": [
+        "Equipos para cuidar y mantener el jardín, orientados a lo que encaja en cada terreno.",
+        "Hay herramientas de mano, cortacéspedes, desbrozadoras, sierras, hachas, tijeras, cortasetos y protección: guantes, gafas y protectores auditivos.",
+        "Cuéntanos si el trabajo es un balcón, un césped pequeño o un jardín grande, y te orientamos hacia lo que vas a usar de verdad."
+      ],
+      "image": "assets/cat-herramientas.webp",
+      "source": "https://jardinariumgarden.com/herramientas-y-maquinaria/"
+    },
+    {
+      "slug": "muebles-de-jardin",
+      "title": "Muebles de jardín",
+      "group": "categorias",
+      "summary": "Muebles de exterior pensados para el clima mediterráneo, cómodos y resistentes.",
+      "body": [
+        "Piezas para descansar y compartir en jardín o terraza.",
+        "La selección destaca modelos duraderos y diseños funcionales, con ayuda para encajarlos en el espacio que tienes.",
+        "Mide el hueco antes de venir y, si el mueble es de teca u otra madera, pregunta por el aceite de mantenimiento."
+      ],
+      "image": "assets/cat-muebles.webp",
+      "source": "https://jardinariumgarden.com/muebles-de-jardin/"
+    },
+    {
+      "slug": "decoracion-de-exterior",
+      "title": "Decoración de exterior",
+      "group": "categorias",
+      "summary": "Complementos para jardín, terraza y balcón: detalle natural, iluminación y piezas de estilo.",
+      "body": [
+        "Artículos que combinan diseño y durabilidad para hacer más acogedor el exterior.",
+        "Hay elementos decorativos, iluminación y asesoramiento para un ambiente a tu medida.",
+        "Un farol, un árido o una maceta grande bastan para ordenar un rincón. El equipo te ayuda a no recargar."
+      ],
+      "image": "assets/cat-decoracion-exterior.webp",
+      "source": "https://jardinariumgarden.com/decoracion-de-exterior/"
+    },
+    {
+      "slug": "decoracion-de-interior",
+      "title": "Decoración de interior",
+      "group": "categorias",
+      "summary": "Objetos para casa, del detalle pequeño a la pieza que marca la estancia.",
+      "body": [
+        "Una selección de diseño y tendencia para dar calidez a interiores.",
+        "Accesorios para distintos estilos, velas, jarrones, cuadros y ayuda para equilibrar el ambiente.",
+        "Si ya tienes la planta, un jarrón o un cuadro a la altura de la mirada suele cerrar el conjunto."
+      ],
+      "image": "assets/cat-decoracion-interior.webp",
+      "source": "https://jardinariumgarden.com/decoracion-de-interior/"
+    },
+    {
+      "slug": "barbacoas",
+      "title": "Barbacoas",
+      "group": "categorias",
+      "summary": "Barbacoas de gas, carbón o eléctricas, y accesorios para cocinar al aire libre.",
+      "body": [
+        "Modelos para reuniones en jardín o terraza. Te orientamos según el espacio y cómo te gusta cocinar.",
+        "Además de la barbacoa, hay utensilios para la cocina exterior.",
+        "Antes de elegir, mira si tienes toma de gas, un rincón ventilado o prefieres una barbacoa eléctrica de terraza."
+      ],
+      "image": "assets/cat-barbacoas.webp",
+      "source": "https://jardinariumgarden.com/barbacoas/"
+    },
+    {
+      "slug": "construccion-y-mantenimiento-de-jardines",
+      "title": "Construcción y mantenimiento de jardines",
+      "group": "servicios",
+      "summary": "Diseño, obra y mantenimiento de jardines, del plano al cuidado posterior.",
+      "body": [
+        "El centro se ofrece para proyectar, construir y mantener jardines, de modo que disfrutes del resultado.",
+        "El trabajo se plantea con materiales duraderos y soluciones adaptadas al clima mediterráneo, con mantenimiento a lo largo del año.",
+        "Cuéntanos si el espacio es para estar, para sombra o para cultivar, y te orientan a partir de eso."
+      ],
+      "image": "assets/cat-patio.webp",
+      "source": "https://jardinariumgarden.com/construccion-y-mantenimiento-de-jardines/"
+    },
+    {
+      "slug": "instalacion-de-cesped",
+      "title": "Instalación de césped",
+      "group": "servicios",
+      "summary": "Instalación de césped natural o artificial, con preparación del terreno y mantenimiento.",
+      "body": [
+        "Puedes elegir césped natural o artificial según el espacio y el uso.",
+        "El trabajo incluye preparar el suelo, instalar y mantener, con un acabado cuidado y consejo después de la instalación.",
+        "Si el sitio tiene mucho sol, sombra fija o mucho paso, dilo al consultarlo: cambia la opción que compensa."
+      ],
+      "image": "assets/cat-cesped.webp",
+      "source": "https://jardinariumgarden.com/instalacion-de-cesped/"
+    },
+    {
+      "slug": "diagnostico-de-plagas-y-enfermedades",
+      "title": "Diagnóstico de plagas y enfermedades",
+      "group": "servicios",
+      "summary": "Revisión de plagas y enfermedades, con una propuesta de tratamiento y de prevención.",
+      "body": [
+        "La página explica un diagnóstico, un tratamiento eficaz y respetuoso, y consejo para que el problema no vuelva.",
+        "Pasa por el centro y cuenta qué ves en la planta. Te indican el paso siguiente.",
+        "Hasta entonces, separa la planta afectada del resto y retira las hojas muy dañadas. No apliques un producto sin saber qué tiene."
+      ],
+      "image": "assets/blog-hormigas.webp",
+      "source": "https://jardinariumgarden.com/diagnostico-de-plagas-y-enfermedades/"
+    },
+    {
+      "slug": "transporte-a-domicilio",
+      "title": "Transporte a domicilio",
+      "group": "servicios",
+      "summary": "Transporte para llevar a casa plantas, muebles de jardín, materiales u otras compras de cierto volumen.",
+      "body": [
+        "El centro indica que se encarga del transporte con cuidado, también cuando la pieza es grande o pesada.",
+        "Los pedidos preparados para recoger se entregan en la tienda. Si la compra puede necesitar transporte, pregunta al encargarla: no todas salen a domicilio."
+      ],
+      "image": "assets/cat-muebles.webp",
+      "source": "https://jardinariumgarden.com/transporte-a-domicilio/"
+    },
+    {
+      "slug": "envolvemos-para-regalo-gratis",
+      "title": "Envolvemos para regalo",
+      "group": "servicios",
+      "summary": "Envolvemos tu compra para regalo, sin coste, en el centro de Cornellà.",
+      "body": [
+        "Preparamos el producto que elijas con un envoltorio cuidado.",
+        "Sirve para cumpleaños, aniversarios y cualquier detalle, y lo hacemos en el momento de la compra.",
+        "Dilo al pasar por caja. Es un servicio gratuito anunciado por el centro."
+      ],
+      "image": "assets/hero-macetas.webp",
+      "source": "https://jardinariumgarden.com/envolvemos-para-regalo-gratis/"
+    },
+    {
+      "slug": "plantacion-y-transplante",
+      "title": "Plantación y trasplante",
+      "group": "servicios",
+      "summary": "Traslado, colocación y plantación para que la planta se adapte a su sitio nuevo.",
+      "body": [
+        "Incluye transporte de plantas y árboles, plantación según el terreno y consejo de mantenimiento después de instalar.",
+        "El centro se encarga del cambio de lugar para que no tengas que resolverlo solo.",
+        "Ten a mano una foto del hoyo o de la maceta de destino: ayuda a valorar el tamaño y el acceso."
+      ],
+      "image": "assets/cat-interior.webp",
+      "source": "https://jardinariumgarden.com/plantacion-y-transplante/"
+    },
+    {
+      "slug": "alquiler-de-plantas-para-eventos",
+      "title": "Alquiler de plantas para eventos",
+      "group": "servicios",
+      "summary": "Alquiler de planta y decoración vegetal para bodas, celebraciones, ferias o presentaciones.",
+      "body": [
+        "El centro propone ambientes naturales para el evento. El encargo puede incluir selección, transporte, instalación y retirada.",
+        "La propuesta se adapta al estilo y al tema, con asesoramiento para el ambiente.",
+        "Para afinarla, indica fecha, lugar, si es interior o exterior y el tipo de celebración. El detalle se cierra con el equipo."
+      ],
+      "image": "assets/cat-decoracion-interior.webp",
+      "source": "https://jardinariumgarden.com/alquiler-de-plantas-para-eventos/"
+    },
+    {
+      "slug": "asesoramiento-personalizado",
+      "title": "Asesoramiento personalizado",
+      "group": "servicios",
+      "summary": "Ayuda para elegir especies y cuidar el jardín o el exterior según el gusto, el uso y las condiciones del lugar.",
+      "body": [
+        "El equipo te acompaña desde la elección de la planta hasta el mantenimiento.",
+        "Las recomendaciones tienen en cuenta el clima, el suelo y la exposición, con soluciones de jardinería y paisajismo a la medida del espacio.",
+        "Lleva fotos de la luz a distintas horas. Con eso se descarta antes la planta que no va a vivir ahí."
+      ],
+      "image": "assets/cat-exterior.webp",
+      "source": "https://jardinariumgarden.com/asesoramiento-personalizado/"
+    },
+    {
+      "slug": "talleres-y-actividades",
+      "title": "Talleres y actividades",
+      "group": "servicios",
+      "summary": "Talleres y actividades de jardinería y decoración en Cornellà, para todas las edades.",
+      "body": [
+        "El centro programa actividades de forma periódica: talleres de jardinería, decoración y otras propuestas para compartir.",
+        "Las fechas cambian. Pregunta en el centro o apúntate al boletín para conocer la programación vigente.",
+        "Si hay una fiesta o una campaña de temporada, se anuncia en la web y en el centro. Confirma el calendario antes de venir."
+      ],
+      "image": "assets/talleres.webp",
+      "source": "https://jardinariumgarden.com/talleres-y-actividades/"
+    },
+    {
+      "slug": "videos-tutoriales",
+      "title": "Vídeos tutoriales",
+      "group": "servicios",
+      "summary": "Vídeos de Jardinarium sobre plantas, huerto, riego, plagas y decoración.",
+      "body": [
+        "Piezas cortas con trucos de cuidado, ideas de huerto y apuntes de decoración.",
+        "Entre los títulos publicados: recuperar el césped dañado, margaritas, huerto sano, preparar la tierra para tomates, plantar geranios, mejorar cultivos, proteger plantas, frutales y el hogar en verano, cestas con flor colgante, soluciones de riego, mini rocalla, aromáticas, cítricos en la decoración, plantar fresas y variedades de tomate.",
+        "Son vídeos del canal Jardinarium. Orientan de forma general; en el centro afinan el consejo a tu planta y a tu espacio."
+      ],
+      "image": "assets/hero-macetas.webp",
+      "source": "https://jardinariumgarden.com/videos-tutoriales/"
+    },
+    {
+      "slug": "blog",
+      "title": "Blog",
+      "group": "blog",
+      "summary": "Ideas de jardín y decoración: insectos en verano, cestas naturales y sombra.",
+      "body": [
+        "Tres lecturas para inspirarte: convivir mejor con hormigas y otros insectos, cestas de materiales naturales, y sombra con sombrilla, pérgola o vegetación.",
+        "El texto original de estos artículos no está disponible. En cada uno hay una propuesta editorial, marcada como tal, con consejos generales y sin productos químicos.",
+        "Si una planta tuya está enferma, pide diagnóstico en el centro antes de tratarla."
+      ],
+      "image": "assets/blog-cesteria.webp",
+      "source": "https://jardinariumgarden.com/blog/"
+    },
+    {
+      "slug": "como-librarse-de-las-hormigas-y-otros-insectos-para-disfrutar-de-un-verano-tranquilo-al-aire-libre",
+      "title": "Cómo librarse de las hormigas y otros insectos",
+      "group": "blog",
+      "summary": "Propuesta editorial, no el artículo original: ideas prácticas y sin químicos para reducir hormigas y otros insectos en verano.",
+      "body": [
+        "Propuesta editorial. El texto publicado de este artículo no está disponible. Lo que sigue es una orientación general, no un contenido original del centro ni un diagnóstico.",
+        "Retira restos de comida y bebida dulce de la mesa, el suelo y los comederos: las hormigas siguen ese rastro.",
+        "Cierra los pasos habituales en puertas y ventanas, y separa las ramas que tocan la fachada.",
+        "Riega al amanecer, vacía los platos de las macetas y evita charcos. El agua quieta atrae mosquitos.",
+        "Para una plaga concreta, pide diagnóstico en el centro antes de aplicar cualquier producto."
+      ],
+      "image": "assets/blog-hormigas.webp",
+      "source": "https://jardinariumgarden.com/como-librarse-de-las-hormigas-y-otros-insectos-para-disfrutar-de-un-verano-tranquilo-al-aire-libre/"
+    },
+    {
+      "slug": "cesteria-y-decoracion-la-magia-de-las-cestas-de-materiales-naturales",
+      "title": "Cestería y decoración",
+      "group": "blog",
+      "summary": "Propuesta editorial, no el artículo original: cómo usar cestas de materiales naturales en la decoración.",
+      "body": [
+        "Propuesta editorial. El artículo publicado no tiene texto disponible. Estas ideas son generales y no sustituyen una explicación del centro.",
+        "Una cesta de mimbre, rafia o esparto sirve de macetero visto, de centro de mesa o para guardar mantas y herramientas pequeñas.",
+        "Si vas a poner una planta dentro, forra el interior con un plato o una funda impermeable para que el agua no pudra la fibra.",
+        "En exterior, recógela si llueve y déjala secar a la sombra. El sol fuerte y la humedad continua acortan la vida del material.",
+        "Combina una cesta alta con flor de temporada y otra baja con verde. En el centro puedes ver cestas y plantas juntas."
+      ],
+      "image": "assets/blog-cesteria.webp",
+      "source": "https://jardinariumgarden.com/cesteria-y-decoracion-la-magia-de-las-cestas-de-materiales-naturales/"
+    },
+    {
+      "slug": "como-lograr-una-sombra-perfecta-en-tu-jardin-sombrillas-pergolas-cubiertas-vegetales",
+      "title": "Sombra en el jardín",
+      "group": "blog",
+      "summary": "Propuesta editorial, no el artículo original: sombra con sombrilla, pérgola o cubierta vegetal.",
+      "body": [
+        "Propuesta editorial. No hay un artículo publicado que reproducir. Estas pautas son generales para orientarte.",
+        "Una sombrilla resuelve la mesa o un rincón. Oriéntala al sol de la tarde y fíjala si hay viento.",
+        "Una pérgola da una sombra fija. Un toldo o un cañizo añaden cobertura sin cerrar del todo la luz.",
+        "Una cubierta vegetal, como una parra o un jazmín, refresca, pero necesita guía, riego y poda. Pregunta qué especie encaja en tu orientación.",
+        "En muebles y decoración de exterior puedes completar el rincón. El equipo te ayuda a medir el hueco."
+      ],
+      "image": "assets/blog-sombra.webp",
+      "source": "https://jardinariumgarden.com/como-lograr-una-sombra-perfecta-en-tu-jardin-sombrillas-pergolas-cubiertas-vegetales/"
+    },
+    {
+      "slug": "category/uncategorized",
+      "title": "Sin categoría",
+      "group": "blog",
+      "summary": "Vista previa del archivo general del blog, con las lecturas de sombra, cestas e insectos.",
+      "body": [
+        "Esta categoría reúne entradas que todavía no tienen una sección propia.",
+        "Ahora verás las piezas sobre sombra, cestería y hormigas.",
+        "El texto largo de cada una es una propuesta editorial de esta vista, porque el artículo original no está disponible."
+      ],
+      "image": "assets/blog-hormigas.webp",
+      "source": "https://jardinariumgarden.com/category/uncategorized/"
+    },
+    {
+      "slug": "tienda",
+      "title": "Tienda",
+      "group": "productos",
+      "summary": "Catálogo para elegir favoritos. La compra se recoge y se paga en el centro de Cornellà.",
+      "body": [
+        "Entra, filtra por categoría y marca lo que te interesa.",
+        "La web no es una tienda en línea: el pedido se prepara para recogerlo y pagarlo en Carrer del Progrés, 10-12.",
+        "Desde aquí puedes consultar el catálogo. Para encargar, habla con el equipo en la tienda o escribe a info@jardinariumgarden.com."
+      ],
+      "image": "assets/hero-macetas.webp",
+      "source": "https://jardinariumgarden.com/tienda/"
+    },
+    {
+      "slug": "productos-destacados",
+      "title": "Productos destacados",
+      "group": "productos",
+      "summary": "Una selección con macetas de gran formato, fertilizante de flor y sustrato para geranios.",
+      "body": [
+        "Entre lo destacado están las macetas y jardineras de gran formato de la colección Millenium, el fertilizante Jardinarium para plantas con flor de 1 l y el sustrato Flower para geranios y plantas en flor de 20 l.",
+        "En la página de destacados no hay una descripción útil de cada pieza. El detalle, cuando existe, está en la página del producto.",
+        "Verás la colección escrita como Millenium o Milleniu: se trata de las mismas macetas de gran formato."
+      ],
+      "image": "assets/prod-millenium.webp",
+      "source": "https://jardinariumgarden.com/productos-destacados/"
+    },
+    {
+      "slug": "productos-destacados-y-consejos",
+      "title": "Productos destacados y consejos",
+      "group": "productos",
+      "summary": "Vista previa. Esta página no ofrece todavía un consejo escrito ni un producto identificado.",
+      "body": [
+        "El título anuncia destacados y consejos, pero no hay un texto que se pueda leer.",
+        "El único dato publicado era un precio de 4,95 €, sin indicar a qué artículo corresponde. No lo tomes como página de producto."
+      ],
+      "image": "assets/default-cornella.webp",
+      "source": "https://jardinariumgarden.com/productos-destacados-y-consejos/"
+    },
+    {
+      "slug": "producto/begonia-semperflorens",
+      "title": "Begonia semperflorens",
+      "group": "productos",
+      "summary": "Planta de temporada, compacta, con flor pequeña y continua. En su página no figuraba precio.",
+      "body": [
+        "Va bien en jardines, balcones y terrazas por su floración larga. Las flores pueden ser blancas, rosas o rojas, y el porte bajo ronda entre 15 y 30 cm.",
+        "Prefiere semisombra, riego regular y sin encharcar. La hoja es carnosa y brillante, verde o rojiza según la variedad. Sirve para maceta, jardinera, parterre y bordura.",
+        "El aspecto puede variar un poco según la época. Pregunta en el centro por la disponibilidad."
+      ],
+      "image": "assets/prod-begonia.webp",
+      "source": "https://jardinariumgarden.com/producto/begonia-semperflorens/"
+    },
+    {
+      "slug": "producto/abono-jardinarium-cesped-y-jardines-2-kg",
+      "title": "Abono Jardinarium césped y jardines 2 kg",
+      "group": "productos",
+      "summary": "Abono órgano-mineral granulado para césped, jardín y huerta. Precio publicado: 7,95 €.",
+      "body": [
+        "Aporta un equilibrio de nitrógeno, fósforo y potasio para césped, plantas de flor, árboles y arbustos ornamentales, coníferas, setos y huerta.",
+        "Incluye materia orgánica, indicada para favorecer la humificación del suelo.",
+        "Está en sustratos y fertilizantes. La dosis figura en el envase."
+      ],
+      "image": "assets/prod-abono-cesped.webp",
+      "source": "https://jardinariumgarden.com/producto/abono-jardinarium-cesped-y-jardines-2-kg/"
+    },
+    {
+      "slug": "producto/abono-jardinarium-flor-terrazas-y-patios-1-l",
+      "title": "Abono Jardinarium flor, terrazas y patios 1 l",
+      "group": "productos",
+      "summary": "Fertilizante líquido para plantas de flor, de terraza y de patio. Precio publicado: 7,95 €.",
+      "body": [
+        "Lleva poco nitrógeno y una relación de fósforo y potasio pensada para la floración, el color y la duración de la flor.",
+        "Está indicado para plantas de flor anuales y vivaces, en maceta y jardinera.",
+        "Categoría: sustratos y fertilizantes. Sigue la dosis del envase."
+      ],
+      "image": "assets/prod-abono-flor-1l.webp",
+      "source": "https://jardinariumgarden.com/producto/abono-jardinarium-flor-terrazas-y-patios-1-l/"
+    },
+    {
+      "slug": "producto/abono-jardinarium-flor-terrazas-y-patios-800-gr",
+      "title": "Abono Jardinarium flor, terrazas y patios 800 g",
+      "group": "productos",
+      "summary": "Abono soluble para floración, con más fósforo y potasio. Precio publicado: 5,90 €.",
+      "body": [
+        "Adecuado para geranios y otras plantas de flor, para una floración abundante y duradera.",
+        "Es el formato de 800 g de la misma línea que el fertilizante líquido de 1 l.",
+        "Categoría: sustratos y fertilizantes."
+      ],
+      "image": "assets/prod-abono-flor-800.webp",
+      "source": "https://jardinariumgarden.com/producto/abono-jardinarium-flor-terrazas-y-patios-800-gr/"
+    },
+    {
+      "slug": "producto/abono-jardinarium-universal-plantas-interior-1-l",
+      "title": "Abono Jardinarium universal plantas de interior 1 l",
+      "group": "productos",
+      "summary": "Fertilizante universal para plantas verdes o de flor, de interior o de exterior. Precio publicado: 5,90 €.",
+      "body": [
+        "Sirve como nutriente de base. Se puede aplicar al sustrato o a la hoja.",
+        "Aporta un equilibrio de nitrógeno, fósforo y potasio más micronutrientes. La dosis está en el envase.",
+        "Categoría: sustratos y fertilizantes."
+      ],
+      "image": "assets/prod-abono-universal.webp",
+      "source": "https://jardinariumgarden.com/producto/abono-jardinarium-universal-plantas-interior-1-l/"
+    },
+    {
+      "slug": "producto/macetas-y-jardineras-de-gran-formato-coleccion-milleniu",
+      "title": "Macetas y jardineras colección Milleniu",
+      "group": "productos",
+      "summary": "Macetas y jardineras de gran formato. Precio publicado: 89,90 €. La página no describe el modelo.",
+      "body": [
+        "Vista previa. La página del producto no detalla medidas, material ni colores.",
+        "En productos destacados la colección se muestra en foto y el nombre se escribe Millenium.",
+        "Categoría: decoración de exterior. Pide en el centro las medidas disponibles."
+      ],
+      "image": "assets/prod-millenium.webp",
+      "source": "https://jardinariumgarden.com/producto/macetas-y-jardineras-de-gran-formato-coleccion-milleniu/"
+    },
+    {
+      "slug": "producto/flower-substrato-geranios-y-plantas-en-flor-con-fertilizante-20l",
+      "title": "Sustrato Flower geranios y plantas en flor 20 l",
+      "group": "productos",
+      "summary": "Sustrato de 20 litros para geranios y plantas en flor, con fertilizante. Precio publicado: 7,99 €.",
+      "body": [
+        "Vista previa. La página publica el nombre, el precio y la categoría Sustratos y fertilizantes. No incluye composición ni modo de uso.",
+        "Úsalo como referencia y confirma en el centro el formato que necesitas."
+      ],
+      "image": "assets/prod-sustrato-flower.webp",
+      "source": "https://jardinariumgarden.com/producto/flower-substrato-geranios-y-plantas-en-flor-con-fertilizante-20l/"
+    },
+    {
+      "slug": "producto/bolo-blanco-jardinarium-de-10-a-20-mm-de-diametro",
+      "title": "Bolo blanco Jardinarium 10-20 mm",
+      "group": "productos",
+      "summary": "Árido decorativo blanco de 10 a 20 mm. Precio publicado en Cornellà: 7,45 €.",
+      "body": [
+        "Se recomienda para cubrir el suelo en jardín, terraza o balcón. Según la descripción del producto, puede ayudar a reducir insectos y malas hierbas.",
+        "El precio de referencia publicado va de 7,45 € a 8,45 €, IVA incluido, según la zona. En esta página aparece 7,45 €.",
+        "Categoría: decoración de exterior."
+      ],
+      "image": "assets/prod-bolo.webp",
+      "source": "https://jardinariumgarden.com/producto/bolo-blanco-jardinarium-de-10-a-20-mm-de-diametro/"
+    },
+    {
+      "slug": "producto/aceite-para-teca-jardinarium-universal-1-litro",
+      "title": "Aceite para teca Jardinarium 1 l",
+      "group": "productos",
+      "summary": "Aceite de teca para el mobiliario de jardín. Precio publicado: 10,95 €.",
+      "body": [
+        "Sirve para mantener en buen estado los muebles de exterior frente a la intemperie.",
+        "La página no explica el modo de aplicación. Pregunta en el centro cómo usarlo en tu mueble.",
+        "Está en la categoría de construcción y mantenimiento de jardines."
+      ],
+      "image": "assets/prod-aceite-teca.webp",
+      "source": "https://jardinariumgarden.com/producto/aceite-para-teca-jardinarium-universal-1-litro/"
+    },
+    {
+      "slug": "jardinarium",
+      "title": "Qué es Jardinarium",
+      "group": "informacion",
+      "summary": "El grupo Jardinarium: centros asociados, marca propia y una central de compras nacida en 2003.",
+      "body": [
+        "El grupo reúne 44 centros de jardinería en España, más de 750 empleos y más de 20 años en el sector.",
+        "La marca propia reúne producto revisado con proveedores, de las herramientas al cuidado de plantas y césped, con la idea de un precio competitivo y un surtido que crece.",
+        "En 2002 seis empresas de centros de jardinería decidieron agruparse. En febrero de 2003 se constituyó la central, entonces con 21 propietarios, como primera central de compras y servicios de jardinería en España."
+      ],
+      "image": "assets/logo-cornella.png",
+      "source": "https://jardinariumgarden.com/jardinarium/"
+    },
+    {
+      "slug": "quienes-somos",
+      "title": "Quiénes somos",
+      "group": "informacion",
+      "summary": "Vista previa. Esta página todavía no incluye una presentación del equipo de Cornellà.",
+      "body": [
+        "El título está publicado, pero no hay un texto sobre el equipo ni sobre la historia del centro.",
+        "Lo que sí está escrito sobre el grupo está en Qué es Jardinarium."
+      ],
+      "image": "assets/logo-cornella.png",
+      "source": "https://jardinariumgarden.com/quienes-somos/"
+    },
+    {
+      "slug": "nuestros-centros-de-jardineria",
+      "title": "Nuestros centros de jardinería",
+      "group": "informacion",
+      "summary": "El grupo cuenta con 44 centros de jardinería en España. Esta página no muestra el listado.",
+      "body": [
+        "Vista previa. No hay aquí un directorio de centros.",
+        "Este garden está en Carrer del Progrés, 10-12, Cornellà de Llobregat."
+      ],
+      "image": "assets/logo-cornella.png",
+      "source": "https://jardinariumgarden.com/nuestros-centros-de-jardineria/"
+    },
+    {
+      "slug": "ventajas-de-ser-del-grupo-jardinarium",
+      "title": "Ventajas de ser del grupo",
+      "group": "informacion",
+      "summary": "Página de ventajas para centros del grupo. El texto de esas ventajas no está visible.",
+      "body": [
+        "Vista previa. El título anuncia ventajas para los centros del grupo, pero esta página no muestra ese texto.",
+        "En Qué es Jardinarium se habla de compra conjunta, marca propia y una red de centros familiares. Las condiciones concretas no están aquí."
+      ],
+      "image": "assets/logo-cornella.png",
+      "source": "https://jardinariumgarden.com/ventajas-de-ser-del-grupo-jardinarium/"
+    },
+    {
+      "slug": "unete-a-nuestro-grupo",
+      "title": "Únete a nuestro grupo",
+      "group": "informacion",
+      "summary": "Página para centros que quieran sumarse al grupo. No hay formulario ni condiciones visibles.",
+      "body": [
+        "Vista previa. Esta página no muestra todavía el proceso ni los requisitos para incorporarse.",
+        "Si eres cliente, el Club Jardinarium es otra cosa: ventajas en los centros. Pregunta en tienda por las bases."
+      ],
+      "image": "assets/logo-cornella.png",
+      "source": "https://jardinariumgarden.com/unete-a-nuestro-grupo/"
+    },
+    {
+      "slug": "como-hacer-un-pedido",
+      "title": "Cómo hacer un pedido",
+      "group": "legal",
+      "summary": "La web no es una tienda en línea. El pedido se prepara para recogerlo y pagarlo en el centro de Cornellà.",
+      "body": [
+        "Se puede encargar en tienda, en Carrer del Progrés, 10-12. El equipo confirma disponibilidad y prepara la compra. También se puede consultar antes por info@jardinariumgarden.com.",
+        "La reserva queda confirmada cuando el equipo la valida e indica la fecha límite de recogida. Si no dicen otra cosa, guardan el pedido 3 días naturales y después los artículos vuelven a la venta.",
+        "Si el producto no está, informan del plazo estimado. En la recogida piden el nombre y, si existe, el número de pedido o el correo de confirmación."
+      ],
+      "image": "assets/default-cornella.webp",
+      "source": "https://jardinariumgarden.com/como-hacer-un-pedido/"
+    },
+    {
+      "slug": "envios-y-entregas",
+      "title": "Envíos y entregas",
+      "group": "legal",
+      "summary": "La entrega habitual es en tienda. El envío a domicilio solo se indica cuando el producto lo contempla.",
+      "body": [
+        "El punto de entrega es Carrer del Progrés, 10-12, 08940 Cornellà de Llobregat. Antes de venir, confirma el horario con el centro.",
+        "Otra persona puede recoger el pedido si dejas su nombre al confirmar. Pueden pedir identificación.",
+        "El transporte a domicilio se consulta aparte, para plantas, muebles o materiales. Si un producto no indica envío, la entrega habitual es en la tienda."
+      ],
+      "image": "assets/default-cornella.webp",
+      "source": "https://jardinariumgarden.com/envios-y-entregas/"
+    },
+    {
+      "slug": "formas-de-pago",
+      "title": "Formas de pago",
+      "group": "legal",
+      "summary": "El pago es en tienda, al recoger. No se acepta el pago por la web.",
+      "body": [
+        "Puedes pagar en efectivo, dentro de los límites legales, y con tarjeta de débito o crédito habitual. La página cita Visa y Mastercard como ejemplo.",
+        "Si necesitas factura, pídela al encargar y facilita los datos fiscales.",
+        "El cobro se hace en el centro, no en esta página."
+      ],
+      "image": "assets/default-cornella.webp",
+      "source": "https://jardinariumgarden.com/formas-de-pago/"
+    },
+    {
+      "slug": "garantia-compra-segura",
+      "title": "Garantía de compra segura",
+      "group": "legal",
+      "summary": "El pago con tarjeta se hace en el datáfono de la tienda. La página dice que no guardan los datos de la tarjeta.",
+      "body": [
+        "Antes de pagar se puede revisar el producto. El ticket o la factura son necesarios para cualquier gestión posterior.",
+        "El texto remite a la normativa de protección de datos y limita el uso de los datos a la gestión del pedido y la factura, sin detallar aquí el aviso completo."
+      ],
+      "image": "assets/default-cornella.webp",
+      "source": "https://jardinariumgarden.com/garantia-compra-segura/"
+    },
+    {
+      "slug": "devoluciones-y-reembolso",
+      "title": "Devoluciones y reembolso",
+      "group": "legal",
+      "summary": "Política comercial de tienda física: devolución en 7 días naturales con ticket, para producto sin usar. Las plantas vivas quedan fuera.",
+      "body": [
+        "La página explica que, al no ser venta a distancia, el desistimiento de 14 días no se aplica como obligación. Aun así publican una política propia.",
+        "Piden el artículo en buen estado y con el embalaje original. Excluyen plantas vivas, sustratos abiertos, encargos a medida, cortes bajo pedido, perecederos y lo que no pueda volver a venderse por higiene o seguridad.",
+        "Lo defectuoso se remite a la garantía legal, con reparación, sustitución o devolución del importe según el caso. El reembolso se indica por el mismo medio de pago, o con un vale si la persona lo prefiere. Dicen que no hay gastos de envío porque no hacen envíos."
+      ],
+      "image": "assets/default-cornella.webp",
+      "source": "https://jardinariumgarden.com/devoluciones-y-reembolso/"
+    },
+    {
+      "slug": "reembolso_devoluciones",
+      "title": "Reembolso y devoluciones (página de ejemplo)",
+      "group": "legal",
+      "summary": "Página de ejemplo de la tienda, en inglés, sobre un plazo de 30 días. No es la política del centro.",
+      "body": [
+        "El texto es una plantilla genérica: habla de 30 días, de embalaje original y de exclusiones, en inglés.",
+        "La política de la tienda de Cornellà está en Devoluciones y reembolso: 7 días naturales y las exclusiones que allí se indican. Esta página no es la norma vigente."
+      ],
+      "image": "assets/default-cornella.webp",
+      "source": "https://jardinariumgarden.com/reembolso_devoluciones/"
+    },
+    {
+      "slug": "aviso-legal",
+      "title": "Aviso legal",
+      "group": "legal",
+      "summary": "Aviso legal del sitio. Jardinarium Garden Cornellà figura como responsable y remite a las condiciones de uso.",
+      "body": [
+        "La página indica que cumple la Ley 34/2002 y que quien entra asume la condición de usuario.",
+        "El clausulado completo y los datos registrales están en el aviso original. Conviene leerlos allí."
+      ],
+      "image": "assets/default-cornella.webp",
+      "source": "https://jardinariumgarden.com/aviso-legal/"
+    },
+    {
+      "slug": "politica-de-privacidad",
+      "title": "Política de privacidad",
+      "group": "legal",
+      "summary": "Política de privacidad de jardinariumgarden.com, con el tratamiento habitual de comentarios y formularios.",
+      "body": [
+        "La página identifica la web y explica que los comentarios recogen los datos del formulario, la IP y el navegador para detectar spam.",
+        "El detalle de medios, conservación y derechos está en la política original."
+      ],
+      "image": "assets/default-cornella.webp",
+      "source": "https://jardinariumgarden.com/politica-de-privacidad/"
+    },
+    {
+      "slug": "politica-de-cookies",
+      "title": "Política de cookies",
+      "group": "legal",
+      "summary": "Vista previa. En esta página no se muestra una lista de cookies.",
+      "body": [
+        "No hay aquí una explicación visible de qué cookies se usan ni durante cuánto tiempo.",
+        "No añadimos categorías ni plazos que la página no publique. Revisa el aviso en el sitio del centro."
+      ],
+      "image": "assets/default-cornella.webp",
+      "source": "https://jardinariumgarden.com/politica-de-cookies/"
+    },
+    {
+      "slug": "politica-de-redes-sociales",
+      "title": "Política de redes sociales",
+      "group": "legal",
+      "summary": "Normas de participación en los perfiles del centro.",
+      "body": [
+        "Regulan comentarios, mensajes, reseñas y otro contenido en los perfiles oficiales.",
+        "Los perfiles indicados son Facebook (facebook.com/Jardinariumgarden2024) e Instagram (instagram.com/jardinariumgarden).",
+        "Las normas completas de contenido y moderación están en la página original."
+      ],
+      "image": "assets/default-cornella.webp",
+      "source": "https://jardinariumgarden.com/politica-de-redes-sociales/"
+    },
+    {
+      "slug": "declaracion-de-accesibilidad",
+      "title": "Declaración de accesibilidad",
+      "group": "legal",
+      "summary": "El sitio se declara parcialmente conforme con la UNE-EN 301 549:2022.",
+      "body": [
+        "La declaración corresponde a Jardinarium Garden Cornellà y reconoce puntos que todavía no cumplen.",
+        "Entre ellos, el propio texto señala imágenes de texto, páginas sin título y enlaces cuyo propósito no queda claro. El informe completo está en la declaración original."
+      ],
+      "image": "assets/default-cornella.webp",
+      "source": "https://jardinariumgarden.com/declaracion-de-accesibilidad/"
+    },
+    {
+      "slug": "carrito",
+      "title": "Carrito",
+      "group": "utilidad",
+      "summary": "El carrito de la web apareció vacío y sugería productos. Desde aquí no se puede comprar.",
+      "body": [
+        "Si el carrito está vacío, la tienda propone, entre otros, la begonia, el aceite de teca (10,95 €), el bolo blanco (7,45 €) y el abono universal (5,90 €).",
+        "En esta vista previa no se añaden artículos ni se paga. La compra se recoge y se paga en el centro."
+      ],
+      "image": "assets/default-cornella.webp",
+      "source": "https://jardinariumgarden.com/carrito/"
+    },
+    {
+      "slug": "finalizar-compra",
+      "title": "Finalizar compra",
+      "group": "utilidad",
+      "summary": "La página de pago muestra el mismo aviso que un carrito vacío. El cobro no se hace en esta vista.",
+      "body": [
+        "No hay un formulario de cobro en esa pantalla: aparece el aviso de carrito vacío y algunas sugerencias.",
+        "El pago del pedido se hace en el centro, al recoger."
+      ],
+      "image": "assets/default-cornella.webp",
+      "source": "https://jardinariumgarden.com/finalizar-compra/"
+    },
+    {
+      "slug": "mi-cuenta",
+      "title": "Mi cuenta",
+      "group": "utilidad",
+      "summary": "Acceso a la cuenta de cliente. Esta vista no inicia sesión.",
+      "body": [
+        "Forma parte del recorrido de cuenta de la web.",
+        "Desde esta vista previa no se entra en la cuenta, no se guardan datos y no se completan pedidos ni pagos."
+      ],
+      "image": "assets/default-cornella.webp",
+      "source": "https://jardinariumgarden.com/mi-cuenta/"
+    },
+    {
+      "slug": "login",
+      "title": "Acceso",
+      "group": "utilidad",
+      "summary": "Acceso con correo y contraseña. Esta vista no conecta con la cuenta.",
+      "body": [
+        "Forma parte del recorrido de cuenta de la web.",
+        "Desde esta vista previa no se entra en la cuenta, no se guardan datos y no se completan pedidos ni pagos."
+      ],
+      "image": "assets/default-cornella.webp",
+      "source": "https://jardinariumgarden.com/login/"
+    },
+    {
+      "slug": "account",
+      "title": "Cuenta",
+      "group": "utilidad",
+      "summary": "Otra pantalla de acceso, con correo y contraseña. Esta vista no conecta con la cuenta.",
+      "body": [
+        "Forma parte del recorrido de cuenta de la web.",
+        "Desde esta vista previa no se entra en la cuenta, no se guardan datos y no se completan pedidos ni pagos."
+      ],
+      "image": "assets/default-cornella.webp",
+      "source": "https://jardinariumgarden.com/account/"
+    },
+    {
+      "slug": "register",
+      "title": "Registro",
+      "group": "utilidad",
+      "summary": "Alta del club, con datos personales y aceptación de las bases. Esta vista no envía el formulario.",
+      "body": [
+        "La página pide nombre, NIF, dirección, teléfono y correo, y la aceptación de las bases y de la privacidad.",
+        "Desde esta vista previa no se registran socios ni se guardan esos datos. Para hacerte del club, usa el formulario oficial o pregunta en el centro."
+      ],
+      "image": "assets/default-cornella.webp",
+      "source": "https://jardinariumgarden.com/register/"
+    },
+    {
+      "slug": "user",
+      "title": "Usuario",
+      "group": "utilidad",
+      "summary": "Vista previa. Esta dirección no abre un área privada.",
+      "body": [
+        "Forma parte del recorrido de cuenta de la web.",
+        "Desde esta vista previa no se entra en la cuenta, no se guardan datos y no se completan pedidos ni pagos."
+      ],
+      "image": "assets/default-cornella.webp",
+      "source": "https://jardinariumgarden.com/user/"
+    },
+    {
+      "slug": "logout",
+      "title": "Cerrar sesión",
+      "group": "utilidad",
+      "summary": "Vista previa. Desde aquí no se cierra ninguna sesión.",
+      "body": [
+        "Forma parte del recorrido de cuenta de la web.",
+        "Desde esta vista previa no se entra en la cuenta, no se guardan datos y no se completan pedidos ni pagos."
+      ],
+      "image": "assets/default-cornella.webp",
+      "source": "https://jardinariumgarden.com/logout/"
+    },
+    {
+      "slug": "members",
+      "title": "Miembros",
+      "group": "utilidad",
+      "summary": "Directorio de miembros. Ahora mismo no muestra un listado.",
+      "body": [
+        "Vista previa. La página se titula Miembros y no incluye un listado visible."
+      ],
+      "image": "assets/default-cornella.webp",
+      "source": "https://jardinariumgarden.com/members/"
+    },
+    {
+      "slug": "password-reset",
+      "title": "Restablecer contraseña",
+      "group": "utilidad",
+      "summary": "Pantalla para pedir el cambio de contraseña. Esta vista no envía avisos ni restablece accesos.",
+      "body": [
+        "Forma parte del recorrido de cuenta de la web.",
+        "Desde esta vista previa no se entra en la cuenta, no se guardan datos y no se completan pedidos ni pagos."
+      ],
+      "image": "assets/default-cornella.webp",
+      "source": "https://jardinariumgarden.com/password-reset/"
+    },
+    {
+      "slug": "banner",
+      "title": "Banner",
+      "group": "utilidad",
+      "summary": "Pieza gráfica de campaña. No incluye un texto de sección.",
+      "body": [
+        "Es un recurso visual del sitio, sin una página de contenido que leer.",
+        "Las campañas vigentes se confirman en el centro."
+      ],
+      "image": "assets/default-cornella.webp",
+      "source": "https://jardinariumgarden.com/banner/"
+    },
+    {
+      "slug": "banner-productos-y-servicios",
+      "title": "Banner de productos y servicios",
+      "group": "utilidad",
+      "summary": "Imagen de productos y servicios, sin texto de página.",
+      "body": [
+        "Sirve como banner en el sitio.",
+        "La oferta está explicada en Productos y servicios y en cada página de categoría o servicio."
+      ],
+      "image": "assets/default-cornella.webp",
+      "source": "https://jardinariumgarden.com/banner-productos-y-servicios/"
+    },
+    {
+      "slug": "ver-ideas",
+      "title": "Ver ideas",
+      "group": "nuevas",
+      "summary": "Ideas concretas para llevarte un rincón del centro a casa, al balcón, a la terraza o al jardín.",
+      "body": [
+        "Interior con poca obra: una planta resistente, un macetero del tamaño del hueco y una vela o un jarrón para cerrar la composición. Mira primero cuánta luz entra.",
+        "Balcón estrecho: jardineras en la barandilla, una aromática y una flor de temporada. Si el sol pega de lleno, reserva un lado para una sombra ligera.",
+        "Terraza para estar: muebles a la escala del espacio, una maceta grande y un punto de luz para la noche.",
+        "Jardín mediterráneo: verde de todo el año junto a flor de temporada, riego ajustado al sol y, en los pasos, un árido decorativo para tener menos hierba.",
+        "Mesa de verano: una cesta natural con flor. Si molestan los insectos, retira antes la comida y el agua estancada.",
+        "Estas combinaciones se apoyan en lo que hay en el centro y son una propuesta para empezar. No son un proyecto cerrado ni un presupuesto. El equipo las ajusta a tu espacio."
+      ],
+      "image": "assets/hero-macetas.webp",
+      "source": "https://jardinariumgarden.com/"
+    },
+    {
+      "slug": "como-elegir",
+      "title": "Cómo elegir",
+      "group": "nuevas",
+      "summary": "Criterios claros para acertar con la planta, la maceta y el cuidado antes de comprar.",
+      "body": [
+        "Luz: anota si el sitio tiene sol directo, luz tamizada o sombra. En interior, aléjala de la corriente del aire acondicionado.",
+        "Espacio: mide el hueco y el techo. Una planta que hoy cabe puede crecer; si quieres algo contenido, dilo en tienda.",
+        "Agua: si se te olvida regar, elige especies sobrias y una maceta con drenaje. Si riegas de más, evita recipientes sin agujero.",
+        "Exterior: prioriza plantas que aguanten el clima mediterráneo, el viento de la terraza y el sol de tu orientación.",
+        "Uso: paso, comida, sombra o solo vista. Eso decide entre césped, maceta, mueble o barbacoa.",
+        "Mantenimiento: pregunta cuánto riego, abono y poda pide cada especie. El asesoramiento del centro tiene en cuenta el suelo, la exposición y el tiempo que le puedes dedicar.",
+        "Estos criterios recogen cómo el centro orienta la compra. No sustituyen ver la planta ni hablar con el equipo."
+      ],
+      "image": "assets/cat-interior.webp",
+      "source": "https://jardinariumgarden.com/plantas-de-interior/"
+    },
+    {
+      "slug": "preguntas-frecuentes",
+      "title": "Preguntas frecuentes",
+      "group": "nuevas",
+      "summary": "Respuestas breves para visitar el centro, encargar y resolver las dudas habituales.",
+      "body": [
+        "Aquí reunimos lo esencial: dónde estamos, cómo contactar, cómo se compra, envíos, regalo, talleres, horario y devoluciones.",
+        "Si un dato puede haber cambiado, la respuesta te pide que lo confirmes en el centro.",
+        "El detalle está en las preguntas de esta misma página."
+      ],
+      "image": "assets/default-cornella.webp",
+      "source": "https://jardinariumgarden.com/"
+    },
+    {
+      "slug": "contacto",
+      "title": "Contacto",
+      "group": "nuevas",
+      "summary": "Jardinarium Garden Cornellà está en Carrer del Progrés, 10-12, 08940 Cornellà de Llobregat.",
+      "body": [
+        "Teléfonos: 686 35 47 31 y 687 953 810. Correo: info@jardinariumgarden.com.",
+        "Puedes venir al centro o escribirnos. En la web, el mapa está en el apartado Dónde estamos.",
+        "Instagram: instagram.com/jardinariumgarden. Facebook: facebook.com/Jardinariumgarden2024.",
+        "El horario puede cambiar. Llámanos o escríbenos y te confirmamos el del día."
+      ],
+      "image": "assets/hero-entrada.webp",
+      "source": "https://jardinariumgarden.com/#ubicacion"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Dónde está Jardinarium Garden Cornellà?",
+      "answer": "En Carrer del Progrés, 10-12, 08940 Cornellà de Llobregat, Barcelona."
+    },
+    {
+      "question": "¿Cómo se contacta con el centro?",
+      "answer": "Puedes llamar al 686 35 47 31 o al 687 953 810, o escribir a info@jardinariumgarden.com."
+    },
+    {
+      "question": "¿Se puede comprar y pagar por la web?",
+      "answer": "No. El pedido se recoge y se paga en la tienda. En el centro se admite efectivo, dentro de los límites legales, y tarjeta de débito o crédito."
+    },
+    {
+      "question": "¿Hay envío a domicilio?",
+      "answer": "La entrega habitual es en la tienda. El transporte a domicilio se consulta para plantas, muebles o materiales, y solo cuando la compra lo permite. Pregúntalo al encargar."
+    },
+    {
+      "question": "¿Envuelven los regalos?",
+      "answer": "Sí. Envolvemos para regalo sin coste con la compra en el centro."
+    },
+    {
+      "question": "¿Hay talleres?",
+      "answer": "Sí, de jardinería y decoración, para todas las edades. La programación cambia: pregunta en el centro o apúntate al boletín para ver las próximas fechas."
+    },
+    {
+      "question": "¿Cuál es el horario?",
+      "answer": "El horario puede cambiar y no lo fijamos aquí. Contacta con el centro por teléfono o correo y te confirman el de hoy."
+    },
+    {
+      "question": "¿Se puede devolver un producto?",
+      "answer": "En la tienda, la política comercial permite devolver en 7 días naturales con ticket o factura, si el producto no se ha usado y conserva el embalaje. Quedan fuera, entre otros, las plantas vivas y los sustratos abiertos. Hay una página de ejemplo en inglés que no es esta política."
+    }
+  ]
+,
+  "proposal": {
+    "site": {
+      "profile": "grupo",
+      "name": "Grupo Jardinarium",
+      "address": "Camí de Can Calders 8, 2.º 1.ª, 08173 Sant Cugat del Vallès (Barcelona)",
+      "phone": "+34 93 254 01 67",
+      "email": "jardinarium@jardinarium.com",
+      "logo": "assets/logo-grupo.png",
+      "hours": [],
+      "source": "https://jardinariumgarden.com/jardinarium/"
+    },
+    "hero": [
+      {
+        "title": "Central de compras del grupo",
+        "text": "Compras conjuntas, marca propia y marketing para la red de centros de jardinería.",
+        "image": "assets/cat-exterior.webp",
+        "slug": "jardinarium"
+      },
+      {
+        "title": "Marca Jardinarium",
+        "text": "Herramientas, abonos, sustratos y cuidado del jardín, a la venta en los centros asociados.",
+        "image": "assets/hero-macetas.webp",
+        "slug": "tienda"
+      },
+      {
+        "title": "Una red por España",
+        "text": "Más de treinta centros familiares. La compra al público se hace en ellos.",
+        "image": "assets/cat-patio.webp",
+        "slug": "nuestros-centros-de-jardineria"
+      }
+    ],
+    "items": [
+      {
+        "slug": "inicio",
+        "title": "Grupo Jardinarium: central de compras y servicios",
+        "group": "inicio",
+        "summary": "La central reúne compras, marca propia y marketing para una red de centros de jardinería. No vende al público.",
+        "body": [
+          "Jardinarium es la central de compras y servicios de centros de jardinería independientes. Negocia el surtido, sostiene la marca propia y coordina la comunicación de la red. La venta al público no se hace aquí: se hace en los centros asociados.",
+          "En 2002 seis empresas del sector decidieron responder juntas a un mercado más difícil. La central se constituyó en febrero de 2003, entonces con 21 propietarios, como primera central de compras y servicios de jardinería en España.",
+          "Hoy agrupa a más de treinta asociados y alrededor de cuarenta y cuatro puntos de venta, con más de 750 empleos. La oficina de la central está en Sant Cugat del Vallès."
+        ],
+        "image": "assets/hero-macetas.webp",
+        "source": "https://jardinariumgarden.com/jardinarium/"
+      },
+      {
+        "slug": "plantas-de-exterior",
+        "title": "Plantas de exterior",
+        "group": "categorias",
+        "summary": "Familia del catálogo que los centros asociados ofrecen para jardín, terraza y balcón.",
+        "body": [
+          "La central ayuda a ordenar una gama de exterior pensada para el clima mediterráneo: verde de temporada, flor y especies que aguantan sol y viento.",
+          "El centro asociado concreta la planta, el riego y el mantenimiento. Esta página no es un mostrador de venta."
+        ],
+        "image": "assets/cat-exterior.webp",
+        "source": "https://jardinariumgarden.com/plantas-de-exterior/"
+      },
+      {
+        "slug": "plantas-de-interior",
+        "title": "Plantas de interior",
+        "group": "categorias",
+        "summary": "Selección de interior que la red trabaja según luz, espacio y estilo.",
+        "body": [
+          "El surtido de interior cubre casa y trabajo, con especies más sobrias y otras de más presencia, además de maceteros a escala.",
+          "Quien compra lo hace en un centro del grupo, donde pueden orientar según el rincón real."
+        ],
+        "image": "assets/cat-interior.webp",
+        "source": "https://jardinariumgarden.com/plantas-de-interior/"
+      },
+      {
+        "slug": "sustratos-y-fertilizantes",
+        "title": "Sustratos y fertilizantes",
+        "group": "categorias",
+        "summary": "Abonos y sustratos de la marca y de proveedores acordados, disponibles en los centros.",
+        "body": [
+          "La marca propia incluye abonos líquidos y sólidos, junto con sustratos para interior, flor y césped. El grupo los revisa con fabricantes de referencia.",
+          "Formato, dosis y stock se confirman en el centro. La central no despacha estos sacos ni estos envases al público."
+        ],
+        "image": "assets/prod-sustrato-flower.webp",
+        "source": "https://jardinariumgarden.com/sustratos-y-fertilizantes/"
+      },
+      {
+        "slug": "riego",
+        "title": "Riego",
+        "group": "categorias",
+        "summary": "Riego automático y por goteo dentro del surtido que comparten los centros.",
+        "body": [
+          "La familia reúne programadores, goteo y accesorios para ajustar el agua al espacio, sin encharcar ni dejar la planta seca.",
+          "La instalación, cuando existe, la valora el centro asociado. No es un servicio de la oficina de Sant Cugat."
+        ],
+        "image": "assets/cat-riego.webp",
+        "source": "https://jardinariumgarden.com/riego/"
+      },
+      {
+        "slug": "herramientas-y-maquinaria",
+        "title": "Herramientas y maquinaria",
+        "group": "categorias",
+        "summary": "Herramientas de mano y maquinaria que la central negocia para la red.",
+        "body": [
+          "Entran herramientas manuales, corte, desbroce y protección. La marca Jardinarium cubre parte de esa gama, con el aval de proveedores habituales del grupo.",
+          "La pieza se elige y se paga en el centro, según el tamaño del jardín y el uso real."
+        ],
+        "image": "assets/cat-herramientas.webp",
+        "source": "https://jardinariumgarden.com/herramientas-y-maquinaria/"
+      },
+      {
+        "slug": "muebles-de-jardin",
+        "title": "Muebles de jardín",
+        "group": "categorias",
+        "summary": "Mobiliario de exterior resistente, presente en el catálogo común de la red.",
+        "body": [
+          "La selección busca piezas que aguanten la intemperie y encajen en terrazas y jardines mediterráneos.",
+          "Medidas, acabados y el aceite de mantenimiento se consultan en el centro que vende el mueble."
+        ],
+        "image": "assets/cat-muebles.webp",
+        "source": "https://jardinariumgarden.com/muebles-de-jardin/"
+      },
+      {
+        "slug": "decoracion-de-exterior",
+        "title": "Decoración de exterior",
+        "group": "categorias",
+        "summary": "Áridos, iluminación y complementos para componer el exterior en los centros del grupo.",
+        "body": [
+          "La marca trabaja áridos decorativos y otros complementos de exterior. El resto de la decoración llega por acuerdos con proveedores del catálogo.",
+          "Sirve para ordenar un rincón, no para comprar desde esta propuesta."
+        ],
+        "image": "assets/cat-decoracion-exterior.webp",
+        "source": "https://jardinariumgarden.com/decoracion-de-exterior/"
+      },
+      {
+        "slug": "decoracion-de-interior",
+        "title": "Decoración de interior",
+        "group": "categorias",
+        "summary": "Objetos de casa que completan el verde en los puntos de venta asociados.",
+        "body": [
+          "Velas, jarrones, cuadros y piezas de detalle forman parte del ambiente que los centros montan junto a las plantas.",
+          "La central coordina criterios de surtido. La pieza se ve y se compra en tienda."
+        ],
+        "image": "assets/cat-decoracion-interior.webp",
+        "source": "https://jardinariumgarden.com/decoracion-de-interior/"
+      },
+      {
+        "slug": "barbacoas",
+        "title": "Barbacoas",
+        "group": "categorias",
+        "summary": "Barbacoas y cocina exterior dentro de la oferta que comparten los centros.",
+        "body": [
+          "Hay modelos de gas, carbón y eléctricos, además de utensilios, para reuniones al aire libre.",
+          "La toma de gas, la ventilación y el tipo de terraza se comentan en el centro antes de elegir."
+        ],
+        "image": "assets/cat-barbacoas.webp",
+        "source": "https://jardinariumgarden.com/barbacoas/"
+      },
+      {
+        "slug": "central-de-compras",
+        "title": "Central de compras",
+        "group": "servicios",
+        "summary": "Volumen conjunto para que los centros compren con mejores condiciones.",
+        "body": [
+          "La razón de ser de Jardinarium es comprar en grupo. El volumen de la red mejora márgenes y da acceso a acuerdos que un centro solo negocia peor.",
+          "Ese trabajo es entre la central y los asociados. No es una tienda abierta al público ni un pedido en línea."
+        ],
+        "image": "assets/cat-herramientas.webp",
+        "source": "https://jardinariumgarden.com/jardinarium/"
+      },
+      {
+        "slug": "marca-propia",
+        "title": "Marca propia",
+        "group": "servicios",
+        "summary": "La gama Jardinarium, revisada con proveedores y vendida en los centros de la red.",
+        "body": [
+          "Los productos con la marca llevan el criterio del grupo y el de fabricantes habituales en herramientas, abonos, sustratos, áridos, aceites para teca y cuidado del césped.",
+          "La gama crece cada temporada. Quien la busca la encuentra en un centro asociado, no en la oficina de la central."
+        ],
+        "image": "assets/prod-abono-flor-1l.webp",
+        "source": "https://jardinariumgarden.com/jardinarium/"
+      },
+      {
+        "slug": "marketing-y-comunicacion",
+        "title": "Marketing y comunicación",
+        "group": "servicios",
+        "summary": "Campañas, materiales y contenidos comunes para que cada centro se vea dentro de la red.",
+        "body": [
+          "El grupo prepara acciones de marca, piezas promocionales y contenidos digitales que los puntos de venta pueden usar con una imagen reconocible.",
+          "La comunicación no sustituye la voz de cada empresa familiar: les da un marco compartido."
+        ],
+        "image": "assets/cat-decoracion-exterior.webp",
+        "source": "https://jardinariumgarden.com/ventajas-de-ser-del-grupo-jardinarium/"
+      },
+      {
+        "slug": "surtido-y-proveedores",
+        "title": "Surtido y proveedores",
+        "group": "servicios",
+        "summary": "Un catálogo equilibrado, con proveedores elegidos y novedades de temporada.",
+        "body": [
+          "La central selecciona fabricantes y distribuidores y propone qué conviene tener en cada momento, para que el lineal no dependa solo del impulso de la campaña.",
+          "Cada centro decide cómo lo implanta. El modelo comercial del grupo sirve de guía, no de pedido cerrado al cliente final."
+        ],
+        "image": "assets/prod-sustrato-flower.webp",
+        "source": "https://jardinariumgarden.com/jardinarium/"
+      },
+      {
+        "slug": "formacion-de-equipos",
+        "title": "Formación de equipos",
+        "group": "servicios",
+        "summary": "Cursos y recursos para la atención, la tienda y el conocimiento del producto.",
+        "body": [
+          "Parte del servicio a los socios es formar a quien vende: planta, cliente y gestión del punto de venta.",
+          "Los talleres de un garden concreto no se programan desde esta página. La formación de la central va dirigida a los equipos de los centros."
+        ],
+        "image": "assets/cat-interior.webp",
+        "source": "https://jardinariumgarden.com/ventajas-de-ser-del-grupo-jardinarium/"
+      },
+      {
+        "slug": "gestion-para-centros",
+        "title": "Gestión para centros",
+        "group": "servicios",
+        "summary": "Apoyo en logística, compras, ventas y planificación para los asociados.",
+        "body": [
+          "Además de comprar, la central acompaña en logística, lectura de ventas y planificación. Los socios también se pasan prácticas entre ellos.",
+          "Si diriges un centro y quieres ver el encaje, el camino es Únete a nuestro grupo, no el mostrador de un garden."
+        ],
+        "image": "assets/cat-patio.webp",
+        "source": "https://jardinariumgarden.com/ventajas-de-ser-del-grupo-jardinarium/"
+      },
+      {
+        "slug": "jardinarium",
+        "title": "La central",
+        "group": "informacion",
+        "summary": "Qué hace la central de compras: marca, red y servicios para centros independientes.",
+        "body": [
+          "Jardinarium nació para que centros familiares compitieran mejor frente a las grandes cadenas, en buena parte de capital extranjero. Compra en común, comparte marca y ordena un modelo de tienda reconocible.",
+          "La marca propia crece con el mercado: herramientas, mantenimiento de plantas y césped, sustratos, áridos y aceites, con proveedores que el grupo ya contrasta.",
+          "Los números que el propio grupo publica sitúan la red por encima de treinta asociados, unos cuarenta y cuatro puntos de venta, más de 750 personas y una superficie conjunta de venta de unos 275.000 m².",
+          "El relato completo está en la página oficial. Aquí solo está la propuesta de lectura."
+        ],
+        "image": "assets/cat-exterior.webp",
+        "source": "https://jardinariumgarden.com/jardinarium/"
+      },
+      {
+        "slug": "quienes-somos",
+        "title": "Quiénes somos",
+        "group": "informacion",
+        "summary": "Una central formada en febrero de 2003 por centros de jardinería que decidieron ir juntos.",
+        "body": [
+          "Detrás de Jardinarium hay empresas de jardinería que ya operaban por su cuenta. Seis de ellas empezaron a agruparse en 2002. En febrero de 2003 la central quedó constituida con 21 propietarios.",
+          "El objetivo sigue siendo el de entonces: mejorar la posición de los socios, no abrir una tienda única. Los centros conservan su carácter familiar y una trayectoria media de más de veinte años.",
+          "La sede de trabajo de la central está en Camí de Can Calders 8, 2.º 1.ª, 08173 Sant Cugat del Vallès. No es un punto de venta."
+        ],
+        "image": "assets/logo-grupo.png",
+        "source": "https://jardinariumgarden.com/quienes-somos/"
+      },
+      {
+        "slug": "nuestros-centros-de-jardineria",
+        "title": "Centros asociados",
+        "group": "informacion",
+        "summary": "La red donde se compra. El directorio con direcciones está en la página oficial.",
+        "body": [
+          "Los asociados son centros de jardinería familiares repartidos por España. Entre todos suman alrededor de cuarenta y cuatro puntos de venta.",
+          "Esta propuesta no copia el listado. Nombres y direcciones se consultan en la página oficial de centros, que es la referencia vigente.",
+          "Plantas, muebles, marca Jardinarium y el resto del catálogo se pagan en esos centros. La oficina de Sant Cugat no entrega pedidos al público."
+        ],
+        "image": "assets/cat-patio.webp",
+        "source": "https://jardinariumgarden.com/nuestros-centros-de-jardineria/"
+      },
+      {
+        "slug": "ventajas-de-ser-del-grupo-jardinarium",
+        "title": "Ventajas del grupo",
+        "group": "informacion",
+        "summary": "Compras, surtido, marca, marketing, formación y gestión para los centros que forman parte.",
+        "body": [
+          "Unirse mejora las condiciones de compra y abre proveedores y novedades que distinguen al centro. También ayuda a decidir el surtido de cada temporada sin improvisar el lineal.",
+          "La marca propia, el modelo de implantación y las campañas compartidas dan una imagen común sin borrar la de cada casa. A eso se suman formación, apoyo de gestión y el intercambio entre socios.",
+          "El desarrollo de cada ventaja está en la página oficial. Si el centro quiere estudiarlo, el paso siguiente es la adhesión, no una compra particular."
+        ],
+        "image": "assets/cat-cesped.webp",
+        "source": "https://jardinariumgarden.com/ventajas-de-ser-del-grupo-jardinarium/"
+      },
+      {
+        "slug": "unete-a-nuestro-grupo",
+        "title": "Únete al grupo",
+        "group": "informacion",
+        "summary": "Vía para centros de jardinería que quieran entrar en la central. No es un club de clientes.",
+        "body": [
+          "Esta página habla con quien dirige un centro independiente. No da de alta clientes ni abre una cuenta de tienda.",
+          "La adhesión se tramita en el formulario oficial, donde están las condiciones. El formulario de Contacto de esta propuesta solo comprueba los datos en el navegador y no envía la solicitud.",
+          "Quien busca plantas o la marca para casa tiene otro camino: el directorio de centros asociados."
+        ],
+        "image": "assets/cat-muebles.webp",
+        "source": "https://jardinariumgarden.com/unete-a-nuestro-grupo/"
+      },
+      {
+        "slug": "tienda",
+        "title": "Catálogo de marca",
+        "group": "productos",
+        "summary": "Muestrario del surtido Jardinarium y de referencias del grupo. La compra es en un centro asociado.",
+        "body": [
+          "Aquí se enseña la gama para reconocerla: abonos, sustratos, áridos, macetas, aceite de teca y alguna planta de referencia.",
+          "No hay compra en línea ni cobro. Precio, stock y formato los confirma el centro que vende.",
+          "La ficha oficial de cada referencia sigue en el dominio del grupo. Esta vista solo la resume."
+        ],
+        "image": "assets/prod-millenium.webp",
+        "source": "https://jardinariumgarden.com/tienda/"
+      },
+      {
+        "slug": "productos-destacados",
+        "title": "Productos destacados",
+        "group": "productos",
+        "summary": "Tres referencias visibles del catálogo del grupo, a la venta en la red y no en la central.",
+        "body": [
+          "Destacamos macetas de la colección Milleniu, el abono de flor para terrazas y un sustrato para plantas en flor.",
+          "Sirven de muestra. El resto de la gama está en el catálogo de marca y en los centros."
+        ],
+        "image": "assets/prod-abono-flor-1l.webp",
+        "source": "https://jardinariumgarden.com/productos-destacados/"
+      },
+      {
+        "slug": "producto/macetas-y-jardineras-de-gran-formato-coleccion-milleniu",
+        "title": "Macetas y jardineras colección Milleniu",
+        "group": "productos",
+        "category": "decoracion-de-exterior",
+        "summary": "Colección de gran formato del catálogo. Se compra en los centros asociados.",
+        "body": [
+          "Piezas de gran formato para marcar un patio o una terraza. Forman parte de las referencias que la red presenta como colección Milleniu.",
+          "Medida y acabado se ven en el centro. La central no las envía a domicilio."
+        ],
+        "image": "assets/prod-millenium.webp",
+        "source": "https://jardinariumgarden.com/producto/macetas-y-jardineras-de-gran-formato-coleccion-milleniu/"
+      },
+      {
+        "slug": "producto/abono-jardinarium-flor-terrazas-y-patios-1-l",
+        "title": "Abono Jardinarium flor, terrazas y patios 1 l",
+        "group": "productos",
+        "category": "sustratos-y-fertilizantes",
+        "summary": "Abono de la marca para flor, terrazas y patios, en formato de 1 l.",
+        "body": [
+          "Es una referencia de la marca propia, pensada para flor en terraza y patio.",
+          "La dosis va en el envase. Se adquiere en un centro del grupo, que puede indicar si encaja con la planta."
+        ],
+        "image": "assets/prod-abono-flor-1l.webp",
+        "source": "https://jardinariumgarden.com/producto/abono-jardinarium-flor-terrazas-y-patios-1-l/"
+      },
+      {
+        "slug": "producto/flower-substrato-geranios-y-plantas-en-flor-con-fertilizante-20l",
+        "title": "Sustrato para geranios y plantas en flor 20 l",
+        "group": "productos",
+        "category": "sustratos-y-fertilizantes",
+        "summary": "Sustrato de 20 l para geranios y otras plantas en flor, dentro del surtido negociado.",
+        "body": [
+          "Referencia de sustrato con fertilizante para geranios y planta de flor. Entra en los acuerdos de surtido del grupo, no como venta directa de la central.",
+          "El centro asociado confirma si está en tienda y para qué maceta compensa."
+        ],
+        "image": "assets/prod-sustrato-flower.webp",
+        "source": "https://jardinariumgarden.com/producto/flower-substrato-geranios-y-plantas-en-flor-con-fertilizante-20l/"
+      },
+      {
+        "slug": "producto/abono-jardinarium-cesped-y-jardines-2-kg",
+        "title": "Abono Jardinarium césped y jardines 2 kg",
+        "group": "productos",
+        "category": "sustratos-y-fertilizantes",
+        "summary": "Abono de la marca para césped y jardín, en saco de 2 kg.",
+        "body": [
+          "Forma parte de la línea de cuidado del césped de la marca Jardinarium.",
+          "Se compra en la red. Esta ficha no publica un precio de venta de la central."
+        ],
+        "image": "assets/prod-abono-cesped.webp",
+        "source": "https://jardinariumgarden.com/producto/abono-jardinarium-cesped-y-jardines-2-kg/"
+      },
+      {
+        "slug": "producto/abono-jardinarium-flor-terrazas-y-patios-800-gr",
+        "title": "Abono Jardinarium flor, terrazas y patios 800 g",
+        "group": "productos",
+        "category": "sustratos-y-fertilizantes",
+        "summary": "El mismo abono de flor de la marca, en formato de 800 g.",
+        "body": [
+          "Versión menor de la referencia de flor, terrazas y patios.",
+          "Disponible a través de los centros asociados, según su stock."
+        ],
+        "image": "assets/prod-abono-flor-800.webp",
+        "source": "https://jardinariumgarden.com/producto/abono-jardinarium-flor-terrazas-y-patios-800-gr/"
+      },
+      {
+        "slug": "producto/abono-jardinarium-universal-plantas-interior-1-l",
+        "title": "Abono Jardinarium universal de interior 1 l",
+        "group": "productos",
+        "category": "sustratos-y-fertilizantes",
+        "summary": "Abono universal de la marca para plantas de interior, en 1 l.",
+        "body": [
+          "Referencia de la marca para el verde de interior.",
+          "El centro indica la pauta según la especie. No se pide a la central."
+        ],
+        "image": "assets/prod-abono-universal.webp",
+        "source": "https://jardinariumgarden.com/producto/abono-jardinarium-universal-plantas-interior-1-l/"
+      },
+      {
+        "slug": "producto/bolo-blanco-jardinarium-de-10-a-20-mm-de-diametro",
+        "title": "Bolo blanco Jardinarium 10-20 mm",
+        "group": "productos",
+        "category": "decoracion-de-exterior",
+        "summary": "Árido decorativo de la marca, de 10 a 20 mm, para cubrir suelo en exterior.",
+        "body": [
+          "Sirve para cubrir suelo en jardín, terraza o balcón. Es una de las líneas de áridos de la marca.",
+          "Lo sirven los centros asociados. Aquí no hay precio ni pedido."
+        ],
+        "image": "assets/prod-bolo.webp",
+        "source": "https://jardinariumgarden.com/producto/bolo-blanco-jardinarium-de-10-a-20-mm-de-diametro/"
+      },
+      {
+        "slug": "producto/aceite-para-teca-jardinarium-universal-1-litro",
+        "title": "Aceite para teca Jardinarium 1 l",
+        "group": "productos",
+        "category": "muebles-de-jardin",
+        "summary": "Aceite de la marca para mantener muebles de exterior.",
+        "body": [
+          "Protege la madera de exterior frente a la intemperie. Es la línea de aceites para teca de la marca.",
+          "El modo de uso se consulta en el centro al comprarlo. Esta propuesta no lo vende."
+        ],
+        "image": "assets/prod-aceite-teca.webp",
+        "source": "https://jardinariumgarden.com/producto/aceite-para-teca-jardinarium-universal-1-litro/"
+      },
+      {
+        "slug": "producto/begonia-semperflorens",
+        "title": "Begonia semperflorens",
+        "group": "productos",
+        "category": "plantas-de-exterior",
+        "summary": "Planta de flor de temporada presente en el catálogo de los centros.",
+        "body": [
+          "Begonia de flor continua, habitual en los centros de la red como planta de temporada.",
+          "Color y disponibilidad cambian según el punto de venta. No se reserva desde la central."
+        ],
+        "image": "assets/prod-begonia.webp",
+        "source": "https://jardinariumgarden.com/producto/begonia-semperflorens/"
+      },
+      {
+        "slug": "blog",
+        "title": "Inspiración",
+        "group": "blog",
+        "summary": "Ideas de cuidado, jardín y terraza para quien quiere disfrutar del verde y elegir en un centro.",
+        "body": [
+          "Estas fichas son notas de la propuesta. No copian un texto ajeno.",
+          "Las plantas y los materiales de los que hablan se buscan en un centro asociado."
+        ],
+        "image": "assets/blog-sombra.webp",
+        "source": "https://jardinariumgarden.com/blog/"
+      },
+      {
+        "slug": "ideas-sombra-en-el-jardin",
+        "title": "Sombra en el jardín",
+        "group": "blog",
+        "topic": "jardin",
+        "summary": "Nota adaptada: sombrilla, pérgola o cubierta vegetal, según el uso del espacio.",
+        "body": [
+          "Nota de esta propuesta, no el artículo original. Una sombra útil depende de si el rincón es para comer, estar o proteger planta.",
+          "El texto publicado está en la web oficial. El centro asociado ayuda a elegir la pieza o la especie."
+        ],
+        "image": "assets/blog-sombra.webp",
+        "source": "https://jardinariumgarden.com/como-lograr-una-sombra-perfecta-en-tu-jardin-sombrillas-pergolas-cubiertas-vegetales/"
+      },
+      {
+        "slug": "ideas-cestas-naturales",
+        "title": "Cestas de materiales naturales",
+        "group": "blog",
+        "topic": "hogar",
+        "summary": "Nota adaptada: las cestas ordenan flor y objeto sin recargar el ambiente.",
+        "body": [
+          "Nota de esta propuesta, no el artículo original. Una cesta de fibra natural agrupa flor cortada o un detalle de temporada.",
+          "El desarrollo está en la web oficial. Las piezas se ven en los centros de la red."
+        ],
+        "image": "assets/blog-cesteria.webp",
+        "source": "https://jardinariumgarden.com/cesteria-y-decoracion-la-magia-de-las-cestas-de-materiales-naturales/"
+      },
+      {
+        "slug": "ideas-jardin-en-verano",
+        "title": "El jardín en verano",
+        "group": "blog",
+        "topic": "cuidado",
+        "summary": "Nota adaptada: menos agua estancada y más sombra para pasar el verano fuera.",
+        "body": [
+          "Nota de esta propuesta, no el artículo original. En verano ayuda retirar agua quieta, recoger comida al aire y no regar a pleno sol.",
+          "No es un diagnóstico. El artículo de origen está en la web oficial y el consejo de planta, en el centro."
+        ],
+        "image": "assets/blog-hormigas.webp",
+        "source": "https://jardinariumgarden.com/como-librarse-de-las-hormigas-y-otros-insectos-para-disfrutar-de-un-verano-tranquilo-al-aire-libre/"
+      },
+      {
+        "slug": "ideas-regar-la-maceta-sin-encharcar",
+        "title": "Regar la maceta sin encharcar",
+        "group": "blog",
+        "topic": "cuidado",
+        "summary": "Un riego útil deja salir el agua y no mantiene la raíz en charco.",
+        "body": [
+          "Riega cuando el sustrato esté seco en la superficie, no por un calendario fijo. En maceta, el exceso se nota antes que en el suelo.",
+          "El tiesto necesita agujero de drenaje. El plato puede recoger el sobrante, pero conviene vaciarlo a los pocos minutos.",
+          "En verano, a primera hora o al atardecer se pierde menos agua. Mojar la hoja a pleno sol no ayuda a la raíz.",
+          "Si la planta se apaga justo después de regar, para y pide consejo en el centro: puede ser exceso, no sed."
+        ],
+        "image": "assets/cat-riego.webp"
+      },
+      {
+        "slug": "ideas-abono-de-flor-en-temporada",
+        "title": "Abono de flor en temporada",
+        "group": "blog",
+        "topic": "cuidado",
+        "summary": "La flor gasta reserva. El abono acompaña; no sustituye la luz ni el riego.",
+        "body": [
+          "Una planta en flor consume más que una que solo mantiene hoja. Por eso el abono de flor tiene sentido en temporada, no todo el año.",
+          "Sigue la dosis del envase. Más producto no da más flor y, en maceta, puede dañar la raíz.",
+          "Abona sobre sustrato húmedo, nunca sobre una planta seca. No mezcles productos a ciegas.",
+          "La marca y otras gamas están en los centros. Allí confirman si toca flor, verde o césped."
+        ],
+        "image": "assets/prod-abono-flor-1l.webp"
+      },
+      {
+        "slug": "ideas-huerto-en-poco-espacio",
+        "title": "Un huerto en poco espacio",
+        "group": "blog",
+        "topic": "jardin",
+        "summary": "Con una jardinera honda, sol y riego regular se puede cosechar en un balcón.",
+        "body": [
+          "Un huerto pequeño pide sol directo varias horas y una jardinera con profundidad, no un cuenco decorativo.",
+          "Empieza por pocas plantas: una aromática, una de hoja y una de fruto suelen convivir mejor que diez semilleros.",
+          "El sustrato de huerto se agota. Renovar la capa de arriba y no reutilizar un sustrato encharcado evita parte de los problemas.",
+          "El centro ve la orientación y dice qué cabe ahora. Esta nota no es un calendario de siembra."
+        ],
+        "image": "assets/hero-macetas.webp"
+      },
+      {
+        "slug": "ideas-cesped-despues-del-calor",
+        "title": "El césped después del calor",
+        "group": "blog",
+        "topic": "jardin",
+        "summary": "Tras el verano, el césped se recupera con corte, agua medida y paciencia.",
+        "body": [
+          "Un césped amarillo en agosto no siempre está muerto. Muchas veces está en reposo por calor y por cortes demasiado bajos.",
+          "Cuando afloje el calor, sube la altura de corte y riega en profundidad menos veces, en lugar de mojar solo la superficie cada día.",
+          "Las calvas pequeñas se resiembran cuando el suelo ya no quema. Pisarlo en ese momento lo retrasa.",
+          "Semilla, recebo y el riego del jardín se ven en el centro. No hay una receta única para todos los céspedes."
+        ],
+        "image": "assets/cat-cesped.webp"
+      },
+      {
+        "slug": "ideas-macetas-a-escala-de-la-terraza",
+        "title": "Macetas a escala de la terraza",
+        "group": "blog",
+        "topic": "hogar",
+        "summary": "El tiesto se elige por el hueco y por el peso, no solo por el dibujo.",
+        "body": [
+          "Una maceta grande ordena mejor una terraza que muchas pequeñas. También pide más sustrato y hay que poder moverla.",
+          "Mide el paso y la barandilla antes de elegir. Lo que cabe en una foto puede cerrar la puerta.",
+          "En un balcón, el peso cuenta: sustrato mojado y un tiesto de gran formato no son un adorno ligero. Pregunta por el material.",
+          "Las colecciones de gran formato se ven en los centros. La central no las envía a casa."
+        ],
+        "image": "assets/prod-millenium.webp"
+      },
+      {
+        "slug": "ideas-rincon-para-estar-fuera",
+        "title": "Un rincón para estar fuera",
+        "group": "blog",
+        "topic": "hogar",
+        "summary": "Mesa, sombra y una maceta grande bastan para usar la terraza de verdad.",
+        "body": [
+          "El rincón funciona si cabe una mesa y se puede pasar. El resto es secundario.",
+          "Una sombra —sombrilla, toldo o planta— decide si ese sitio se usa al mediodía.",
+          "Una sola maceta alta da verde sin llenar el suelo de tiestos. Si el mueble es de madera, sigue el cuidado que indique el centro.",
+          "Muebles, sombra y planta se combinan en el centro, no en esta página."
+        ],
+        "image": "assets/cat-muebles.webp"
+      },
+      {
+        "slug": "ideas-que-hace-la-central",
+        "title": "Qué hace la central y qué hace el centro",
+        "group": "blog",
+        "topic": "grupo",
+        "summary": "La central ordena compras, marca y comunicación. La venta al público es del centro asociado.",
+        "body": [
+          "Grupo Jardinarium es la central de compras y servicios de centros independientes. No es un garden con mostrador.",
+          "El centro asociado es quien te recibe, te enseña la planta y te cobra. Cada uno tiene su equipo y su stock.",
+          "La oficina de la central está en Sant Cugat del Vallès. Sirve a la red; no sustituye la visita a la tienda.",
+          "Si buscas una planta, el siguiente paso es un centro. Si escribes a la central, el asunto es otro."
+        ],
+        "image": "assets/hero-entrada.webp"
+      },
+      {
+        "slug": "ideas-la-marca-en-los-centros",
+        "title": "La marca propia en los centros",
+        "group": "blog",
+        "topic": "grupo",
+        "summary": "Abonos, sustratos y cuidado de la marca se compran en la red, no en la oficina.",
+        "body": [
+          "Parte del surtido lleva la marca Jardinarium: abonos, sustratos y productos de cuidado que comparten los centros.",
+          "El envase orienta. La dosis fina, y si encaja en tu planta, se confirman al comprarlo, con el equipo delante.",
+          "Esta web enseña la línea para reconocerla. No toma pedidos ni reserva el stock de un centro concreto.",
+          "Pide el producto en tu centro asociado. Si ese día no lo tienen, allí te dicen la alternativa."
+        ],
+        "image": "assets/prod-sustrato-flower.webp"
+      },
+      {
+        "slug": "ideas-como-dar-con-un-centro",
+        "title": "Cómo dar con un centro del grupo",
+        "group": "blog",
+        "topic": "grupo",
+        "summary": "El directorio reúne los centros asociados. La compra se hace en ellos.",
+        "body": [
+          "Hay centros en distintas zonas. No todos tienen el mismo patio ni el mismo surtido de temporada.",
+          "En esta propuesta, el directorio de centros sirve para localizar un punto de venta. No reserva producto.",
+          "Antes de ir a por una pieza grande, llama al centro: macetas, árboles y encargos dependen de lo que haya llegado.",
+          "Si la consulta es para la central —adhesión de un centro, marca o comunicación—, el cauce es el contacto de Sant Cugat."
+        ],
+        "image": "assets/hero-centro.webp"
+      },
+      {
+        "slug": "videos-tutoriales",
+        "title": "Vídeos tutoriales",
+        "group": "actividades",
+        "summary": "Ideas breves de plantación, cuidado y decoración que comparte la red.",
+        "body": [
+          "Los vídeos orientan. No sustituyen el criterio del centro, que ve la luz, la maceta y el tiempo que puedes dedicar.",
+          "La colección publicada está en la web oficial."
+        ],
+        "image": "assets/hero-macetas.webp",
+        "source": "https://jardinariumgarden.com/videos-tutoriales/"
+      },
+      {
+        "slug": "ver-ideas",
+        "title": "Ver ideas",
+        "group": "nuevas",
+        "summary": "Combinaciones para inspirarse. Los materiales se encuentran en los centros del grupo.",
+        "body": [
+          "Interior con poca obra: una planta sobria, un macetero a la medida del hueco y un objeto a la altura de la mirada. Antes, mira la luz.",
+          "Balcón estrecho: jardinera, una aromática y flor de temporada. Si el sol es duro, reserva un lado con sombra ligera.",
+          "Terraza para estar: mueble a escala, una maceta grande y una luz para la noche.",
+          "Jardín mediterráneo: verde de todo el año, flor de temporada y riego ajustado. En los pasos, un árido evita parte de la hierba.",
+          "Son puntos de partida del catálogo de la red, no un proyecto ni un presupuesto de la central."
+        ],
+        "image": "assets/hero-macetas.webp",
+        "source": "https://jardinariumgarden.com/jardinarium/"
+      },
+      {
+        "slug": "como-elegir",
+        "title": "Cómo elegir",
+        "group": "nuevas",
+        "summary": "Criterios para acertar antes de ir a un centro asociado. La central no cierra la compra.",
+        "body": [
+          "Luz: anota sol directo, luz tamizada o sombra. En interior, aparta la planta del aire acondicionado.",
+          "Espacio: mide hueco y techo. Lo que hoy cabe puede crecer.",
+          "Agua: si se olvida el riego, busca especies sobrias y maceta con drenaje. Si se riega de más, evita el recipiente sin agujero.",
+          "Exterior: prioriza lo que aguante el clima, el viento de la terraza y la orientación.",
+          "Uso: paso, comida, sombra o solo vista. Eso separa césped, maceta, mueble o barbacoa.",
+          "El surtido lo marca el grupo. La elección fina la hace el centro contigo, con la planta delante."
+        ],
+        "image": "assets/cat-interior.webp",
+        "source": "https://jardinariumgarden.com/nuestros-centros-de-jardineria/"
+      },
+      {
+        "slug": "preguntas-frecuentes",
+        "title": "Preguntas frecuentes",
+        "group": "nuevas",
+        "summary": "La central, la oficina de Sant Cugat y dónde se compra de verdad.",
+        "body": [
+          "Respuestas cortas sobre el grupo. Si un dato puede cambiar, la página oficial manda.",
+          "Para plantas y ticket, el interlocutor es el centro asociado, no esta oficina."
+        ],
+        "image": "assets/cat-exterior.webp",
+        "source": "https://jardinariumgarden.com/jardinarium/"
+      },
+      {
+        "slug": "contacto",
+        "title": "Contacto",
+        "group": "nuevas",
+        "summary": "Oficina de la central en Sant Cugat del Vallès. No es un garden ni un mostrador de venta.",
+        "body": [
+          "Central de compras y servicios Jardinarium. Camí de Can Calders 8, 2.º 1.ª, 08173 Sant Cugat del Vallès (Barcelona).",
+          "Teléfono +34 93 254 01 67. Correo jardinarium@jardinarium.com.",
+          "Si buscas comprar, usa el directorio de centros asociados. Si representas un centro, la adhesión está en Únete al grupo y en el formulario oficial.",
+          "El formulario de esta página solo comprueba el mensaje en el navegador. No lo envía y no sustituye el contacto oficial."
+        ],
+        "image": "assets/logo-grupo.png",
+        "source": ""
+      },
+      {
+        "slug": "politica-de-privacidad",
+        "title": "Política de privacidad",
+        "group": "legal",
+        "summary": "El aviso que obliga es el de la web oficial. Este formulario local no guarda datos.",
+        "body": [
+          "La política vigente está publicada en el sitio oficial del dominio. No la copiamos aquí.",
+          "El formulario de contacto de la propuesta se valida en la página y no se transmite a ningún servidor."
+        ],
+        "image": "assets/logo-grupo.png",
+        "source": "https://jardinariumgarden.com/politica-de-privacidad/"
+      },
+      {
+        "slug": "politica-de-cookies",
+        "title": "Política de cookies",
+        "group": "legal",
+        "summary": "Las cookies del sitio oficial se explican en su aviso. Esta vista no añade una lista propia.",
+        "body": [
+          "No inventamos categorías ni plazos. La referencia es la política publicada en la web oficial."
+        ],
+        "image": "assets/logo-grupo.png",
+        "source": "https://jardinariumgarden.com/politica-de-cookies/"
+      },
+      {
+        "slug": "aviso-legal",
+        "title": "Aviso legal",
+        "group": "legal",
+        "summary": "Los datos registrales de la central están en el aviso oficial. Esta propuesta no lo sustituye.",
+        "body": [
+          "El borrador presenta al grupo. El clausulado y la identificación legal se leen en la página oficial.",
+          "La razón social que ya figura en el pie de la red es Central de compras y servicios Jardinarium S.L."
+        ],
+        "image": "assets/logo-grupo.png",
+        "source": "https://jardinariumgarden.com/aviso-legal/"
+      },
+      {
+        "slug": "declaracion-de-accesibilidad",
+        "title": "Declaración de accesibilidad",
+        "group": "legal",
+        "summary": "La declaración publicada es la del sitio oficial. Esta propuesta no la reemplaza.",
+        "body": [
+          "El estado de conformidad y los pendientes están en la declaración oficial.",
+          "No trasladamos aquí un informe que no hemos rehecho para este borrador."
+        ],
+        "image": "assets/logo-grupo.png",
+        "source": "https://jardinariumgarden.com/declaracion-de-accesibilidad/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Jardinarium vende al público?",
+        "answer": "No. Es una central de compras y servicios para centros de jardinería. La venta al público se hace en los centros asociados."
+      },
+      {
+        "question": "¿Desde cuándo existe la central?",
+        "answer": "Se constituyó en febrero de 2003, después de que en 2002 seis empresas del sector decidieran agruparse. Empezó con 21 propietarios."
+      },
+      {
+        "question": "¿Dónde está la oficina?",
+        "answer": "En Camí de Can Calders 8, 2.º 1.ª, 08173 Sant Cugat del Vallès (Barcelona). No es un punto de venta."
+      },
+      {
+        "question": "¿Cómo se contacta con la central?",
+        "answer": "En el teléfono +34 93 254 01 67 o en jardinarium@jardinarium.com. El formulario de esta propuesta no envía el mensaje."
+      },
+      {
+        "question": "¿Dónde compro la marca Jardinarium?",
+        "answer": "En un centro asociado. El directorio con direcciones está en la página oficial de centros y, en esta propuesta, en Centros asociados."
+      },
+      {
+        "question": "¿Un centro puede unirse?",
+        "answer": "Sí. La vía es Únete al grupo y el formulario oficial. No es el alta de un club de clientes ni el acceso a una tienda."
+      },
+      {
+        "question": "¿Esta propuesta cobra pedidos?",
+        "answer": "No. No hay compra en línea ni pago. Precio y stock los confirma el centro que vende."
+      }
+    ]
+  }
+}

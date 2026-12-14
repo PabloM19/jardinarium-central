@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grupo Jardinarium</title>
+  <link rel="stylesheet" href="../css/site-refinements.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Saltar al contenido</a>
+  <div class="bg-notice">
+    <nav class="bg-view-switch" aria-label="Versión de la web">
+      <a id="view-original" href="?vista=original&amp;pagina=inicio">Ver original</a>
+      <a id="view-proposal" href="?pagina=inicio" aria-current="page">Ver nueva propuesta</a>
+    </nav>
+  </div>
+
+  <div id="proposal">
+    <header class="bg-header">
+      <div class="bg-header-inner">
+        <a class="bg-brand" id="site-brand" href="?pagina=inicio">Grupo Jardinarium</a>
+        <div class="bg-search" id="site-search"></div>
+        <div class="bg-head-actions" id="head-actions"></div>
+        <div class="bg-contact" id="head-contact"></div>
+        <div class="bg-head-meta" id="head-meta"></div>
+      </div>
+      <nav class="bg-nav" aria-label="Navegación principal">
+        <div class="bg-nav-inner">
+          <button class="bg-mobile-toggle" type="button" aria-controls="bg-menu" aria-expanded="false">☰ <span>Menú</span></button>
+          <ul class="bg-menu" id="bg-menu"></ul>
+        </div>
+      </nav>
+    </header>
+    <main id="main-content" tabindex="-1">
+      <div class="bg-home" id="cc-home"></div>
+      <div id="page-root" hidden></div>
+    </main>
+    <footer class="bg-footer" id="site-footer"></footer>
+  </div>
+
+  <section id="original" hidden>
+    <div class="original-toolbar wrap" hidden>
+      <label for="original-page">Página oficial</label>
+      <select id="original-page"></select>
+      <a id="original-official" target="_blank" rel="noopener noreferrer">Abrir la página oficial</a>
+      <p id="original-note" role="status"></p>
+    </div>
+    <iframe
+      id="original-frame"
+      class="original-frame"
+      title="Página oficial de Jardinarium Garden Cornellà"
+      sandbox="allow-scripts allow-same-origin allow-popups"
+      referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  </section>
+
+  <script src="./app.js"></script>
+</body>
+</html>

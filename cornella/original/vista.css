@@ -1,0 +1,54 @@
+/* Adaptaciones para mostrar la captura sin ejecutar WordPress. */
+[hidden] { display: none !important; }
+html, body { margin: 0; }
+html { overflow-x: clip; }
+img { max-width: 100%; }
+.elementor-6 .elementor-element.elementor-element-2422200 { --margin-bottom: 0px; }
+.elementor-6 .elementor-element.elementor-element-7dc0459 { margin: 0; }
+.archive-banner { position: relative; width: 100%; aspect-ratio: 8 / 3; background: #e8eee8; }
+.archive-banner img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.archive-banner button {
+  position: absolute;
+  inset-block-start: 50%;
+  translate: 0 -50%;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  color: #174531;
+  background: #fff;
+  font: 30px/1 Arial, sans-serif;
+  cursor: pointer;
+}
+.archive-banner [data-archive-step="-1"] { inset-inline-start: 14px; }
+.archive-banner [data-archive-step="1"] { inset-inline-end: 14px; }
+.swiper:not(.swiper-initialized) .swiper-wrapper {
+  width: auto;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+.swiper:not(.swiper-initialized) .swiper-slide {
+  flex: 0 0 min(82%, 270px);
+  scroll-snap-align: start;
+}
+.elementor-image-carousel-wrapper:not(.swiper-initialized) .swiper-slide:only-child { flex-basis: 100%; }
+.elementor-nav-menu--main .menu-item:hover > .sub-menu,
+.elementor-nav-menu--main .menu-item:focus-within > .sub-menu { display: block; }
+.elementor-nav-menu--main .sub-menu { z-index: 20; }
+.elementor-nav-menu--dropdown[aria-hidden="false"] { transform: none; max-height: none; visibility: visible; }
+@media (max-width: 767px) {
+  .archive-banner button { width: 32px; height: 32px; }
+  .elementor-16 .elementor-element-55d94a5 {
+    --gap: 8px;
+    --row-gap: 8px;
+  }
+  .elementor-16 :is(.elementor-element-5dd50d1, .elementor-element-8917fe2) p {
+    margin: 0;
+    font-size: .82rem;
+  }
+  .elementor-16 .elementor-element-d59ef1b img { max-width: 240px; }
+  .elementor-16 .elementor-element-e361366 { display: none; }
+}
