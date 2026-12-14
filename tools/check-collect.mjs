@@ -18,6 +18,6 @@ const home = await readFile(new URL('index.html',root),'utf8');
 const previous = await readFile(new URL('web-actual.html',root),'utf8');
 assert(home.includes('src="js/collect.js"') && home.includes('href="/" aria-current="page"'));
 assert(previous.includes('src="js/collect-actual.js"') && previous.includes('href="css/collect-actual.css"'));
-assert(previous.includes('href="web-actual.html" aria-current="page"'));
+assert(previous.includes('href="cornella/?vista=original&amp;pagina=inicio">Ver web con parches</a>'));
 assert(!previous.includes('src="js/collect.js"') && !home.includes('collect-actual'));
 console.log('Click & Collect: 9 plantas, 8 complementos, variantes, agotados, rebaja y recursos verificados.');

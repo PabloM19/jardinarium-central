@@ -661,8 +661,6 @@
     var publicUrl = isBrokenArticle(localSlug)
       ? blogIndexUrl()
       : (officialUrlFor(localSlug) || officialUrlFor("inicio"));
-    viewProposal.href = routeHref(localSlug, "proposal");
-    viewOriginal.href = routeHref(localSlug, "original");
     if (publicLink) setOfficialLink(publicLink, publicUrl, "Web oficial");
   }
 
