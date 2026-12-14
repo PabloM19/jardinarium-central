@@ -2,23 +2,23 @@
 
 ## Ver en local
 
-Ejecuta `npm run dev` desde la carpeta de Jardinarium y abre [Cartelería](http://localhost:5173/carteleria/) o su [mapa de decisiones](http://localhost:5173/carteleria/flujo.html).
-
-Para servir solo el prototipo, ejecuta este comando desde `carteleria/` y abre [la app](http://127.0.0.1:4185/).
+Ejecuta este comando desde la carpeta que contiene `index.html` y abre [Cartelería](http://127.0.0.1:4185/) o su [mapa de decisiones](http://127.0.0.1:4185/flujo.html).
 
 ```sh
 python3 -m http.server 4185 --bind 127.0.0.1
 ```
 
+En la maqueta de Jardinarium también puedes abrir [Cartelería](http://localhost:5173/carteleria/) con el servidor habitual del proyecto.
+
 ## Desplegar en Vercel
 
-Desde la carpeta de Jardinarium, ejecuta este comando para crear una vista previa de Cartelería en Vercel.
+El repositorio `PabloM19/carteleria-greendigital` contiene el prototipo en su raíz. En Vercel, usa la raíz del repositorio como **Root Directory**. Su `vercel.json` configura el sitio estático, sin instalación de paquetes ni compilación. La app queda en `/` y el mapa en `/flujo.html`.
+
+Para crear una vista previa desde un checkout del repositorio, ejecuta este comando en la carpeta que contiene `vercel.json`.
 
 ```sh
-npx vercel deploy --cwd carteleria
+npx vercel deploy
 ```
-
-Si importas el repositorio en Vercel, selecciona `carteleria` como **Root Directory**. Su `vercel.json` configura el sitio estático, sin instalación de paquetes ni compilación. La app queda en `/` y el mapa en `/flujo.html`.
 
 Los diseños y las descargas registradas se guardan por navegador y dirección. La vista de Vercel empieza con su propio espacio de trabajo.
 
